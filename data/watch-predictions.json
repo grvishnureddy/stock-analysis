@@ -1,31 +1,36 @@
 {
-  "generatedAt": "2026-11-29T13:26:51+00:00",
+  "generatedAt": "2026-11-29T21:47:00+00:00",
   "method": "Heuristic ranking from recent verified news, downweighted social gossip, exchange events, and technical indicator agreement.",
   "disclaimer": "Research shortlist only. Predictions are not guaranteed and are not investment advice.",
   "today": [
     {
-      "company": "Bharat Electronics Limited",
-      "symbol": "BEL",
+      "company": "APL Apollo Tubes Limited",
+      "symbol": "APLAPOLLO",
       "exchange": "NSE",
-      "confirmedNewsCount": 2,
+      "confirmedNewsCount": 12,
       "gossipCount": 0,
       "horizon": "today",
-      "direction": "Positive watch",
-      "predictionScore": 9.1,
+      "direction": "Negative watch",
+      "predictionScore": -3.3,
       "confidence": 90,
       "riskLevel": "Standard",
-      "technicalSignal": "Bullish",
-      "technicalConfidence": 67,
-      "lastClose": 411.45,
+      "technicalSignal": "Bearish",
+      "technicalConfidence": 100,
+      "lastClose": 1509.5,
       "catalysts": [
         {
-          "label": "BEL Share Price: How Rs 1 Lakh Investment Grew To Rs 11.5 Lakh In This Defence PSU Stock",
-          "type": "contract",
+          "label": "Tata Steel Fixes Dec. 1 Board Meeting For Stakeholder Feedback On APL Apollo Deal",
+          "type": "company news",
           "verified": true
         },
         {
-          "label": "Buy, Sell Or Hold: BEL, HAL, SBI, Hindustan Petroleum, PC Jeweller, Garden Reach \u2014 Ask Profit",
-          "type": "results",
+          "label": "General Updates",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Updates",
+          "type": "announcement",
           "verified": true
         }
       ],
@@ -33,16 +38,11 @@
       "sources": [
         {
           "label": "NDTV Business",
-          "url": "https://www.ndtvprofit.com/markets/rs-1-lakh-invested-in-this-defence-psu-would-have-become-rs-11-5-lakh-the-bel-multibagger-story-12392239#publisher=newsstand",
-          "verified": true
-        },
-        {
-          "label": "NDTV Business",
-          "url": "https://www.ndtvprofit.com/markets/buy-sell-or-hold-bel-hal-sbi-hindustan-petroleum-pc-jeweller-garden-reach-ask-profit-12392497#publisher=newsstand",
+          "url": "https://www.ndtvprofit.com/markets/tata-steel-apl-apollo-deal-board-meeting-fixed-on-dec-1-to-consider-stakeholder-feedback-for-open-offer-12393351#publisher=newsstand",
           "verified": true
         }
       ],
-      "reason": "Fresh news and technical indicators agree."
+      "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
       "company": "Anlon Technology Solutions Limited",
@@ -80,27 +80,32 @@
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
-      "company": "Lodha Developers Limited",
-      "symbol": "LODHA",
+      "company": "HDFC Bank Limited",
+      "symbol": "HDFCBANK",
       "exchange": "NSE",
-      "confirmedNewsCount": 2,
+      "confirmedNewsCount": 3,
       "gossipCount": 0,
       "horizon": "today",
       "direction": "Positive watch",
-      "predictionScore": 3.3,
-      "confidence": 62,
+      "predictionScore": 2.8,
+      "confidence": 61,
       "riskLevel": "Standard",
       "technicalSignal": "Bullish",
-      "technicalConfidence": 100,
-      "lastClose": 1251.8,
+      "technicalConfidence": 83,
+      "lastClose": 857.25,
       "catalysts": [
         {
-          "label": "Lodha Developers To Invest Over Rs 6,000 Cr In FY27 On Construction Works",
+          "label": "HDFC Bank Share Price Rallies Nearly 25% in November, Reclaims India's Second-Largest Market Cap Spot - Kotak Neo",
           "type": "company news",
           "verified": true
         },
         {
-          "label": "Cessation",
+          "label": "Copy of Newspaper Publication",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Change in Director(s)",
           "type": "announcement",
           "verified": true
         }
@@ -108,8 +113,8 @@
       "risks": [],
       "sources": [
         {
-          "label": "NDTV Business",
-          "url": "https://www.ndtvprofit.com/business/lodha-developers-to-invest-over-rs-6-000-cr-in-fy27-on-construction-works-12392319#publisher=newsstand",
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOVU2UHZZUXdOVjRVSlZEc2psdzhQX1RtZzd0QmtHSHJJMnZKUWRDU0ctYl82aDZZUVczdlVmSmlKNC05S21qTVlGa2tmd0UxRzRBSWpQaC1UakZMSUhjR2FEWFA1ZUtVc1ZUczcyS1o3Y0ZYV0pRbXhUSGJUZkx6bnpTSUxLWnktT0lTdWFQRVRwZ2c1alNfOW1VSUlNV0RJUWlVdDQxb0daRl9vX3RlMkZQN2c0Ym4zTHQ3cm1OVE9CbTJYZmNwaTBnODc?oc=5",
           "verified": true
         }
       ],
@@ -284,7 +289,7 @@
       "company": "Tata Steel Limited",
       "symbol": "TATASTEEL",
       "exchange": "NSE",
-      "confirmedNewsCount": 12,
+      "confirmedNewsCount": 13,
       "gossipCount": 0,
       "horizon": "today",
       "direction": "Neutral watch",
@@ -295,6 +300,11 @@
       "technicalConfidence": null,
       "lastClose": null,
       "catalysts": [
+        {
+          "label": "General Updates",
+          "type": "announcement",
+          "verified": true
+        },
         {
           "label": "Updates",
           "type": "announcement",
@@ -302,46 +312,6 @@
         },
         {
           "label": "Acquisition",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Investor Presentation",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "APL Apollo Tubes Limited",
-      "symbol": "APLAPOLLO",
-      "exchange": "NSE",
-      "confirmedNewsCount": 10,
-      "gossipCount": 0,
-      "horizon": "today",
-      "direction": "Neutral watch",
-      "predictionScore": 0.0,
-      "confidence": 55,
-      "riskLevel": "High",
-      "technicalSignal": "Unavailable",
-      "technicalConfidence": null,
-      "lastClose": null,
-      "catalysts": [
-        {
-          "label": "Updates",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Public Announcement-Open Offer",
           "type": "announcement",
           "verified": true
         }
@@ -419,72 +389,71 @@
       "risks": [],
       "sources": [],
       "reason": "Mixed news and technical evidence; monitor carefully."
-    }
-  ],
-  "tomorrow": [
+    },
     {
-      "company": "Bharat Electronics Limited",
-      "symbol": "BEL",
+      "company": "Thomas Cook  (India)  Limited",
+      "symbol": "THOMASCOOK",
       "exchange": "NSE",
-      "confirmedNewsCount": 2,
+      "confirmedNewsCount": 9,
       "gossipCount": 0,
-      "horizon": "tomorrow",
-      "direction": "Positive watch",
-      "predictionScore": 10.1,
-      "confidence": 90,
-      "riskLevel": "Standard",
-      "technicalSignal": "Bullish",
-      "technicalConfidence": 67,
-      "lastClose": 411.45,
+      "horizon": "today",
+      "direction": "Neutral watch",
+      "predictionScore": 0.0,
+      "confidence": 55,
+      "riskLevel": "High",
+      "technicalSignal": "Unavailable",
+      "technicalConfidence": null,
+      "lastClose": null,
       "catalysts": [
         {
-          "label": "BEL Share Price: How Rs 1 Lakh Investment Grew To Rs 11.5 Lakh In This Defence PSU Stock",
-          "type": "contract",
+          "label": "Copy of Newspaper Publication",
+          "type": "announcement",
           "verified": true
         },
         {
-          "label": "Buy, Sell Or Hold: BEL, HAL, SBI, Hindustan Petroleum, PC Jeweller, Garden Reach \u2014 Ask Profit",
-          "type": "results",
+          "label": "General Updates",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Shareholders meeting",
+          "type": "announcement",
           "verified": true
         }
       ],
       "risks": [],
-      "sources": [
-        {
-          "label": "NDTV Business",
-          "url": "https://www.ndtvprofit.com/markets/rs-1-lakh-invested-in-this-defence-psu-would-have-become-rs-11-5-lakh-the-bel-multibagger-story-12392239#publisher=newsstand",
-          "verified": true
-        },
-        {
-          "label": "NDTV Business",
-          "url": "https://www.ndtvprofit.com/markets/buy-sell-or-hold-bel-hal-sbi-hindustan-petroleum-pc-jeweller-garden-reach-ask-profit-12392497#publisher=newsstand",
-          "verified": true
-        }
-      ],
-      "reason": "Fresh news and technical indicators agree."
-    },
+      "sources": [],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    }
+  ],
+  "tomorrow": [
     {
-      "company": "Lodha Developers Limited",
-      "symbol": "LODHA",
+      "company": "APL Apollo Tubes Limited",
+      "symbol": "APLAPOLLO",
       "exchange": "NSE",
-      "confirmedNewsCount": 2,
+      "confirmedNewsCount": 12,
       "gossipCount": 0,
       "horizon": "tomorrow",
-      "direction": "Positive watch",
-      "predictionScore": 4.8,
-      "confidence": 73,
+      "direction": "Negative watch",
+      "predictionScore": -4.8,
+      "confidence": 90,
       "riskLevel": "Standard",
-      "technicalSignal": "Bullish",
+      "technicalSignal": "Bearish",
       "technicalConfidence": 100,
-      "lastClose": 1251.8,
+      "lastClose": 1509.5,
       "catalysts": [
         {
-          "label": "Lodha Developers To Invest Over Rs 6,000 Cr In FY27 On Construction Works",
+          "label": "Tata Steel Fixes Dec. 1 Board Meeting For Stakeholder Feedback On APL Apollo Deal",
           "type": "company news",
           "verified": true
         },
         {
-          "label": "Cessation",
+          "label": "General Updates",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Updates",
           "type": "announcement",
           "verified": true
         }
@@ -493,7 +462,48 @@
       "sources": [
         {
           "label": "NDTV Business",
-          "url": "https://www.ndtvprofit.com/business/lodha-developers-to-invest-over-rs-6-000-cr-in-fy27-on-construction-works-12392319#publisher=newsstand",
+          "url": "https://www.ndtvprofit.com/markets/tata-steel-apl-apollo-deal-board-meeting-fixed-on-dec-1-to-consider-stakeholder-feedback-for-open-offer-12393351#publisher=newsstand",
+          "verified": true
+        }
+      ],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "HDFC Bank Limited",
+      "symbol": "HDFCBANK",
+      "exchange": "NSE",
+      "confirmedNewsCount": 3,
+      "gossipCount": 0,
+      "horizon": "tomorrow",
+      "direction": "Positive watch",
+      "predictionScore": 4.0,
+      "confidence": 70,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bullish",
+      "technicalConfidence": 83,
+      "lastClose": 857.25,
+      "catalysts": [
+        {
+          "label": "HDFC Bank Share Price Rallies Nearly 25% in November, Reclaims India's Second-Largest Market Cap Spot - Kotak Neo",
+          "type": "company news",
+          "verified": true
+        },
+        {
+          "label": "Copy of Newspaper Publication",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Change in Director(s)",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [
+        {
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOVU2UHZZUXdOVjRVSlZEc2psdzhQX1RtZzd0QmtHSHJJMnZKUWRDU0ctYl82aDZZUVczdlVmSmlKNC05S21qTVlGa2tmd0UxRzRBSWpQaC1UakZMSUhjR2FEWFA1ZUtVc1ZUczcyS1o3Y0ZYV0pRbXhUSGJUZkx6bnpTSUxLWnktT0lTdWFQRVRwZ2c1alNfOW1VSUlNV0RJUWlVdDQxb0daRl9vX3RlMkZQN2c0Ym4zTHQ3cm1OVE9CbTJYZmNwaTBnODc?oc=5",
           "verified": true
         }
       ],
@@ -728,7 +738,7 @@
       "company": "Tata Steel Limited",
       "symbol": "TATASTEEL",
       "exchange": "NSE",
-      "confirmedNewsCount": 12,
+      "confirmedNewsCount": 13,
       "gossipCount": 0,
       "horizon": "tomorrow",
       "direction": "Neutral watch",
@@ -739,6 +749,11 @@
       "technicalConfidence": null,
       "lastClose": null,
       "catalysts": [
+        {
+          "label": "General Updates",
+          "type": "announcement",
+          "verified": true
+        },
         {
           "label": "Updates",
           "type": "announcement",
@@ -746,46 +761,6 @@
         },
         {
           "label": "Acquisition",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Investor Presentation",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "APL Apollo Tubes Limited",
-      "symbol": "APLAPOLLO",
-      "exchange": "NSE",
-      "confirmedNewsCount": 10,
-      "gossipCount": 0,
-      "horizon": "tomorrow",
-      "direction": "Neutral watch",
-      "predictionScore": 0.0,
-      "confidence": 55,
-      "riskLevel": "High",
-      "technicalSignal": "Unavailable",
-      "technicalConfidence": null,
-      "lastClose": null,
-      "catalysts": [
-        {
-          "label": "Updates",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Public Announcement-Open Offer",
           "type": "announcement",
           "verified": true
         }
@@ -821,6 +796,41 @@
         },
         {
           "label": "Updates",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "Acme Solar Holdings Limited",
+      "symbol": "ACMESOLAR",
+      "exchange": "NSE",
+      "confirmedNewsCount": 9,
+      "gossipCount": 0,
+      "horizon": "tomorrow",
+      "direction": "Neutral watch",
+      "predictionScore": 0.0,
+      "confidence": 55,
+      "riskLevel": "High",
+      "technicalSignal": "Unavailable",
+      "technicalConfidence": null,
+      "lastClose": null,
+      "catalysts": [
+        {
+          "label": "Copy of Newspaper Publication",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Commencement of commercial production/operations",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Shareholders meeting",
           "type": "announcement",
           "verified": true
         }
