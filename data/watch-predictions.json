@@ -1,76 +1,137 @@
 {
-  "generatedAt": "2026-12-01T06:54:58+00:00",
+  "generatedAt": "2026-12-02T05:49:01+00:00",
   "method": "Heuristic ranking from recent verified news, downweighted social gossip, exchange events, and technical indicator agreement.",
   "disclaimer": "Research shortlist only. Predictions are not guaranteed and are not investment advice.",
   "today": [
     {
-      "company": "ICICI Bank Limited",
-      "symbol": "ICICIBANK",
+      "company": "Steamhouse India Limited",
+      "symbol": "STEAMHOUSE",
+      "exchange": "NSE",
+      "confirmedNewsCount": 6,
+      "gossipCount": 0,
+      "horizon": "today",
+      "direction": "Positive watch",
+      "predictionScore": 10.9,
+      "confidence": 90,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bullish",
+      "technicalConfidence": 60,
+      "lastClose": 181.86,
+      "catalysts": [
+        {
+          "label": "Steamhouse India shares rise up to 9% after bagging GIDC order worth \u20b9409 crore - CNBC TV18",
+          "type": "contract",
+          "verified": true
+        },
+        {
+          "label": "Steamhouse India bags EPC order worth \u20b9409 crore from GIDC; everything investors should know - Upstox",
+          "type": "contract",
+          "verified": true
+        },
+        {
+          "label": "Other business matters",
+          "type": "upcoming event",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [
+        {
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRmF2N0lwYUM4ZkV6WENZQ0o2ZmpnNHNnUktvYzdaZHk2YVBrb3k3TkVSb0VKajBUdjcxUHNEWUVzeEdxNWo0NWhrd0UyN0QxWkpqalRmYTVONUtaTmR2S1l2U0VodW85MHZhMU1nOUxjWWk4NGRybmlWYXJUdkhCOXQ5ZldIdklPQXJlRnJWdnZWd0xVRm9hTl9aOUk1d3lMd09SdElWYWhHYk04RUQzdEtja1ctSjdlcmFSdHN0N3g2ZWg0R1p3MWJ1MUVMZ0ZrUG5MLTF6b9IB3AFBVV95cUxQa2dQSE8zX0tXOFVOeXJWX1FCbmNwOHc0cG0zUHRJWGxMSWZ6VnVzYWhGdnRiSjM3UWV0enBWeEdwVnVUS2ZLMzhBS3ptU3liQXhHMlR5cll6TTNMSlZOOG41bkNjR210elhjVmpheXI2Wjc0QnBkb2dqQnVtRHVCRlAySDVKd29FY1JlTm93SmExcUtOTmxFY2JjTjdEajlFSHYwb3BlX0lubkhHbnY3eEM0c1p6TnNGMmNwZkdZY0oxVHV6cE9QZjZ0WHlPYzJVWmFZX2d5b2dHSlFF?oc=5",
+          "verified": true
+        },
+        {
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZGFWb2FOT0Z6YXdtWjZjSXNhcXRvbmVSTVBRNDZuX0xvYXVQbnBLaDdCSkpWY2pScGJKTWotSTBSVXU4bGpFenlJbUNQei12ajRWdDhkNW5MN1A0S3lPWmlmSnVBRWpzU09kSlg2ck4wYldlb2tCaVZBWnFEbVE5NWYyNXVhMHVrMWY0SHdCQmJzZGppaGp5NWkyUndNcVBOUzdvNXh2S05qdEZJclhWOGU3Yl8wVHgtdloxeXBfQS1kYTNtR3V0eFdkTnFrUFhIOTBoNXh5MA?oc=5",
+          "verified": true
+        }
+      ],
+      "reason": "Fresh news and technical indicators agree."
+    },
+    {
+      "company": "Marico Limited",
+      "symbol": "MARICO",
       "exchange": "NSE",
       "confirmedNewsCount": 7,
       "gossipCount": 0,
       "horizon": "today",
       "direction": "Positive watch",
-      "predictionScore": 3.3,
+      "predictionScore": 6.2,
       "confidence": 90,
       "riskLevel": "Standard",
       "technicalSignal": "Bullish",
-      "technicalConfidence": 100,
-      "lastClose": 1658.9,
+      "technicalConfidence": 67,
+      "lastClose": 930.65,
       "catalysts": [
         {
-          "label": "Gold, ICICI Bank, India exposure: Chris Wood's market playbook - Business Standard",
+          "label": "Marico's Premium Personal Care Push Has A Skincare Gap, CEO Gupta Says",
+          "type": "results",
+          "verified": true
+        },
+        {
+          "label": "Marico Targets 50% Portfolio Share From High-Growth Categories, Says CEO Gupta",
           "type": "company news",
           "verified": true
         },
         {
-          "label": "ESOP/ESOS/ESPS",
-          "type": "announcement",
+          "label": "Marico Sees Vietnam As Growth Opportunity As It Diversifies Beyond Bangladesh",
+          "type": "company news",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [
+        {
+          "label": "NDTV Business",
+          "url": "https://www.ndtvprofit.com/markets/marico-skincare-business-portfolio-gap-saugata-gupta-12405271#publisher=newsstand",
+          "verified": true
+        },
+        {
+          "label": "NDTV Business",
+          "url": "https://www.ndtvprofit.com/markets/marico-50-percent-portfolio-high-growth-categories-saugata-gupta-12405152#publisher=newsstand",
+          "verified": true
+        },
+        {
+          "label": "NDTV Business",
+          "url": "https://www.ndtvprofit.com/markets/marico-sees-vietnam-as-growth-opportunity-as-it-diversifies-beyond-bangladesh-12405231#publisher=newsstand",
+          "verified": true
+        },
+        {
+          "label": "NDTV Business",
+          "url": "https://www.ndtvprofit.com/markets/marico-parachute-oil-copra-price-hike-volume-growth-12405116#publisher=newsstand",
+          "verified": true
+        }
+      ],
+      "reason": "Fresh news and technical indicators agree."
+    },
+    {
+      "company": "Hyundai Motor India Limited",
+      "symbol": "HYUNDAI",
+      "exchange": "NSE",
+      "confirmedNewsCount": 3,
+      "gossipCount": 0,
+      "horizon": "today",
+      "direction": "Negative watch",
+      "predictionScore": -3.3,
+      "confidence": 69,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bearish",
+      "technicalConfidence": 100,
+      "lastClose": 1969.6,
+      "catalysts": [
+        {
+          "label": "Hyundai Motor India share price rises 2% after November sales grow 5.6% YoY; exports jump 13.3% - Upstox",
+          "type": "company news",
           "verified": true
         },
         {
           "label": "Updates",
           "type": "announcement",
           "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [
-        {
-          "label": "Google News India Markets",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTkNuemVGU195bmtLLWR4Y25HSG4zbjdnMUdnVFp3UjR2d0RzWG9TTlRmRjN4NFNqenRLMmtUMTdtRGRwWUxMQ21aQUluelFYcHB6SjlYcHFPaldqSVppS1RyYzdNQm5KdXpzMHpLRjNIMXI5bWtCRXRPRERPM1BJYVJLZVBvYnl1UEVzamluNVhOZXZCcFJ1MzR5NFExNGdlMlNwNE1WeXJPd2EwdmhxZ0p2VjlfZHh3S29iMF9MWnBVYlNX0gHKAUFVX3lxTE9jVDRzMXNNOF96SkdjSWk2WEVmWUNkZE41bnUxSzQ4ZldDREVGbnRYMWJINHlQWjFUOFUtdFl5NXpZaVBNakJhZFFGbVNsdlFXZm8zMjhXeWlhTE9mV09jVThTdlY5cmQ4cEtBR1h6aVo4TEZpbmd3bmt0X0lLUHQwR1JjZHF3aEx6NklpV1hPV2dkWlU1WGhOMG1NLWpsNzZwZWMyc2JadEdJbzA4LVlJQ1lzMHBDNG5DejcwRy0zaVBpb1RZS2xTLUE?oc=5",
-          "verified": true
-        }
-      ],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "Bharat Petroleum Corporation Limited",
-      "symbol": "BPCL",
-      "exchange": "NSE",
-      "confirmedNewsCount": 6,
-      "gossipCount": 1,
-      "horizon": "today",
-      "direction": "Positive watch",
-      "predictionScore": 4.2,
-      "confidence": 72,
-      "riskLevel": "Standard",
-      "technicalSignal": "Neutral",
-      "technicalConfidence": 17,
-      "lastClose": 305.1,
-      "catalysts": [
-        {
-          "label": "BPCL Plans Major Petrochemical Complex in Andhra Pradesh | Dalmia Bharat Announces Major Share Buyback | Top Buzzing Stocks Today - Equitymaster",
-          "type": "corporate action",
-          "verified": false
         },
         {
-          "label": "BPCL: Motilal Oswal Sees Limited Re-Rating Potential Despite Expansion Plans; Here's Why",
-          "type": "corporate action",
-          "verified": true
-        },
-        {
-          "label": "Change in Management",
+          "label": "Press Release",
           "type": "announcement",
           "verified": true
         }
@@ -79,102 +140,15 @@
       "sources": [
         {
           "label": "Google News India Markets",
-          "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxQQzVUeDhWbnc2WWVYekp2dnJtZXpXeVVIVF82SkUyeWJSQTNTSURHWlBhb01adkNhOXcwdEVJZ1ZWVTdWRHY1c1lDOW0tZk4zc1VSamxvdFhUcXNNTXU1SlNPWXFuR1FxT2hlclhsdWNYaEtuUE52YnA0empNbnhMYmgxUVp4c3BJMFVlTXVPX2dlZXRJTnNmckQzVHBVSmdLYlBBeE9nWnRMZkM5M0o5MEphYndSUDBfNFNWeHdoQ2lWcE1saW5OLTZGcG1RTzZEOWNfYkhOUEhkdmpIeHlkVmQtMVJGRlUya1kzaVJ4WDA5VVdGcmJ4MDNBSVdCNGtMeWRpMmloRlRITUtqZHBpcVE2cDVrR0JFV0JWdXVRNkk0bGFnRlRZY3NyZ2ViQUVxR1NoenI1THdpdUFZR1k0azFZQWp5S3NYaElnVTdyUGt0ZjJSX3VTSGUxRnlGUFFMdEthQkp1bTFEazZSRXZCbEFWSXFja2tzZTJ3?oc=5",
-          "verified": false
-        },
-        {
-          "label": "NDTV Business",
-          "url": "https://www.ndtvprofit.com/markets/bpcl-motilal-oswal-sees-limited-re-rating-potential-despite-expansion-plans-heres-why-12400137#publisher=newsstand",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOaDRxZjdOcjBXNDNwOEMyTzdwclVhQkNCWmxhYnJ5S09FalExT3ZYMW4wUkRlcGlSaTFPVGx3VmpidzdoSmdHOXFaNjhXNmZTUVVrQ0JBRGUtcU1kRVZMaDQwd1FDeDJoTTQ2R1NUX00yd2lxUnVheW9aWkpkbUo4NzlXRE9adEZjdnI4YXFRM1ZCWHNfMkxUWWVhMnhCX3RhQWpsb1FnMVJ5S3VIRVBGS1BrZ0RNbE1kQ1k4UFFJR1dIcE45RzFOcnpnckZQSkswQUthbHhXc3VLR0QtOTJNVkd5SnpXbzV6T0tJSno0WE9GTUU?oc=5",
           "verified": true
         }
       ],
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
-      "company": "Tech Mahindra Limited",
-      "symbol": "TECHM",
-      "exchange": "NSE",
-      "confirmedNewsCount": 3,
-      "gossipCount": 0,
-      "horizon": "today",
-      "direction": "Positive watch",
-      "predictionScore": 3.3,
-      "confidence": 69,
-      "riskLevel": "Standard",
-      "technicalSignal": "Bullish",
-      "technicalConfidence": 100,
-      "lastClose": 919.7,
-      "catalysts": [
-        {
-          "label": "Stock Market Today: Sensex Sheds 700 Points, Nifty Falls 1% To 25,892; Tech Mahindra, Sun Pharma Top Losers",
-          "type": "company news",
-          "verified": true
-        },
-        {
-          "label": "General Updates",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Amalgamation/Merger",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [
-        {
-          "label": "NDTV Business",
-          "url": "https://www.ndtvprofit.com/markets/stock-market-today-sensex-opens-120-points-lower-nifty-at-26-032-95-tech-mahindra-top-loser-12399626#publisher=newsstand",
-          "verified": true
-        }
-      ],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "Asian Paints Limited",
-      "symbol": "ASIANPAINT",
-      "exchange": "NSE",
-      "confirmedNewsCount": 5,
-      "gossipCount": 0,
-      "horizon": "today",
-      "direction": "Positive watch",
-      "predictionScore": 2.2,
-      "confidence": 67,
-      "riskLevel": "Standard",
-      "technicalSignal": "Bullish",
-      "technicalConfidence": 67,
-      "lastClose": 2577.6,
-      "catalysts": [
-        {
-          "label": "Asian Paints (India) advances Monday, underperforms market - MarketWatch",
-          "type": "company news",
-          "verified": true
-        },
-        {
-          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Investor Presentation",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [
-        {
-          "label": "Google News India Markets",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR05ldVZfTXFXakJNc3VvdmFuMU41RHhmenBwRF9HUlJrODJOOVg5LXFGemRlRU41YWUtWWI4MTN2LVVZRGRNd0R2T2IwblFwSl9jMXF2bWRFVUhVbTFiQkVaX1lpc1c5UmFpV0h0OWtRbHZyV3lnRHJJYzc1UDJPcHFxVVlib05LaFpRS3dpOFRLMWd3Y04wZmlnZTZWY2cwY1lCSWNhYkJHWmFIZnA1cw?oc=5",
-          "verified": true
-        }
-      ],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "Sapphire Foods India Limited",
-      "symbol": "SAPPHIRE",
+      "company": "Tata Consultancy Services Limited",
+      "symbol": "TCS",
       "exchange": "NSE",
       "confirmedNewsCount": 2,
       "gossipCount": 0,
@@ -185,15 +159,15 @@
       "riskLevel": "Standard",
       "technicalSignal": "Bullish",
       "technicalConfidence": 100,
-      "lastClose": 210.15,
+      "lastClose": 2521.6,
       "catalysts": [
         {
-          "label": "Sapphire Foods India Limited Gets NSE, BSE Scheme Letters - Multibagg AI",
+          "label": "Stock Market Today: Sensex Tanks 1,000 Points, Nifty Falls Over 1% To 25,613; TCS Top Laggard",
           "type": "company news",
           "verified": true
         },
         {
-          "label": "Scheme of Arrangement",
+          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
           "type": "announcement",
           "verified": true
         }
@@ -201,8 +175,145 @@
       "risks": [],
       "sources": [
         {
-          "label": "Google News India Markets",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdzNHZmdWa1NXZ0NwSzlqWGphS1lsVnBUUGlrV3FZX08waXhUYnBzY2FJekxldnpXZE5CVkx4TDFJcGRLYldsbXowcWhQaUZfSDhXMFJveVIzcnFHcFRjWm1yX08yWUdYX1pnWW5Bbnc3b3B5VDh1eDc3YUNBaXM1T0tBYWZtcVJrOGJydTE2WmRxVWJ4VzB3c3pCbU45Z3FlTi1YTFRTQm1jOVhNaDhPdmhMNGk?oc=5",
+          "label": "NDTV Business",
+          "url": "https://www.ndtvprofit.com/markets/stock-market-live-today-nifty-sensex-stocks-f-o-updates-12405029#publisher=newsstand",
+          "verified": true
+        }
+      ],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "The India Cements Limited",
+      "symbol": "INDIACEM",
+      "exchange": "NSE",
+      "confirmedNewsCount": 2,
+      "gossipCount": 0,
+      "horizon": "today",
+      "direction": "Negative watch",
+      "predictionScore": -3.3,
+      "confidence": 62,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bearish",
+      "technicalConfidence": 100,
+      "lastClose": 315.4,
+      "catalysts": [
+        {
+          "label": "Trading Window",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Shareholders meeting",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "Zaggle Prepaid Ocean Services Limited",
+      "symbol": "ZAGGLE",
+      "exchange": "NSE",
+      "confirmedNewsCount": 4,
+      "gossipCount": 0,
+      "horizon": "today",
+      "direction": "Positive watch",
+      "predictionScore": 4.5,
+      "confidence": 60,
+      "riskLevel": "Standard",
+      "technicalSignal": "Unavailable",
+      "technicalConfidence": null,
+      "lastClose": null,
+      "catalysts": [
+        {
+          "label": "Updates",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Bagging/Receiving of orders/contracts",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Bagging/Receiving of orders/contracts",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "CEAT Limited",
+      "symbol": "CEATLTD",
+      "exchange": "NSE",
+      "confirmedNewsCount": 5,
+      "gossipCount": 0,
+      "horizon": "today",
+      "direction": "Negative watch",
+      "predictionScore": -3.0,
+      "confidence": 56,
+      "riskLevel": "Medium",
+      "technicalSignal": "Unavailable",
+      "technicalConfidence": null,
+      "lastClose": null,
+      "catalysts": [
+        {
+          "label": "General Updates",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [
+        {
+          "label": "Loss of Share Certificates",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Loss of Share Certificates",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Loss of Share Certificates",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "sources": [],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "Bharat Electronics Limited",
+      "symbol": "BEL",
+      "exchange": "NSE",
+      "confirmedNewsCount": 1,
+      "gossipCount": 0,
+      "horizon": "today",
+      "direction": "Positive watch",
+      "predictionScore": 3.3,
+      "confidence": 55,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bullish",
+      "technicalConfidence": 100,
+      "lastClose": 415.0,
+      "catalysts": [
+        {
+          "label": "BEL To Eternal: Motilal Oswal's Top 25 Ideas For December Across Nifty, Non-Nifty Stocks \u2014 Full List Inside",
+          "type": "company news",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [
+        {
+          "label": "NDTV Business",
+          "url": "https://www.ndtvprofit.com/markets/bel-icici-bank-dixon-technologies-eternal-adani-enterprises-mahindra-and-mahindra-shriram-finance-bse-to-meesho-motilal-oswals-25-top-ideas-for-decemb-12405269#publisher=newsstand",
           "verified": true
         }
       ],
@@ -221,7 +332,7 @@
       "riskLevel": "Standard",
       "technicalSignal": "Bearish",
       "technicalConfidence": 100,
-      "lastClose": 8.0,
+      "lastClose": 7.91,
       "catalysts": [
         {
           "label": "Financial Results",
@@ -231,6 +342,47 @@
       ],
       "risks": [],
       "sources": [],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "Oil & Natural Gas Corporation Limited",
+      "symbol": "ONGC",
+      "exchange": "NSE",
+      "confirmedNewsCount": 5,
+      "gossipCount": 0,
+      "horizon": "today",
+      "direction": "Neutral watch",
+      "predictionScore": -1.8,
+      "confidence": 55,
+      "riskLevel": "High",
+      "technicalSignal": "Bearish",
+      "technicalConfidence": 100,
+      "lastClose": 220.98,
+      "catalysts": [
+        {
+          "label": "Stock Of The Day \n\nSell HPCL Futures:\n\nSL 391 Tgt 384, 380, 375\n- Higher Crude prices are negative\n\nBuy ONGC Futures:\n\nSL 222 Tgt 228, 231, 234\n- Higher Crude prices are positive\n\n#StockOfTheDay #HPCL #ONGC #CrudeOil #AnilSinghvi #OilStocks #StockMarket - Facebook",
+          "type": "company news",
+          "verified": true
+        },
+        {
+          "label": "General Updates",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Action(s) initiated or orders passed",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [
+        {
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNLW9zVDVMYUJCSHNSR2N5cW1lUDNRSDlCMzJXZkViVVRMQjdHaW9yRi14emoxZ1RRZTRNZWpvVzJhcFlGaG1kb0F4Z1dLZEdrYUpKd0Q2Q0xUY1lGSDlNUlVJSU5JTEFoblJlUkdiZExQMFZ3TW1yZkVHS0ZQaEREZVR6SVoyeF9VQnRKNUo3MV9mWDAya3Bzc2dLUlM5X1dZajliUHN2QTBkNGM4RldVYWd4dGxadk5WblFfcUZLbjVzOU9NdmpYUDA0eWhWaE0zb04weUxkc29jNjNXNDNiNlhR?oc=5",
+          "verified": true
+        }
+      ],
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
@@ -269,172 +421,32 @@
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
-      "company": "TechEra Engineering (India) Limited",
-      "symbol": "TECHERA",
+      "company": "Bharat Petroleum Corporation Limited",
+      "symbol": "BPCL",
       "exchange": "NSE",
-      "confirmedNewsCount": 7,
+      "confirmedNewsCount": 4,
       "gossipCount": 0,
       "horizon": "today",
       "direction": "Neutral watch",
-      "predictionScore": 1.5,
+      "predictionScore": -1.5,
       "confidence": 55,
       "riskLevel": "High",
-      "technicalSignal": "Unavailable",
-      "technicalConfidence": null,
-      "lastClose": null,
+      "technicalSignal": "Bearish",
+      "technicalConfidence": 67,
+      "lastClose": 293.15,
       "catalysts": [
         {
-          "label": "Cessation",
+          "label": "Change in Management",
           "type": "announcement",
           "verified": true
         },
         {
-          "label": "Appointment",
+          "label": "Action(s) initiated or orders passed",
           "type": "announcement",
           "verified": true
         },
         {
-          "label": "Appointment",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "Sammaan Capital Limited",
-      "symbol": "SAMMAANCAP",
-      "exchange": "NSE",
-      "confirmedNewsCount": 11,
-      "gossipCount": 0,
-      "horizon": "today",
-      "direction": "Neutral watch",
-      "predictionScore": 0.0,
-      "confidence": 55,
-      "riskLevel": "High",
-      "technicalSignal": "Unavailable",
-      "technicalConfidence": null,
-      "lastClose": null,
-      "catalysts": [
-        {
-          "label": "Updates",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Updates",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Updates",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "Acme Solar Holdings Limited",
-      "symbol": "ACMESOLAR",
-      "exchange": "NSE",
-      "confirmedNewsCount": 10,
-      "gossipCount": 0,
-      "horizon": "today",
-      "direction": "Neutral watch",
-      "predictionScore": 0.0,
-      "confidence": 55,
-      "riskLevel": "High",
-      "technicalSignal": "Unavailable",
-      "technicalConfidence": null,
-      "lastClose": null,
-      "catalysts": [
-        {
-          "label": "Updates",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Commencement of commercial production/operations",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Copy of Newspaper Publication",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "Flair Writing Industries Limited",
-      "symbol": "FLAIR",
-      "exchange": "NSE",
-      "confirmedNewsCount": 10,
-      "gossipCount": 0,
-      "horizon": "today",
-      "direction": "Neutral watch",
-      "predictionScore": 0.0,
-      "confidence": 55,
-      "riskLevel": "High",
-      "technicalSignal": "Unavailable",
-      "technicalConfidence": null,
-      "lastClose": null,
-      "catalysts": [
-        {
-          "label": "Updates",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Updates",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Updates",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "Maxwell Engineering Solutions Limited",
-      "symbol": "MAXENGS",
-      "exchange": "NSE",
-      "confirmedNewsCount": 9,
-      "gossipCount": 0,
-      "horizon": "today",
-      "direction": "Neutral watch",
-      "predictionScore": 0.0,
-      "confidence": 55,
-      "riskLevel": "High",
-      "technicalSignal": "Unavailable",
-      "technicalConfidence": null,
-      "lastClose": null,
-      "catalysts": [
-        {
-          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Press Release",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Related Party Transactions",
+          "label": "Capacity addition",
           "type": "announcement",
           "verified": true
         }
@@ -446,33 +458,33 @@
   ],
   "tomorrow": [
     {
-      "company": "ICICI Bank Limited",
-      "symbol": "ICICIBANK",
+      "company": "Steamhouse India Limited",
+      "symbol": "STEAMHOUSE",
       "exchange": "NSE",
-      "confirmedNewsCount": 7,
+      "confirmedNewsCount": 6,
       "gossipCount": 0,
       "horizon": "tomorrow",
       "direction": "Positive watch",
-      "predictionScore": 4.8,
+      "predictionScore": 11.6,
       "confidence": 90,
       "riskLevel": "Standard",
       "technicalSignal": "Bullish",
-      "technicalConfidence": 100,
-      "lastClose": 1658.9,
+      "technicalConfidence": 60,
+      "lastClose": 181.86,
       "catalysts": [
         {
-          "label": "Gold, ICICI Bank, India exposure: Chris Wood's market playbook - Business Standard",
-          "type": "company news",
+          "label": "Steamhouse India shares rise up to 9% after bagging GIDC order worth \u20b9409 crore - CNBC TV18",
+          "type": "contract",
           "verified": true
         },
         {
-          "label": "ESOP/ESOS/ESPS",
-          "type": "announcement",
+          "label": "Steamhouse India bags EPC order worth \u20b9409 crore from GIDC; everything investors should know - Upstox",
+          "type": "contract",
           "verified": true
         },
         {
-          "label": "Updates",
-          "type": "announcement",
+          "label": "Other business matters",
+          "type": "upcoming event",
           "verified": true
         }
       ],
@@ -480,29 +492,90 @@
       "sources": [
         {
           "label": "Google News India Markets",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTkNuemVGU195bmtLLWR4Y25HSG4zbjdnMUdnVFp3UjR2d0RzWG9TTlRmRjN4NFNqenRLMmtUMTdtRGRwWUxMQ21aQUluelFYcHB6SjlYcHFPaldqSVppS1RyYzdNQm5KdXpzMHpLRjNIMXI5bWtCRXRPRERPM1BJYVJLZVBvYnl1UEVzamluNVhOZXZCcFJ1MzR5NFExNGdlMlNwNE1WeXJPd2EwdmhxZ0p2VjlfZHh3S29iMF9MWnBVYlNX0gHKAUFVX3lxTE9jVDRzMXNNOF96SkdjSWk2WEVmWUNkZE41bnUxSzQ4ZldDREVGbnRYMWJINHlQWjFUOFUtdFl5NXpZaVBNakJhZFFGbVNsdlFXZm8zMjhXeWlhTE9mV09jVThTdlY5cmQ4cEtBR1h6aVo4TEZpbmd3bmt0X0lLUHQwR1JjZHF3aEx6NklpV1hPV2dkWlU1WGhOMG1NLWpsNzZwZWMyc2JadEdJbzA4LVlJQ1lzMHBDNG5DejcwRy0zaVBpb1RZS2xTLUE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRmF2N0lwYUM4ZkV6WENZQ0o2ZmpnNHNnUktvYzdaZHk2YVBrb3k3TkVSb0VKajBUdjcxUHNEWUVzeEdxNWo0NWhrd0UyN0QxWkpqalRmYTVONUtaTmR2S1l2U0VodW85MHZhMU1nOUxjWWk4NGRybmlWYXJUdkhCOXQ5ZldIdklPQXJlRnJWdnZWd0xVRm9hTl9aOUk1d3lMd09SdElWYWhHYk04RUQzdEtja1ctSjdlcmFSdHN0N3g2ZWg0R1p3MWJ1MUVMZ0ZrUG5MLTF6b9IB3AFBVV95cUxQa2dQSE8zX0tXOFVOeXJWX1FCbmNwOHc0cG0zUHRJWGxMSWZ6VnVzYWhGdnRiSjM3UWV0enBWeEdwVnVUS2ZLMzhBS3ptU3liQXhHMlR5cll6TTNMSlZOOG41bkNjR210elhjVmpheXI2Wjc0QnBkb2dqQnVtRHVCRlAySDVKd29FY1JlTm93SmExcUtOTmxFY2JjTjdEajlFSHYwb3BlX0lubkhHbnY3eEM0c1p6TnNGMmNwZkdZY0oxVHV6cE9QZjZ0WHlPYzJVWmFZX2d5b2dHSlFF?oc=5",
+          "verified": true
+        },
+        {
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZGFWb2FOT0Z6YXdtWjZjSXNhcXRvbmVSTVBRNDZuX0xvYXVQbnBLaDdCSkpWY2pScGJKTWotSTBSVXU4bGpFenlJbUNQei12ajRWdDhkNW5MN1A0S3lPWmlmSnVBRWpzU09kSlg2ck4wYldlb2tCaVZBWnFEbVE5NWYyNXVhMHVrMWY0SHdCQmJzZGppaGp5NWkyUndNcVBOUzdvNXh2S05qdEZJclhWOGU3Yl8wVHgtdloxeXBfQS1kYTNtR3V0eFdkTnFrUFhIOTBoNXh5MA?oc=5",
           "verified": true
         }
       ],
-      "reason": "Mixed news and technical evidence; monitor carefully."
+      "reason": "Fresh news and technical indicators agree."
     },
     {
-      "company": "Tech Mahindra Limited",
-      "symbol": "TECHM",
+      "company": "Marico Limited",
+      "symbol": "MARICO",
       "exchange": "NSE",
-      "confirmedNewsCount": 3,
+      "confirmedNewsCount": 7,
       "gossipCount": 0,
       "horizon": "tomorrow",
       "direction": "Positive watch",
-      "predictionScore": 4.8,
-      "confidence": 80,
+      "predictionScore": 7.2,
+      "confidence": 90,
       "riskLevel": "Standard",
       "technicalSignal": "Bullish",
-      "technicalConfidence": 100,
-      "lastClose": 919.7,
+      "technicalConfidence": 67,
+      "lastClose": 930.65,
       "catalysts": [
         {
-          "label": "Stock Market Today: Sensex Sheds 700 Points, Nifty Falls 1% To 25,892; Tech Mahindra, Sun Pharma Top Losers",
+          "label": "Marico's Premium Personal Care Push Has A Skincare Gap, CEO Gupta Says",
+          "type": "results",
+          "verified": true
+        },
+        {
+          "label": "Marico Targets 50% Portfolio Share From High-Growth Categories, Says CEO Gupta",
+          "type": "company news",
+          "verified": true
+        },
+        {
+          "label": "Marico Sees Vietnam As Growth Opportunity As It Diversifies Beyond Bangladesh",
+          "type": "company news",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [
+        {
+          "label": "NDTV Business",
+          "url": "https://www.ndtvprofit.com/markets/marico-skincare-business-portfolio-gap-saugata-gupta-12405271#publisher=newsstand",
+          "verified": true
+        },
+        {
+          "label": "NDTV Business",
+          "url": "https://www.ndtvprofit.com/markets/marico-50-percent-portfolio-high-growth-categories-saugata-gupta-12405152#publisher=newsstand",
+          "verified": true
+        },
+        {
+          "label": "NDTV Business",
+          "url": "https://www.ndtvprofit.com/markets/marico-sees-vietnam-as-growth-opportunity-as-it-diversifies-beyond-bangladesh-12405231#publisher=newsstand",
+          "verified": true
+        },
+        {
+          "label": "NDTV Business",
+          "url": "https://www.ndtvprofit.com/markets/marico-parachute-oil-copra-price-hike-volume-growth-12405116#publisher=newsstand",
+          "verified": true
+        }
+      ],
+      "reason": "Fresh news and technical indicators agree."
+    },
+    {
+      "company": "Oil & Natural Gas Corporation Limited",
+      "symbol": "ONGC",
+      "exchange": "NSE",
+      "confirmedNewsCount": 5,
+      "gossipCount": 0,
+      "horizon": "tomorrow",
+      "direction": "Negative watch",
+      "predictionScore": -3.3,
+      "confidence": 83,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bearish",
+      "technicalConfidence": 100,
+      "lastClose": 220.98,
+      "catalysts": [
+        {
+          "label": "Stock Of The Day \n\nSell HPCL Futures:\n\nSL 391 Tgt 384, 380, 375\n- Higher Crude prices are negative\n\nBuy ONGC Futures:\n\nSL 222 Tgt 228, 231, 234\n- Higher Crude prices are positive\n\n#StockOfTheDay #HPCL #ONGC #CrudeOil #AnilSinghvi #OilStocks #StockMarket - Facebook",
           "type": "company news",
           "verified": true
         },
@@ -512,48 +585,7 @@
           "verified": true
         },
         {
-          "label": "Amalgamation/Merger",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [
-        {
-          "label": "NDTV Business",
-          "url": "https://www.ndtvprofit.com/markets/stock-market-today-sensex-opens-120-points-lower-nifty-at-26-032-95-tech-mahindra-top-loser-12399626#publisher=newsstand",
-          "verified": true
-        }
-      ],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "Asian Paints Limited",
-      "symbol": "ASIANPAINT",
-      "exchange": "NSE",
-      "confirmedNewsCount": 5,
-      "gossipCount": 0,
-      "horizon": "tomorrow",
-      "direction": "Positive watch",
-      "predictionScore": 3.2,
-      "confidence": 74,
-      "riskLevel": "Standard",
-      "technicalSignal": "Bullish",
-      "technicalConfidence": 67,
-      "lastClose": 2577.6,
-      "catalysts": [
-        {
-          "label": "Asian Paints (India) advances Monday, underperforms market - MarketWatch",
-          "type": "company news",
-          "verified": true
-        },
-        {
-          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Investor Presentation",
+          "label": "Action(s) initiated or orders passed",
           "type": "announcement",
           "verified": true
         }
@@ -562,15 +594,56 @@
       "sources": [
         {
           "label": "Google News India Markets",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR05ldVZfTXFXakJNc3VvdmFuMU41RHhmenBwRF9HUlJrODJOOVg5LXFGemRlRU41YWUtWWI4MTN2LVVZRGRNd0R2T2IwblFwSl9jMXF2bWRFVUhVbTFiQkVaX1lpc1c5UmFpV0h0OWtRbHZyV3lnRHJJYzc1UDJPcHFxVVlib05LaFpRS3dpOFRLMWd3Y04wZmlnZTZWY2cwY1lCSWNhYkJHWmFIZnA1cw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNLW9zVDVMYUJCSHNSR2N5cW1lUDNRSDlCMzJXZkViVVRMQjdHaW9yRi14emoxZ1RRZTRNZWpvVzJhcFlGaG1kb0F4Z1dLZEdrYUpKd0Q2Q0xUY1lGSDlNUlVJSU5JTEFoblJlUkdiZExQMFZ3TW1yZkVHS0ZQaEREZVR6SVoyeF9VQnRKNUo3MV9mWDAya3Bzc2dLUlM5X1dZajliUHN2QTBkNGM4RldVYWd4dGxadk5WblFfcUZLbjVzOU9NdmpYUDA0eWhWaE0zb04weUxkc29jNjNXNDNiNlhR?oc=5",
           "verified": true
         }
       ],
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
-      "company": "Sapphire Foods India Limited",
-      "symbol": "SAPPHIRE",
+      "company": "Hyundai Motor India Limited",
+      "symbol": "HYUNDAI",
+      "exchange": "NSE",
+      "confirmedNewsCount": 3,
+      "gossipCount": 0,
+      "horizon": "tomorrow",
+      "direction": "Negative watch",
+      "predictionScore": -4.8,
+      "confidence": 80,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bearish",
+      "technicalConfidence": 100,
+      "lastClose": 1969.6,
+      "catalysts": [
+        {
+          "label": "Hyundai Motor India share price rises 2% after November sales grow 5.6% YoY; exports jump 13.3% - Upstox",
+          "type": "company news",
+          "verified": true
+        },
+        {
+          "label": "Updates",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Press Release",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [
+        {
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOaDRxZjdOcjBXNDNwOEMyTzdwclVhQkNCWmxhYnJ5S09FalExT3ZYMW4wUkRlcGlSaTFPVGx3VmpidzdoSmdHOXFaNjhXNmZTUVVrQ0JBRGUtcU1kRVZMaDQwd1FDeDJoTTQ2R1NUX00yd2lxUnVheW9aWkpkbUo4NzlXRE9adEZjdnI4YXFRM1ZCWHNfMkxUWWVhMnhCX3RhQWpsb1FnMVJ5S3VIRVBGS1BrZ0RNbE1kQ1k4UFFJR1dIcE45RzFOcnpnckZQSkswQUthbHhXc3VLR0QtOTJNVkd5SnpXbzV6T0tJSno0WE9GTUU?oc=5",
+          "verified": true
+        }
+      ],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "Tata Consultancy Services Limited",
+      "symbol": "TCS",
       "exchange": "NSE",
       "confirmedNewsCount": 2,
       "gossipCount": 0,
@@ -581,15 +654,15 @@
       "riskLevel": "Standard",
       "technicalSignal": "Bullish",
       "technicalConfidence": 100,
-      "lastClose": 210.15,
+      "lastClose": 2521.6,
       "catalysts": [
         {
-          "label": "Sapphire Foods India Limited Gets NSE, BSE Scheme Letters - Multibagg AI",
+          "label": "Stock Market Today: Sensex Tanks 1,000 Points, Nifty Falls Over 1% To 25,613; TCS Top Laggard",
           "type": "company news",
           "verified": true
         },
         {
-          "label": "Scheme of Arrangement",
+          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
           "type": "announcement",
           "verified": true
         }
@@ -597,54 +670,69 @@
       "risks": [],
       "sources": [
         {
-          "label": "Google News India Markets",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdzNHZmdWa1NXZ0NwSzlqWGphS1lsVnBUUGlrV3FZX08waXhUYnBzY2FJekxldnpXZE5CVkx4TDFJcGRLYldsbXowcWhQaUZfSDhXMFJveVIzcnFHcFRjWm1yX08yWUdYX1pnWW5Bbnc3b3B5VDh1eDc3YUNBaXM1T0tBYWZtcVJrOGJydTE2WmRxVWJ4VzB3c3pCbU45Z3FlTi1YTFRTQm1jOVhNaDhPdmhMNGk?oc=5",
+          "label": "NDTV Business",
+          "url": "https://www.ndtvprofit.com/markets/stock-market-live-today-nifty-sensex-stocks-f-o-updates-12405029#publisher=newsstand",
           "verified": true
         }
       ],
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
-      "company": "Bharat Petroleum Corporation Limited",
-      "symbol": "BPCL",
+      "company": "The India Cements Limited",
+      "symbol": "INDIACEM",
       "exchange": "NSE",
-      "confirmedNewsCount": 6,
-      "gossipCount": 1,
+      "confirmedNewsCount": 2,
+      "gossipCount": 0,
       "horizon": "tomorrow",
-      "direction": "Positive watch",
-      "predictionScore": 4.0,
-      "confidence": 70,
+      "direction": "Negative watch",
+      "predictionScore": -4.8,
+      "confidence": 73,
       "riskLevel": "Standard",
-      "technicalSignal": "Neutral",
-      "technicalConfidence": 17,
-      "lastClose": 305.1,
+      "technicalSignal": "Bearish",
+      "technicalConfidence": 100,
+      "lastClose": 315.4,
       "catalysts": [
         {
-          "label": "BPCL Plans Major Petrochemical Complex in Andhra Pradesh | Dalmia Bharat Announces Major Share Buyback | Top Buzzing Stocks Today - Equitymaster",
-          "type": "corporate action",
-          "verified": false
-        },
-        {
-          "label": "BPCL: Motilal Oswal Sees Limited Re-Rating Potential Despite Expansion Plans; Here's Why",
-          "type": "corporate action",
+          "label": "Trading Window",
+          "type": "announcement",
           "verified": true
         },
         {
-          "label": "Change in Management",
+          "label": "Shareholders meeting",
           "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "Bharat Electronics Limited",
+      "symbol": "BEL",
+      "exchange": "NSE",
+      "confirmedNewsCount": 1,
+      "gossipCount": 0,
+      "horizon": "tomorrow",
+      "direction": "Positive watch",
+      "predictionScore": 4.8,
+      "confidence": 66,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bullish",
+      "technicalConfidence": 100,
+      "lastClose": 415.0,
+      "catalysts": [
+        {
+          "label": "BEL To Eternal: Motilal Oswal's Top 25 Ideas For December Across Nifty, Non-Nifty Stocks \u2014 Full List Inside",
+          "type": "company news",
           "verified": true
         }
       ],
       "risks": [],
       "sources": [
         {
-          "label": "Google News India Markets",
-          "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxQQzVUeDhWbnc2WWVYekp2dnJtZXpXeVVIVF82SkUyeWJSQTNTSURHWlBhb01adkNhOXcwdEVJZ1ZWVTdWRHY1c1lDOW0tZk4zc1VSamxvdFhUcXNNTXU1SlNPWXFuR1FxT2hlclhsdWNYaEtuUE52YnA0empNbnhMYmgxUVp4c3BJMFVlTXVPX2dlZXRJTnNmckQzVHBVSmdLYlBBeE9nWnRMZkM5M0o5MEphYndSUDBfNFNWeHdoQ2lWcE1saW5OLTZGcG1RTzZEOWNfYkhOUEhkdmpIeHlkVmQtMVJGRlUya1kzaVJ4WDA5VVdGcmJ4MDNBSVdCNGtMeWRpMmloRlRITUtqZHBpcVE2cDVrR0JFV0JWdXVRNkk0bGFnRlRZY3NyZ2ViQUVxR1NoenI1THdpdUFZR1k0azFZQWp5S3NYaElnVTdyUGt0ZjJSX3VTSGUxRnlGUFFMdEthQkp1bTFEazZSRXZCbEFWSXFja2tzZTJ3?oc=5",
-          "verified": false
-        },
-        {
           "label": "NDTV Business",
-          "url": "https://www.ndtvprofit.com/markets/bpcl-motilal-oswal-sees-limited-re-rating-potential-despite-expansion-plans-heres-why-12400137#publisher=newsstand",
+          "url": "https://www.ndtvprofit.com/markets/bel-icici-bank-dixon-technologies-eternal-adani-enterprises-mahindra-and-mahindra-shriram-finance-bse-to-meesho-motilal-oswals-25-top-ideas-for-decemb-12405269#publisher=newsstand",
           "verified": true
         }
       ],
@@ -663,7 +751,7 @@
       "riskLevel": "Standard",
       "technicalSignal": "Bearish",
       "technicalConfidence": 100,
-      "lastClose": 8.0,
+      "lastClose": 7.91,
       "catalysts": [
         {
           "label": "Financial Results",
@@ -676,27 +764,92 @@
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
-      "company": "Siemens Energy India Limited",
-      "symbol": "ENRIN",
+      "company": "Bharat Petroleum Corporation Limited",
+      "symbol": "BPCL",
       "exchange": "NSE",
-      "confirmedNewsCount": 7,
+      "confirmedNewsCount": 4,
       "gossipCount": 0,
       "horizon": "tomorrow",
-      "direction": "Neutral watch",
-      "predictionScore": 1.5,
-      "confidence": 55,
-      "riskLevel": "High",
+      "direction": "Negative watch",
+      "predictionScore": -2.5,
+      "confidence": 62,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bearish",
+      "technicalConfidence": 67,
+      "lastClose": 293.15,
+      "catalysts": [
+        {
+          "label": "Change in Management",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Action(s) initiated or orders passed",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Capacity addition",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "Zaggle Prepaid Ocean Services Limited",
+      "symbol": "ZAGGLE",
+      "exchange": "NSE",
+      "confirmedNewsCount": 4,
+      "gossipCount": 0,
+      "horizon": "tomorrow",
+      "direction": "Positive watch",
+      "predictionScore": 4.5,
+      "confidence": 60,
+      "riskLevel": "Standard",
       "technicalSignal": "Unavailable",
       "technicalConfidence": null,
       "lastClose": null,
       "catalysts": [
         {
-          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
+          "label": "Updates",
           "type": "announcement",
           "verified": true
         },
         {
-          "label": "Copy of Newspaper Publication",
+          "label": "Bagging/Receiving of orders/contracts",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Bagging/Receiving of orders/contracts",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "Asian Paints Limited",
+      "symbol": "ASIANPAINT",
+      "exchange": "NSE",
+      "confirmedNewsCount": 3,
+      "gossipCount": 0,
+      "horizon": "tomorrow",
+      "direction": "Positive watch",
+      "predictionScore": 3.2,
+      "confidence": 60,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bullish",
+      "technicalConfidence": 67,
+      "lastClose": 2545.0,
+      "catalysts": [
+        {
+          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
           "type": "announcement",
           "verified": true
         },
@@ -704,184 +857,55 @@
           "label": "Investor Presentation",
           "type": "announcement",
           "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "TechEra Engineering (India) Limited",
-      "symbol": "TECHERA",
-      "exchange": "NSE",
-      "confirmedNewsCount": 7,
-      "gossipCount": 0,
-      "horizon": "tomorrow",
-      "direction": "Neutral watch",
-      "predictionScore": 1.5,
-      "confidence": 55,
-      "riskLevel": "High",
-      "technicalSignal": "Unavailable",
-      "technicalConfidence": null,
-      "lastClose": null,
-      "catalysts": [
-        {
-          "label": "Cessation",
-          "type": "announcement",
-          "verified": true
         },
-        {
-          "label": "Appointment",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Appointment",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "Sammaan Capital Limited",
-      "symbol": "SAMMAANCAP",
-      "exchange": "NSE",
-      "confirmedNewsCount": 11,
-      "gossipCount": 0,
-      "horizon": "tomorrow",
-      "direction": "Neutral watch",
-      "predictionScore": 0.0,
-      "confidence": 55,
-      "riskLevel": "High",
-      "technicalSignal": "Unavailable",
-      "technicalConfidence": null,
-      "lastClose": null,
-      "catalysts": [
-        {
-          "label": "Updates",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Updates",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Updates",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "Acme Solar Holdings Limited",
-      "symbol": "ACMESOLAR",
-      "exchange": "NSE",
-      "confirmedNewsCount": 10,
-      "gossipCount": 0,
-      "horizon": "tomorrow",
-      "direction": "Neutral watch",
-      "predictionScore": 0.0,
-      "confidence": 55,
-      "riskLevel": "High",
-      "technicalSignal": "Unavailable",
-      "technicalConfidence": null,
-      "lastClose": null,
-      "catalysts": [
-        {
-          "label": "Updates",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Commencement of commercial production/operations",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Copy of Newspaper Publication",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "Flair Writing Industries Limited",
-      "symbol": "FLAIR",
-      "exchange": "NSE",
-      "confirmedNewsCount": 10,
-      "gossipCount": 0,
-      "horizon": "tomorrow",
-      "direction": "Neutral watch",
-      "predictionScore": 0.0,
-      "confidence": 55,
-      "riskLevel": "High",
-      "technicalSignal": "Unavailable",
-      "technicalConfidence": null,
-      "lastClose": null,
-      "catalysts": [
-        {
-          "label": "Updates",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Updates",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Updates",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "Maxwell Engineering Solutions Limited",
-      "symbol": "MAXENGS",
-      "exchange": "NSE",
-      "confirmedNewsCount": 9,
-      "gossipCount": 0,
-      "horizon": "tomorrow",
-      "direction": "Neutral watch",
-      "predictionScore": 0.0,
-      "confidence": 55,
-      "riskLevel": "High",
-      "technicalSignal": "Unavailable",
-      "technicalConfidence": null,
-      "lastClose": null,
-      "catalysts": [
         {
           "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
           "type": "announcement",
           "verified": true
-        },
+        }
+      ],
+      "risks": [],
+      "sources": [],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "CEAT Limited",
+      "symbol": "CEATLTD",
+      "exchange": "NSE",
+      "confirmedNewsCount": 5,
+      "gossipCount": 0,
+      "horizon": "tomorrow",
+      "direction": "Negative watch",
+      "predictionScore": -3.0,
+      "confidence": 56,
+      "riskLevel": "Medium",
+      "technicalSignal": "Unavailable",
+      "technicalConfidence": null,
+      "lastClose": null,
+      "catalysts": [
         {
-          "label": "Press Release",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Related Party Transactions",
+          "label": "General Updates",
           "type": "announcement",
           "verified": true
         }
       ],
-      "risks": [],
+      "risks": [
+        {
+          "label": "Loss of Share Certificates",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Loss of Share Certificates",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Loss of Share Certificates",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
       "sources": [],
       "reason": "Mixed news and technical evidence; monitor carefully."
     }
