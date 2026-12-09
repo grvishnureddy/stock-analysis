@@ -11,6 +11,16 @@ const demoResults = [
 
 const storageKey = "quarterwatch-results-v1";
 const watchKey = "quarterwatch-watchlist-v1";
+// NSE/CML/77724: symbol and legal name changed effective 2026-12-08.
+const renamedCompanies = new Map([
+  ["NSE:MAHSCOOTER", {
+    exchange: "NSE", symbol: "BAJAJNIV", company: "Bajaj Nivesh Limited",
+    previousSymbol: "MAHSCOOTER", previousCompany: "Maharashtra Scooters Limited"
+  }]
+]);
+const renamesByCurrentKey = new Map([...renamedCompanies.values()].map(item => [
+  `${item.exchange}:${item.symbol}`, item
+]));
 const settingsKey = "quarterwatch-settings-v1";
 const generatedFeedUrl = "data/results.json";
 const newsFeedUrl = "data/news.json";
@@ -35,6 +45,9 @@ let currentUser = null;
 let practicePositions = JSON.parse(localStorage.getItem(practicePositionsKey) || "[]");
 let practiceHistory = JSON.parse(localStorage.getItem(practiceHistoryKey) || "[]");
 let watchlist = new Set(JSON.parse(localStorage.getItem(watchKey) || "[]"));
+if (migrateRenamedWatches(watchlist)) {
+  localStorage.setItem(watchKey, JSON.stringify([...watchlist]));
+}
 let view = "list";
 let calendarDate = new Date();
 let jobPollTimer = null;
@@ -66,8 +79,66 @@ function save() {
   localStorage.setItem(watchKey, JSON.stringify([...watchlist]));
 }
 
+function canonicalSymbol(exchange, symbol) {
+  return renamedCompanies.get(`${exchange}:${symbol}`)?.symbol ?? symbol;
+}
+
 function companyKey(exchange, symbol) {
-  return `${exchange}:${symbol}`;
+  return `${exchange}:${canonicalSymbol(exchange, symbol)}`;
+}
+
+function findIndexedCompany(symbol, exchange) {
+  const key = companyKey(exchange, symbol);
+  return companyIndex().find(item => companyKey(item.exchange, item.symbol) === key);
+}
+
+function matchesCompany(item, symbol, exchange) {
+  return companyKey(item.exchange, item.symbol) === companyKey(exchange, symbol);
+}
+
+function companySearchText(item) {
+  const rename = renamesByCurrentKey.get(companyKey(item.exchange, item.symbol));
+  return (rename
+    ? `${item.company} ${item.symbol} ${rename.company} ${rename.symbol} ${rename.previousCompany} ${rename.previousSymbol}`
+    : `${item.company} ${item.symbol}`).toLowerCase();
+}
+
+function migrateRenamedWatches(watches) {
+  let changed = false;
+  for (const [oldKey, rename] of renamedCompanies) {
+    const removedQualified = watches.delete(oldKey);
+    const removedLegacy = watches.delete(rename.previousSymbol);
+    if (removedQualified || removedLegacy) {
+      watches.add(companyKey(rename.exchange, rename.symbol));
+      changed = true;
+    }
+  }
+  return changed;
+}
+
+// Keep source rows unchanged. Only suppress duplicate source URLs for a renamed issuer.
+function dedupeRenamedCompanyNews(items) {
+  const seen = new Set();
+  return items.filter(item => {
+    const key = companyKey(item.exchange, item.symbol);
+    const url = item.url?.trim();
+    if (!url || !renamesByCurrentKey.has(key)) return true;
+    const filing = JSON.stringify([key, url]);
+    if (seen.has(filing)) return false;
+    seen.add(filing);
+    return true;
+  });
+}
+
+function companyFinancial(symbol, exchange) {
+  const rows = financialItems.filter(item => matchesCompany(item, symbol, exchange));
+  if (!renamesByCurrentKey.has(companyKey(exchange, symbol))) return rows[0];
+  const currentSymbol = canonicalSymbol(exchange, symbol);
+  return rows.reduce((latest, row) => {
+    if (!latest || (row.periodEnded || "") > (latest.periodEnded || "")) return row;
+    if (row.periodEnded === latest.periodEnded && row.symbol === currentSymbol && latest.symbol !== currentSymbol) return row;
+    return latest;
+  }, undefined);
 }
 
 function isWatched(item) {
@@ -107,8 +178,13 @@ function formatDate(value) {
 function companyIndex() {
   const companies = new Map();
   for (const item of [...financialItems, ...newsItems, ...results]) {
-    const key = `${item.exchange}:${item.symbol}`;
-    if (!companies.has(key)) companies.set(key, { company: item.company, symbol: item.symbol, exchange: item.exchange });
+    const key = companyKey(item.exchange, item.symbol);
+    const rename = renamesByCurrentKey.get(key);
+    if (!companies.has(key)) companies.set(key, {
+      company: rename?.company ?? item.company,
+      symbol: rename?.symbol ?? item.symbol,
+      exchange: item.exchange
+    });
   }
   return [...companies.values()].sort((a, b) => a.company.localeCompare(b.company));
 }
@@ -119,7 +195,7 @@ function renderCompanySearch() {
     $("companySearchResults").hidden = true;
     return;
   }
-  const matches = companyIndex().filter(item => item.company.toLowerCase().includes(term) || item.symbol.toLowerCase().includes(term)).slice(0, 20);
+  const matches = companyIndex().filter(item => companySearchText(item).includes(term)).slice(0, 20);
   $("companySearchResults").innerHTML = matches.map(item => `<button class="search-result" data-search-symbol="${escapeHtml(item.symbol)}" data-search-exchange="${escapeHtml(item.exchange)}"><span><strong>${escapeHtml(item.company)}</strong><small>${escapeHtml(item.symbol)}</small></span><small>${escapeHtml(item.exchange)}</small></button>`).join("");
   $("companySearchResults").hidden = matches.length === 0;
 }
@@ -129,7 +205,7 @@ function filteredResults() {
   const exchange = $("exchangeFilter").value;
   const status = $("statusFilter").value;
   return results.filter(item => {
-    const matchesTerm = !term || item.company.toLowerCase().includes(term) || item.symbol.toLowerCase().includes(term);
+    const matchesTerm = !term || companySearchText(item).includes(term);
     return matchesTerm && (!exchange || item.exchange === exchange) && (!status || item.status === status) && (view !== "watchlist" || isWatched(item));
   }).sort((a, b) => a.date.localeCompare(b.date));
 }
@@ -161,18 +237,18 @@ function renderTable() {
 function renderCompanyDirectory() {
   const term = $("searchInput").value.trim().toLowerCase();
   const exchange = $("exchangeFilter").value;
-  const companies = companyIndex().filter(item => (!term || `${item.company} ${item.symbol}`.toLowerCase().includes(term)) && (!exchange || item.exchange === exchange) && (view !== "watchlist" || isWatched(item)));
-  const financialByCompany = new Map(financialItems.map(item => [`${item.exchange}:${item.symbol}`, item]));
-  const resultByCompany = new Map(results.map(item => [`${item.exchange}:${item.symbol}`, item]));
+  const companies = companyIndex().filter(item => (!term || companySearchText(item).includes(term)) && (!exchange || item.exchange === exchange) && (view !== "watchlist" || isWatched(item)));
+  const financialByCompany = new Map(financialItems.map(item => [companyKey(item.exchange, item.symbol), item]));
+  const resultByCompany = new Map(results.map(item => [companyKey(item.exchange, item.symbol), item]));
   const filingCounts = new Map();
   newsItems.forEach(item => {
-    const key = `${item.exchange}:${item.symbol}`;
+    const key = companyKey(item.exchange, item.symbol);
     filingCounts.set(key, (filingCounts.get(key) || 0) + 1);
   });
   $("companyDirectorySummary").textContent = view === "watchlist" ? `${companies.length.toLocaleString("en-IN")} saved companies` : `${companies.length.toLocaleString("en-IN")} companies indexed`;
   $("companyDirectoryBody").innerHTML = companies.slice(0, 1500).map(item => {
-    const key = `${item.exchange}:${item.symbol}`;
-    const financial = financialByCompany.get(key);
+    const key = companyKey(item.exchange, item.symbol);
+    const financial = renamesByCurrentKey.has(key) ? companyFinancial(item.symbol, item.exchange) : financialByCompany.get(key);
     const filings = filingCounts.get(key) || 0;
     const upcoming = resultByCompany.get(key);
     return `<tr data-directory-symbol="${escapeHtml(item.symbol)}" data-directory-exchange="${escapeHtml(item.exchange)}"><td data-label="Company"><div class="company-cell"><span class="company-logo">${escapeHtml(initials(item.company))}</span><div><strong>${escapeHtml(item.company)}</strong><small>${escapeHtml(item.symbol)}</small></div></div></td><td data-label="Exchange">${escapeHtml(item.exchange)}</td><td data-label="Latest quarter">${financial ? escapeHtml(financial.quarter) : "—"}</td><td data-label="Recent filings">${filings}</td><td data-label="Upcoming result">${upcoming ? formatDate(upcoming.date) : "Not announced"}</td></tr>`;
@@ -198,7 +274,7 @@ function filteredNews() {
   const term = $("searchInput").value.trim().toLowerCase();
   const exchange = $("exchangeFilter").value;
   return newsItems.filter(item => {
-    const searchable = `${item.company} ${item.symbol} ${item.headline} ${item.summary}`.toLowerCase();
+    const searchable = `${companySearchText(item)} ${item.headline} ${item.summary}`.toLowerCase();
     return (!term || searchable.includes(term)) && (!exchange || item.exchange === exchange);
   });
 }
@@ -381,8 +457,9 @@ function openStockChart(item) {
   $("paperEntry").value = currentPracticePrice(item.symbol, item.exchange, item.close);
   $("paperExit").value = item.signal === "Bullish" ? item.resistance20d : item.signal === "Bearish" ? item.support20d : item.close;
   const suffix = item.exchange === "NSE" ? ".NS" : ".BO";
-  $("yahooChartLink").href = `https://finance.yahoo.com/quote/${encodeURIComponent(item.symbol + suffix)}/chart/`;
-  $("nseChartLink").href = item.exchange === "NSE" ? `https://www.nseindia.com/get-quotes/equity?symbol=${encodeURIComponent(item.symbol)}` : `https://www.bseindia.com/stock-share-price/x/${encodeURIComponent(item.symbol)}/`;
+  const quoteSymbol = canonicalSymbol(item.exchange, item.symbol);
+  $("yahooChartLink").href = `https://finance.yahoo.com/quote/${encodeURIComponent(quoteSymbol + suffix)}/chart/`;
+  $("nseChartLink").href = item.exchange === "NSE" ? `https://www.nseindia.com/get-quotes/equity?symbol=${encodeURIComponent(quoteSymbol)}` : `https://www.bseindia.com/stock-share-price/x/${encodeURIComponent(item.symbol)}/`;
   $("nseChartLink").textContent = `${item.exchange} chart`;
   renderPriceChart(item);
   calculatePaperTrade();
@@ -403,12 +480,12 @@ function comparison(current, previous) {
 }
 
 function openCompanyDetail(symbol, exchange) {
-  const company = results.find(item => item.symbol === symbol && item.exchange === exchange) || newsItems.find(item => item.symbol === symbol && item.exchange === exchange);
+  const company = findIndexedCompany(symbol, exchange);
   if (!company) return;
-  const financial = financialItems.find(item => item.symbol === symbol && item.exchange === exchange);
-  const related = newsItems.filter(item => item.symbol === symbol && item.exchange === exchange).slice(0, 25);
+  const financial = companyFinancial(symbol, exchange);
+  const related = newsItems.filter(item => matchesCompany(item, symbol, exchange)).slice(0, 25);
   $("companyDetailName").textContent = company.company;
-  $("companyDetailSymbol").textContent = `${symbol} · ${exchange}`;
+  $("companyDetailSymbol").textContent = `${company.symbol} · ${company.exchange}`;
   $("financialPeriod").textContent = financial ? `${financial.quarter} · period ended ${formatDate(financial.periodEnded)}` : "Latest available filing";
   if (financial) {
     const revenueComparison = comparison(financial.revenue, financial.previousRevenue);
@@ -450,7 +527,7 @@ function eventSuggestion() {
   if (!activeCompany) return null;
   const weights = { contract: 3, positive: 2, risk: -4, result: 0, event: 0, neutral: 0 };
   const exchangeEvents = newsItems
-    .filter(item => item.symbol === activeCompany.symbol && item.exchange === activeCompany.exchange)
+    .filter(item => matchesCompany(item, activeCompany.symbol, activeCompany.exchange))
     .map(item => ({ title: item.headline, category: classifyNews(item), publishedAt: item.publishedAt, source: "Exchange filing" }));
   const analyzedEvents = companyNewsAnalysis?.symbol === activeCompany.symbol ? companyNewsAnalysis.stories.map(item => ({
     title: item.title, category: item.category, publishedAt: item.publishedAt, source: item.source,
@@ -461,7 +538,7 @@ function eventSuggestion() {
     const score = (weights[item.category] || 0) * eventRecencyWeight(item.publishedAt) + Math.max(-1, Math.min(1, item.sentimentScore || 0));
     return { ...item, score };
   });
-  const financial = financialItems.find(item => item.symbol === activeCompany.symbol && item.exchange === activeCompany.exchange);
+  const financial = companyFinancial(activeCompany.symbol, activeCompany.exchange);
   let financialScore = 0;
   if (financial?.profitLoss !== undefined && financial?.previousProfitLoss !== undefined) {
     const current = Number(financial.profitLoss), previous = Number(financial.previousProfitLoss);
@@ -496,9 +573,9 @@ function renderEventSuggestion() {
 function renderCompanyPage() {
   if (!activeCompany) return;
   const { symbol, exchange, company } = activeCompany;
-  const financial = financialItems.find(item => item.symbol === symbol && item.exchange === exchange);
-  const upcoming = results.filter(item => item.symbol === symbol && item.exchange === exchange);
-  const related = newsItems.filter(item => item.symbol === symbol && item.exchange === exchange);
+  const financial = companyFinancial(symbol, exchange);
+  const upcoming = results.filter(item => matchesCompany(item, symbol, exchange));
+  const related = newsItems.filter(item => matchesCompany(item, symbol, exchange));
   const categorized = related.map(item => ({ ...item, category: classifyNews(item) }));
   const counts = Object.fromEntries(["contract", "positive", "risk", "result", "event", "neutral"].map(category => [category, categorized.filter(item => item.category === category).length]));
   $("companyPageLogo").textContent = initials(company);
@@ -562,7 +639,7 @@ function renderCompanyDataStatus() {
     companyFundamentals?.quarterlyHistory?.length,
     history.length,
     companyNewsAnalysis?.storyCount,
-    financialItems.some(item => item.symbol === activeCompany.symbol && item.exchange === activeCompany.exchange),
+    financialItems.some(item => matchesCompany(item, activeCompany.symbol, activeCompany.exchange)),
   ];
   const available = checks.filter(Boolean).length;
   $("companyDataCoverage").textContent = `${available} of ${checks.length} company datasets available`;
@@ -794,8 +871,9 @@ function renderCompanyTimeline(items) {
 }
 
 function openCompanyPage(symbol, exchange, updateHistory = true) {
-  activeCompany = companyIndex().find(item => item.symbol === symbol && item.exchange === exchange);
-  if (!activeCompany) return;
+  const company = findIndexedCompany(symbol, exchange);
+  if (!company) return false;
+  activeCompany = company;
   activeStockProfile = null;
   companyProfileStatus = "loading";
   companyNewsAnalysis = null;
@@ -803,12 +881,13 @@ function openCompanyPage(symbol, exchange, updateHistory = true) {
   document.querySelectorAll(".dashboard-shell").forEach(element => element.hidden = true);
   $("companyPage").hidden = false;
   $("companySearchResults").hidden = true;
-  if (updateHistory) history.replaceState(null, "", `#company=${encodeURIComponent(exchange)}:${encodeURIComponent(symbol)}`);
+  if (updateHistory || symbol !== company.symbol) history.replaceState(null, "", `#company=${encodeURIComponent(company.exchange)}:${encodeURIComponent(company.symbol)}`);
   renderCompanyPage();
   loadCompanyStockInfo();
   loadCompanyNewsAnalysis();
   loadCompanyFundamentals();
   window.scrollTo({ top: 0, behavior: "smooth" });
+  return true;
 }
 
 function openCompanyFromHash() {
@@ -816,10 +895,7 @@ function openCompanyFromHash() {
   if (!match) return false;
   const exchange = decodeURIComponent(match[1]).toUpperCase();
   const symbol = decodeURIComponent(match[2]).toUpperCase();
-  const company = companyIndex().find(item => item.symbol === symbol && item.exchange === exchange);
-  if (!company) return false;
-  openCompanyPage(symbol, exchange, false);
-  return true;
+  return openCompanyPage(symbol, exchange, false);
 }
 
 async function loadCompanyStockInfo() {
@@ -1037,7 +1113,7 @@ async function syncNews(quiet = false) {
   if (!response.ok) throw new Error(`News feed returned ${response.status}`);
   const data = await response.json();
   if (!Array.isArray(data)) throw new Error("News feed must return a JSON array");
-  newsItems = validateNews(data);
+  newsItems = dedupeRenamedCompanyNews(validateNews(data));
   populateExchanges();
   renderNews();
   if (!quiet) toast(`Synced ${newsItems.length} company news items`);
@@ -1388,7 +1464,7 @@ $("updateMarketOverviewButton").addEventListener("click", async () => {
 $("marketComponentsBody").addEventListener("click", event => {
   const row = event.target.closest("[data-component-symbol]");
   if (!row) return;
-  const company = companyIndex().find(item => item.symbol === row.dataset.componentSymbol && item.exchange === "NSE");
+  const company = findIndexedCompany(row.dataset.componentSymbol, "NSE");
   if (company) openCompanyPage(company.symbol, company.exchange);
   else toast(`${row.dataset.componentSymbol} is not yet indexed in the company feed`);
 });
@@ -1462,7 +1538,7 @@ $("exportButton").addEventListener("click", () => {
 $("resultsBody").addEventListener("click", event => {
   const symbol = event.target.dataset.star;
   if (symbol) {
-    const item = companyIndex().find(company => company.symbol === symbol && company.exchange === event.target.dataset.starExchange);
+    const item = findIndexedCompany(symbol, event.target.dataset.starExchange);
     if (item) toggleWatchlist(item);
     render();
     return;
