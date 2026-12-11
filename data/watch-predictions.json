@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T05:54:23+00:00",
+  "generatedAt": "2026-12-11T23:35:44+00:00",
   "method": "Heuristic ranking from recent verified news, downweighted social gossip, exchange events, and technical indicator agreement.",
   "disclaimer": "Research shortlist only. Predictions are not guaranteed and are not investment advice.",
   "today": [
@@ -11,15 +11,15 @@
       "gossipCount": 0,
       "horizon": "today",
       "direction": "Positive watch",
-      "predictionScore": 2.3,
+      "predictionScore": 3.3,
       "confidence": 90,
-      "riskLevel": "Medium",
+      "riskLevel": "Standard",
       "technicalSignal": "Bullish",
       "technicalConfidence": 100,
-      "lastClose": 2245.2,
+      "lastClose": 2235.0,
       "catalysts": [
         {
-          "label": "General Updates",
+          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
           "type": "announcement",
           "verified": true
         },
@@ -30,53 +30,6 @@
         },
         {
           "label": "General Updates",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [
-        {
-          "label": "IT Stocks Decline: Wipro, Infosys, TCS Shares Fall As US Finalises H-1B Visa Wage Hike Rule",
-          "type": "company news",
-          "verified": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "NDTV Business",
-          "url": "https://www.ndtvprofit.com/markets/it-stocks-slump-wipro-infosys-tcs-shares-fall-as-us-finalises-h-1b-visa-wage-hike-rule-12448321#publisher=newsstand",
-          "verified": true
-        }
-      ],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "Share India Securities Limited",
-      "symbol": "SHAREINDIA",
-      "exchange": "NSE",
-      "confirmedNewsCount": 7,
-      "gossipCount": 0,
-      "horizon": "today",
-      "direction": "Positive watch",
-      "predictionScore": 3.0,
-      "confidence": 70,
-      "riskLevel": "Standard",
-      "technicalSignal": "Unavailable",
-      "technicalConfidence": null,
-      "lastClose": null,
-      "catalysts": [
-        {
-          "label": "Issue of Securities",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Redemption",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Action(s) taken or orders passed",
           "type": "announcement",
           "verified": true
         }
@@ -86,32 +39,118 @@
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
-      "company": "Infosys Limited",
-      "symbol": "INFY",
+      "company": "Steel Authority of India Limited",
+      "symbol": "SAIL",
       "exchange": "NSE",
-      "confirmedNewsCount": 2,
-      "gossipCount": 1,
+      "confirmedNewsCount": 7,
+      "gossipCount": 0,
       "horizon": "today",
-      "direction": "Positive watch",
-      "predictionScore": 3.6,
-      "confidence": 60,
+      "direction": "Negative watch",
+      "predictionScore": -2.8,
+      "confidence": 89,
       "riskLevel": "Standard",
-      "technicalSignal": "Bullish",
-      "technicalConfidence": 100,
-      "lastClose": 1209.0,
+      "technicalSignal": "Bearish",
+      "technicalConfidence": 83,
+      "lastClose": 158.74,
       "catalysts": [
         {
-          "label": "Stock Market Today: Sensex Turns Flat, Nifty Around 25,700; Hindalco, Infosys , HCL Tech Top Drags",
+          "label": "MSCI India Standard Index May Add NSE and SAIL in February 2027 Review, Triggering Estimated $1.9 Billion Inflows - Kotak Neo",
           "type": "company news",
           "verified": true
         },
         {
-          "label": "Power Grid Corp Wins Major Leh Renewable Energy Project | Infosys Partners TITAN Group for AI Transformation | Top Buzzing Stocks Today - Equitymaster",
+          "label": "Today's Market: Sensex Today Trades High | Nifty Above 25,950 | SAIL Drops 5% - Indian Stock Market News - Equitymaster",
           "type": "company news",
-          "verified": false
+          "verified": true
         },
         {
-          "label": "Updates",
+          "label": "Why is Steel Authority of India stock sliding today? - Investing.com",
+          "type": "company news",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [
+        {
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNXdsY2tORGpNLUJmRVRHdkppS3hmbUoycmVPWm9udlgyRkRHNExldDM4TVZfM0dDYkYzMk5IU21zYk5XUEhzUVFGNENZWTZzSjJVeW9OdkNia2tvWDlfczRvekJ5NjZfck5QWlRsM2g4QUdRZjhmSTZhZElud3lKLVdTR3huYmFzS0p2bzhUSHAyejdvZDlYNXk2eFA4bHl4bWY1dlNEWVlNQmhpb2Z1VXU1V050OS1UVjNRejViTi1EemlWZHAycExYcndlY2k3VjBtM0hTTUdsZkh0Qm0zOFpaemkxVlJISWc?oc=5",
+          "verified": true
+        },
+        {
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbEo0Wjl1ZmpSZUh2eGl1Y0FPcXhMTldTLVFuNU9Uck4wY2pwUEZRVGRwTGktNGN3YThTV182VFNzdnRPTWppZkVmbm5aWWdrbTNxUmdzcWZ6Njd5QjItTGhDdUIzMTctM2tnd1lXUllvMm1qVGtNUjZUdG40X0IyVGRDaGVvRUo3VnJTVGFLSC1aN2otLWFLa2NYQzNtQTdseVgzbUpGR3RmdEpvXzZha2UxbGZvcHVRZkE?oc=5",
+          "verified": true
+        },
+        {
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdW9Nc1FTV0R3UmZKQ1R5dUJ3bTJCMFh5WnFRa2o0dk9aZm9BZ2F6Ni05dlNoa2pJdUk1djUyR1FkbERaMXFneDY0SmdPRkhhLU5HbTZmX2xGN09uU1ZVZlVhTjRnTTRMR1JSWFdDS3hpYkJORlU1TU9LUVBsalRKSjBOT0FDNlotZERSZFlqMzBtYzdoNl9uMXR5VjNyU3Y5bFNvQWszVUFyWWwtWFZaT1JEVQ?oc=5",
+          "verified": true
+        }
+      ],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "Share India Securities Limited",
+      "symbol": "SHAREINDIA",
+      "exchange": "NSE",
+      "confirmedNewsCount": 8,
+      "gossipCount": 0,
+      "horizon": "today",
+      "direction": "Positive watch",
+      "predictionScore": 3.8,
+      "confidence": 82,
+      "riskLevel": "Standard",
+      "technicalSignal": "Unavailable",
+      "technicalConfidence": null,
+      "lastClose": null,
+      "catalysts": [
+        {
+          "label": "Action(s) taken or orders passed",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Issue of Securities",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Redemption",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "AU Small Finance Bank Limited",
+      "symbol": "AUBANK",
+      "exchange": "NSE",
+      "confirmedNewsCount": 6,
+      "gossipCount": 0,
+      "horizon": "today",
+      "direction": "Negative watch",
+      "predictionScore": -2.8,
+      "confidence": 82,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bearish",
+      "technicalConfidence": 83,
+      "lastClose": 951.0,
+      "catalysts": [
+        {
+          "label": "Stocks to Watch Today December 11: SAIL, Adani Green Energy, AU Small Finance Bank, DCB Bank, NLC India and More - Kotak Neo",
+          "type": "company news",
+          "verified": true
+        },
+        {
+          "label": "Allotment of Securities",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Press Release",
           "type": "announcement",
           "verified": true
         }
@@ -119,17 +158,47 @@
       "risks": [],
       "sources": [
         {
-          "label": "NDTV Business",
-          "url": "https://www.ndtvprofit.com/markets/stock-market-today-sensex-nifty-50-gold-rate-today-silver-prices-crude-oil-prices-ai-stocks-11-december-2026-12448210#publisher=newsstand",
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTUJ4N2pCUGNYb0o5N19NNmJlNHZvOXVaYXB5bUFrUVpTNHJoVXk1Unh4MVdvSkZvaHJDRkdFemxsYWRZR3ZSMnRuQno4dFhCZHRxYi1IRFlERmt5MFMxSl9tMENaLWpBV3liZE5FaVBwZFY4RERvTlJjMF9DYzFaeXU1QXFBa3Z1VUVBYUNvV3pIVHpldmwzbVI4OW1ka2J6MmRWalM2MFZhekFZLWNvRXBRQ1UtMkJoR2I0cjBBN05UR00zaEtELTQ3Z2JwSGxSbEZzbFpPWloySXR1Z2ZkXy1FTmI?oc=5",
+          "verified": true
+        }
+      ],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "Crompton Greaves Consumer Electricals Limited",
+      "symbol": "CROMPTON",
+      "exchange": "NSE",
+      "confirmedNewsCount": 6,
+      "gossipCount": 0,
+      "horizon": "today",
+      "direction": "Positive watch",
+      "predictionScore": 3.0,
+      "confidence": 63,
+      "riskLevel": "Standard",
+      "technicalSignal": "Unavailable",
+      "technicalConfidence": null,
+      "lastClose": null,
+      "catalysts": [
+        {
+          "label": "Bagging/Receiving of orders/contracts",
+          "type": "announcement",
           "verified": true
         },
         {
-          "label": "Google News India Markets",
-          "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNWFpORzAwRnl3dFA3ZkgwTnd3X1RYR29fcVlHMjQxeS02c1h0MHdWVmFjYVM4X3hPTG5kS09lTm5PZE9wS0dHM2oyckVzYWx5dUxJNFY4cFRFZ0VEUXZXd3N3M1pTTmRZT3NqX0ZoaDYyb2hRc1d1T01DWVB2UnBDVElBRG1Yc3locE1JQ2pfdy1rQzhzUnE0ZkxDdXRvX2hmX1FvTkZBTmFWRTJEN2g2YXFNOXpLR1VZU1I1LU5sLTZ1OUlrTlQ0M2Z5NmF0MjVfYmRtdjl5c3paa0ZZSm5mRnhfbzBiLU44ZmpWOUktempiTGs0RTRIanZJV1dOMlFTZjJWV1doSXZTN1BUNHp1TF96S3dTNTR1LW9hN0VXVQ?oc=5",
-          "verified": false
+          "label": "Press Release",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
+          "type": "announcement",
+          "verified": true
         }
       ],
-      "reason": "Fresh news and technical indicators agree."
+      "risks": [],
+      "sources": [],
+      "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
       "company": "Dolat Algotech Limited",
@@ -179,7 +248,7 @@
       "riskLevel": "Standard",
       "technicalSignal": "Bearish",
       "technicalConfidence": 100,
-      "lastClose": 281.5,
+      "lastClose": 286.0,
       "catalysts": [
         {
           "label": "Copy of Newspaper Publication",
@@ -192,49 +261,38 @@
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
-      "company": "Steel Authority of India Limited",
-      "symbol": "SAIL",
+      "company": "Oricon Enterprises Limited",
+      "symbol": "ORICONENT",
       "exchange": "NSE",
-      "confirmedNewsCount": 5,
+      "confirmedNewsCount": 7,
       "gossipCount": 0,
       "horizon": "today",
       "direction": "Neutral watch",
-      "predictionScore": -1.3,
+      "predictionScore": 1.5,
       "confidence": 55,
       "riskLevel": "High",
-      "technicalSignal": "Bearish",
-      "technicalConfidence": 100,
-      "lastClose": 157.06,
+      "technicalSignal": "Unavailable",
+      "technicalConfidence": null,
+      "lastClose": null,
       "catalysts": [
         {
-          "label": "MSCI Rejig: NSE, SAIL Likely To Be Included In India Standard Index In February Review; May See $1.9 Billion Inflows - NDTV Profit",
-          "type": "results",
+          "label": "Updates",
+          "type": "announcement",
           "verified": true
         },
         {
-          "label": "Today's Market: Sensex Today Trades High | Nifty Above 25,950 | SAIL Drops 5% - Indian Stock Market News - Equitymaster",
-          "type": "company news",
+          "label": "Buyback",
+          "type": "announcement",
           "verified": true
         },
         {
-          "label": "Copy of Newspaper Publication",
+          "label": "Updates",
           "type": "announcement",
           "verified": true
         }
       ],
       "risks": [],
-      "sources": [
-        {
-          "label": "Google News India Markets",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNYXRtX3BjSnpDMjVfZUNtaEVHb2VYaWdmQ05oRTNkZ3EycWwta3gyRjE1VHA2dzdLNUstcmVHaEZSRXlHcWR4V1ZxMjFZVENZalVOOHJ1blFySGVmcGtmUzBCYlNtWXVIOTJVajdNNmU3MnFveG9WTS0wa3FSeFFIU295eXhTVjlHS2hvRXNHWGVoY3dyeFJFSUtUQVQ5Z3RsUlV1WGIxNUVXamFJZkkzMTNocW1nVllDRTZXWi0weDZBVEtnckhKdFl1ODVlQV9xWGZkQV9QWXdURTdadVJoUHZJNURuVzBPZ0Y5SEhuN01XZWJXUGduczhCQzlmTGPSAYcCQVVfeXFMTTlvaEROLXUxS1dMVTl0U3pqQlBsdTlDcVgyNEJadndnUmxGbWhvZHhvZHRtdUpYZk5URFRjQXNKNlFqZksxVzI4QlN5R0h6YkdYOGlQdEtFTV9TalJRNHdwaWJuQXhfbUtSZWZFYVVMQ3gyN0U0bTk0dDVMMXU0LUY4N2hodUw2eDg1dzRaTVpYUGY4c0dycGc0bW50TmxfX2dCQ0xoOWxoUHkxb0dOYUJSNUdMbjlaUV9XRy1TZHBkLW9Vc1dBWjdsSk84VDJ4dXBBWDRoakt2S1p1VkJjRTcwVE16ZmVleEc5VEQxaWVvbTFpZFVIS2NsZmczLWF1YTJvQUlvc2c?oc=5",
-          "verified": true
-        },
-        {
-          "label": "Google News India Markets",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbEo0Wjl1ZmpSZUh2eGl1Y0FPcXhMTldTLVFuNU9Uck4wY2pwUEZRVGRwTGktNGN3YThTV182VFNzdnRPTWppZkVmbm5aWWdrbTNxUmdzcWZ6Njd5QjItTGhDdUIzMTctM2tnd1lXUllvMm1qVGtNUjZUdG40X0IyVGRDaGVvRUo3VnJTVGFLSC1aN2otLWFLa2NYQzNtQTdseVgzbUpGR3RmdEpvXzZha2UxbGZvcHVRZkE?oc=5",
-          "verified": true
-        }
-      ],
+      "sources": [],
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
@@ -264,6 +322,41 @@
         },
         {
           "label": "Shareholders meeting",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "UPL Limited",
+      "symbol": "UPL",
+      "exchange": "NSE",
+      "confirmedNewsCount": 9,
+      "gossipCount": 0,
+      "horizon": "today",
+      "direction": "Neutral watch",
+      "predictionScore": 0.8,
+      "confidence": 55,
+      "riskLevel": "High",
+      "technicalSignal": "Unavailable",
+      "technicalConfidence": null,
+      "lastClose": null,
+      "catalysts": [
+        {
+          "label": "Shareholders meeting",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Investor Presentation",
           "type": "announcement",
           "verified": true
         }
@@ -308,8 +401,8 @@
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
-      "company": "UPL Limited",
-      "symbol": "UPL",
+      "company": "KPI Green Energy Limited",
+      "symbol": "KPIGREEN",
       "exchange": "NSE",
       "confirmedNewsCount": 8,
       "gossipCount": 0,
@@ -323,122 +416,17 @@
       "lastClose": null,
       "catalysts": [
         {
-          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Investor Presentation",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Agreements",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "Opal Luxury Time Products Limited",
-      "symbol": "OPAL",
-      "exchange": "NSE",
-      "confirmedNewsCount": 15,
-      "gossipCount": 0,
-      "horizon": "today",
-      "direction": "Neutral watch",
-      "predictionScore": 0.0,
-      "confidence": 55,
-      "riskLevel": "High",
-      "technicalSignal": "Unavailable",
-      "technicalConfidence": null,
-      "lastClose": null,
-      "catalysts": [
-        {
-          "label": "Outcome of Board Meeting",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Outcome of Board Meeting",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Outcome of Board Meeting",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "Ravita Engineering Services Limited",
-      "symbol": "RAVITA",
-      "exchange": "NSE",
-      "confirmedNewsCount": 9,
-      "gossipCount": 0,
-      "horizon": "today",
-      "direction": "Neutral watch",
-      "predictionScore": 0.0,
-      "confidence": 55,
-      "riskLevel": "High",
-      "technicalSignal": "Unavailable",
-      "technicalConfidence": null,
-      "lastClose": null,
-      "catalysts": [
-        {
-          "label": "Preferential issue",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Change in Management",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Appointment",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "Crystal Crop Protection Limited",
-      "symbol": "CRYSTALCP",
-      "exchange": "NSE",
-      "confirmedNewsCount": 9,
-      "gossipCount": 0,
-      "horizon": "today",
-      "direction": "Neutral watch",
-      "predictionScore": 0.0,
-      "confidence": 55,
-      "riskLevel": "High",
-      "technicalSignal": "Unavailable",
-      "technicalConfidence": null,
-      "lastClose": null,
-      "catalysts": [
-        {
-          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
-          "type": "announcement",
-          "verified": true
-        },
-        {
           "label": "Copy of Newspaper Publication",
           "type": "announcement",
           "verified": true
         },
         {
-          "label": "Investor Presentation",
+          "label": "Shareholders meeting",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Copy of Newspaper Publication",
           "type": "announcement",
           "verified": true
         }
@@ -457,15 +445,15 @@
       "gossipCount": 0,
       "horizon": "tomorrow",
       "direction": "Positive watch",
-      "predictionScore": 3.8,
+      "predictionScore": 4.8,
       "confidence": 90,
-      "riskLevel": "Medium",
+      "riskLevel": "Standard",
       "technicalSignal": "Bullish",
       "technicalConfidence": 100,
-      "lastClose": 2245.2,
+      "lastClose": 2235.0,
       "catalysts": [
         {
-          "label": "General Updates",
+          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
           "type": "announcement",
           "verified": true
         },
@@ -480,40 +468,28 @@
           "verified": true
         }
       ],
-      "risks": [
-        {
-          "label": "IT Stocks Decline: Wipro, Infosys, TCS Shares Fall As US Finalises H-1B Visa Wage Hike Rule",
-          "type": "company news",
-          "verified": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "NDTV Business",
-          "url": "https://www.ndtvprofit.com/markets/it-stocks-slump-wipro-infosys-tcs-shares-fall-as-us-finalises-h-1b-visa-wage-hike-rule-12448321#publisher=newsstand",
-          "verified": true
-        }
-      ],
+      "risks": [],
+      "sources": [],
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
       "company": "Steel Authority of India Limited",
       "symbol": "SAIL",
       "exchange": "NSE",
-      "confirmedNewsCount": 5,
+      "confirmedNewsCount": 7,
       "gossipCount": 0,
       "horizon": "tomorrow",
       "direction": "Negative watch",
-      "predictionScore": -2.8,
-      "confidence": 80,
+      "predictionScore": -4.0,
+      "confidence": 90,
       "riskLevel": "Standard",
       "technicalSignal": "Bearish",
-      "technicalConfidence": 100,
-      "lastClose": 157.06,
+      "technicalConfidence": 83,
+      "lastClose": 158.74,
       "catalysts": [
         {
-          "label": "MSCI Rejig: NSE, SAIL Likely To Be Included In India Standard Index In February Review; May See $1.9 Billion Inflows - NDTV Profit",
-          "type": "results",
+          "label": "MSCI India Standard Index May Add NSE and SAIL in February 2027 Review, Triggering Estimated $1.9 Billion Inflows - Kotak Neo",
+          "type": "company news",
           "verified": true
         },
         {
@@ -522,8 +498,8 @@
           "verified": true
         },
         {
-          "label": "Copy of Newspaper Publication",
-          "type": "announcement",
+          "label": "Why is Steel Authority of India stock sliding today? - Investing.com",
+          "type": "company news",
           "verified": true
         }
       ],
@@ -531,44 +507,49 @@
       "sources": [
         {
           "label": "Google News India Markets",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNYXRtX3BjSnpDMjVfZUNtaEVHb2VYaWdmQ05oRTNkZ3EycWwta3gyRjE1VHA2dzdLNUstcmVHaEZSRXlHcWR4V1ZxMjFZVENZalVOOHJ1blFySGVmcGtmUzBCYlNtWXVIOTJVajdNNmU3MnFveG9WTS0wa3FSeFFIU295eXhTVjlHS2hvRXNHWGVoY3dyeFJFSUtUQVQ5Z3RsUlV1WGIxNUVXamFJZkkzMTNocW1nVllDRTZXWi0weDZBVEtnckhKdFl1ODVlQV9xWGZkQV9QWXdURTdadVJoUHZJNURuVzBPZ0Y5SEhuN01XZWJXUGduczhCQzlmTGPSAYcCQVVfeXFMTTlvaEROLXUxS1dMVTl0U3pqQlBsdTlDcVgyNEJadndnUmxGbWhvZHhvZHRtdUpYZk5URFRjQXNKNlFqZksxVzI4QlN5R0h6YkdYOGlQdEtFTV9TalJRNHdwaWJuQXhfbUtSZWZFYVVMQ3gyN0U0bTk0dDVMMXU0LUY4N2hodUw2eDg1dzRaTVpYUGY4c0dycGc0bW50TmxfX2dCQ0xoOWxoUHkxb0dOYUJSNUdMbjlaUV9XRy1TZHBkLW9Vc1dBWjdsSk84VDJ4dXBBWDRoakt2S1p1VkJjRTcwVE16ZmVleEc5VEQxaWVvbTFpZFVIS2NsZmczLWF1YTJvQUlvc2c?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNXdsY2tORGpNLUJmRVRHdkppS3hmbUoycmVPWm9udlgyRkRHNExldDM4TVZfM0dDYkYzMk5IU21zYk5XUEhzUVFGNENZWTZzSjJVeW9OdkNia2tvWDlfczRvekJ5NjZfck5QWlRsM2g4QUdRZjhmSTZhZElud3lKLVdTR3huYmFzS0p2bzhUSHAyejdvZDlYNXk2eFA4bHl4bWY1dlNEWVlNQmhpb2Z1VXU1V050OS1UVjNRejViTi1EemlWZHAycExYcndlY2k3VjBtM0hTTUdsZkh0Qm0zOFpaemkxVlJISWc?oc=5",
           "verified": true
         },
         {
           "label": "Google News India Markets",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbEo0Wjl1ZmpSZUh2eGl1Y0FPcXhMTldTLVFuNU9Uck4wY2pwUEZRVGRwTGktNGN3YThTV182VFNzdnRPTWppZkVmbm5aWWdrbTNxUmdzcWZ6Njd5QjItTGhDdUIzMTctM2tnd1lXUllvMm1qVGtNUjZUdG40X0IyVGRDaGVvRUo3VnJTVGFLSC1aN2otLWFLa2NYQzNtQTdseVgzbUpGR3RmdEpvXzZha2UxbGZvcHVRZkE?oc=5",
           "verified": true
+        },
+        {
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdW9Nc1FTV0R3UmZKQ1R5dUJ3bTJCMFh5WnFRa2o0dk9aZm9BZ2F6Ni05dlNoa2pJdUk1djUyR1FkbERaMXFneDY0SmdPRkhhLU5HbTZmX2xGN09uU1ZVZlVhTjRnTTRMR1JSWFdDS3hpYkJORlU1TU9LUVBsalRKSjBOT0FDNlotZERSZFlqMzBtYzdoNl9uMXR5VjNyU3Y5bFNvQWszVUFyWWwtWFZaT1JEVQ?oc=5",
+          "verified": true
         }
       ],
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
-      "company": "Infosys Limited",
-      "symbol": "INFY",
+      "company": "AU Small Finance Bank Limited",
+      "symbol": "AUBANK",
       "exchange": "NSE",
-      "confirmedNewsCount": 2,
-      "gossipCount": 1,
+      "confirmedNewsCount": 6,
+      "gossipCount": 0,
       "horizon": "tomorrow",
-      "direction": "Positive watch",
-      "predictionScore": 5.1,
-      "confidence": 71,
+      "direction": "Negative watch",
+      "predictionScore": -4.0,
+      "confidence": 90,
       "riskLevel": "Standard",
-      "technicalSignal": "Bullish",
-      "technicalConfidence": 100,
-      "lastClose": 1209.0,
+      "technicalSignal": "Bearish",
+      "technicalConfidence": 83,
+      "lastClose": 951.0,
       "catalysts": [
         {
-          "label": "Stock Market Today: Sensex Turns Flat, Nifty Around 25,700; Hindalco, Infosys , HCL Tech Top Drags",
+          "label": "Stocks to Watch Today December 11: SAIL, Adani Green Energy, AU Small Finance Bank, DCB Bank, NLC India and More - Kotak Neo",
           "type": "company news",
           "verified": true
         },
         {
-          "label": "Power Grid Corp Wins Major Leh Renewable Energy Project | Infosys Partners TITAN Group for AI Transformation | Top Buzzing Stocks Today - Equitymaster",
-          "type": "company news",
-          "verified": false
+          "label": "Allotment of Securities",
+          "type": "announcement",
+          "verified": true
         },
         {
-          "label": "Updates",
+          "label": "Press Release",
           "type": "announcement",
           "verified": true
         }
@@ -576,33 +557,33 @@
       "risks": [],
       "sources": [
         {
-          "label": "NDTV Business",
-          "url": "https://www.ndtvprofit.com/markets/stock-market-today-sensex-nifty-50-gold-rate-today-silver-prices-crude-oil-prices-ai-stocks-11-december-2026-12448210#publisher=newsstand",
-          "verified": true
-        },
-        {
           "label": "Google News India Markets",
-          "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNWFpORzAwRnl3dFA3ZkgwTnd3X1RYR29fcVlHMjQxeS02c1h0MHdWVmFjYVM4X3hPTG5kS09lTm5PZE9wS0dHM2oyckVzYWx5dUxJNFY4cFRFZ0VEUXZXd3N3M1pTTmRZT3NqX0ZoaDYyb2hRc1d1T01DWVB2UnBDVElBRG1Yc3locE1JQ2pfdy1rQzhzUnE0ZkxDdXRvX2hmX1FvTkZBTmFWRTJEN2g2YXFNOXpLR1VZU1I1LU5sLTZ1OUlrTlQ0M2Z5NmF0MjVfYmRtdjl5c3paa0ZZSm5mRnhfbzBiLU44ZmpWOUktempiTGs0RTRIanZJV1dOMlFTZjJWV1doSXZTN1BUNHp1TF96S3dTNTR1LW9hN0VXVQ?oc=5",
-          "verified": false
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTUJ4N2pCUGNYb0o5N19NNmJlNHZvOXVaYXB5bUFrUVpTNHJoVXk1Unh4MVdvSkZvaHJDRkdFemxsYWRZR3ZSMnRuQno4dFhCZHRxYi1IRFlERmt5MFMxSl9tMENaLWpBV3liZE5FaVBwZFY4RERvTlJjMF9DYzFaeXU1QXFBa3Z1VUVBYUNvV3pIVHpldmwzbVI4OW1ka2J6MmRWalM2MFZhekFZLWNvRXBRQ1UtMkJoR2I0cjBBN05UR00zaEtELTQ3Z2JwSGxSbEZzbFpPWloySXR1Z2ZkXy1FTmI?oc=5",
+          "verified": true
         }
       ],
-      "reason": "Fresh news and technical indicators agree."
+      "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
       "company": "Share India Securities Limited",
       "symbol": "SHAREINDIA",
       "exchange": "NSE",
-      "confirmedNewsCount": 7,
+      "confirmedNewsCount": 8,
       "gossipCount": 0,
       "horizon": "tomorrow",
       "direction": "Positive watch",
-      "predictionScore": 3.0,
-      "confidence": 70,
+      "predictionScore": 3.8,
+      "confidence": 82,
       "riskLevel": "Standard",
       "technicalSignal": "Unavailable",
       "technicalConfidence": null,
       "lastClose": null,
       "catalysts": [
+        {
+          "label": "Action(s) taken or orders passed",
+          "type": "announcement",
+          "verified": true
+        },
         {
           "label": "Issue of Securities",
           "type": "announcement",
@@ -610,11 +591,6 @@
         },
         {
           "label": "Redemption",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Action(s) taken or orders passed",
           "type": "announcement",
           "verified": true
         }
@@ -636,7 +612,7 @@
       "riskLevel": "Standard",
       "technicalSignal": "Bearish",
       "technicalConfidence": 100,
-      "lastClose": 281.5,
+      "lastClose": 286.0,
       "catalysts": [
         {
           "label": "Copy of Newspaper Publication",
@@ -649,32 +625,67 @@
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
-      "company": "Hindustan Aeronautics Limited",
-      "symbol": "HAL",
+      "company": "Crompton Greaves Consumer Electricals Limited",
+      "symbol": "CROMPTON",
       "exchange": "NSE",
-      "confirmedNewsCount": 2,
-      "gossipCount": 1,
+      "confirmedNewsCount": 6,
+      "gossipCount": 0,
       "horizon": "tomorrow",
       "direction": "Positive watch",
-      "predictionScore": 4.7,
-      "confidence": 60,
+      "predictionScore": 3.0,
+      "confidence": 63,
       "riskLevel": "Standard",
-      "technicalSignal": "Bullish",
-      "technicalConfidence": 67,
-      "lastClose": 5475.0,
+      "technicalSignal": "Unavailable",
+      "technicalConfidence": null,
+      "lastClose": null,
       "catalysts": [
-        {
-          "label": "NIFTY50 below 25,800, SENSEX drops over 350 pts in noon deals; HAL, SAIL, Coal India among buzzing stocks - Upstox",
-          "type": "company news",
-          "verified": false
-        },
         {
           "label": "Bagging/Receiving of orders/contracts",
           "type": "announcement",
           "verified": true
         },
         {
-          "label": "Change in Management",
+          "label": "Press Release",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "Infosys Limited",
+      "symbol": "INFY",
+      "exchange": "NSE",
+      "confirmedNewsCount": 2,
+      "gossipCount": 1,
+      "horizon": "tomorrow",
+      "direction": "Positive watch",
+      "predictionScore": 4.3,
+      "confidence": 61,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bullish",
+      "technicalConfidence": 83,
+      "lastClose": 1228.0,
+      "catalysts": [
+        {
+          "label": "Power Grid Corp Wins Major Leh Renewable Energy Project | Infosys Partners TITAN Group for AI Transformation | Top Buzzing Stocks Today - Equitymaster",
+          "type": "company news",
+          "verified": false
+        },
+        {
+          "label": "Copy of Newspaper Publication",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Updates",
           "type": "announcement",
           "verified": true
         }
@@ -683,11 +694,52 @@
       "sources": [
         {
           "label": "Google News India Markets",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOdVYzRXRvRUdxX2pra0pOSkViYVZoa1hFLVFTN2NVQVJyMC03djgtWjlQNE5PTVphX0k1RnZqZTlLakdWSE5Jcm55bXBJaGxSZGZ2ZERkbmZXWUJVVEMzYnpvR1lzTjhFZlRtWUtEcmpGSGt3OUhrVlBOWDlXQUJCYXl4OHlVOUwyUXA3YmtEMEVpTUxXV08xdDhjaEhTbmFIRVFFVTZCVDBDbExIbm9yUlpLalJ0TGg5aURHbHM4M3hhV2RiZXRfdktUSzVuTzNweW5IZXVJSFNXcjBDUlV6VWJUTDFFcHA3WlYtbDQ0aW1JWnc?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNWFpORzAwRnl3dFA3ZkgwTnd3X1RYR29fcVlHMjQxeS02c1h0MHdWVmFjYVM4X3hPTG5kS09lTm5PZE9wS0dHM2oyckVzYWx5dUxJNFY4cFRFZ0VEUXZXd3N3M1pTTmRZT3NqX0ZoaDYyb2hRc1d1T01DWVB2UnBDVElBRG1Yc3locE1JQ2pfdy1rQzhzUnE0ZkxDdXRvX2hmX1FvTkZBTmFWRTJEN2g2YXFNOXpLR1VZU1I1LU5sLTZ1OUlrTlQ0M2Z5NmF0MjVfYmRtdjl5c3paa0ZZSm5mRnhfbzBiLU44ZmpWOUktempiTGs0RTRIanZJV1dOMlFTZjJWV1doSXZTN1BUNHp1TF96S3dTNTR1LW9hN0VXVQ?oc=5",
           "verified": false
         }
       ],
       "reason": "Fresh news and technical indicators agree."
+    },
+    {
+      "company": "Indian Railway Finance Corporation Limited",
+      "symbol": "IRFC",
+      "exchange": "NSE",
+      "confirmedNewsCount": 3,
+      "gossipCount": 0,
+      "horizon": "tomorrow",
+      "direction": "Negative watch",
+      "predictionScore": -3.2,
+      "confidence": 60,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bearish",
+      "technicalConfidence": 67,
+      "lastClose": 79.55,
+      "catalysts": [
+        {
+          "label": "IRFC Granted Maharatna Status: Key Advantages and Strategic Impact - Kotak Neo",
+          "type": "company news",
+          "verified": true
+        },
+        {
+          "label": "Press Release",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "General Updates",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [
+        {
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRTdfT1dHc3NPRGEwLWliRE9tOXdqS21FVG9vVExiOVRpOTA0ZHAxSnQzSzU2MzFYMkVlU1hKOEhYR01yeTg0eXExOXk4OUEwa1gySjB4R2pGWmp0aUFkcVA3aXhYclFNVnpfclpaOG1KS0lBQW1EbEhyczZDclVKSHZLVXc0amVt?oc=5",
+          "verified": true
+        }
+      ],
+      "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
       "company": "Dolat Algotech Limited",
@@ -725,6 +777,41 @@
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
+      "company": "Oricon Enterprises Limited",
+      "symbol": "ORICONENT",
+      "exchange": "NSE",
+      "confirmedNewsCount": 7,
+      "gossipCount": 0,
+      "horizon": "tomorrow",
+      "direction": "Neutral watch",
+      "predictionScore": 1.5,
+      "confidence": 55,
+      "riskLevel": "High",
+      "technicalSignal": "Unavailable",
+      "technicalConfidence": null,
+      "lastClose": null,
+      "catalysts": [
+        {
+          "label": "Updates",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Buyback",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Updates",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
       "company": "Fortis Healthcare Limited",
       "symbol": "FORTIS",
       "exchange": "NSE",
@@ -760,8 +847,8 @@
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
-      "company": "IDFC First Bank Limited",
-      "symbol": "IDFCFIRSTB",
+      "company": "UPL Limited",
+      "symbol": "UPL",
       "exchange": "NSE",
       "confirmedNewsCount": 9,
       "gossipCount": 0,
@@ -775,40 +862,10 @@
       "lastClose": null,
       "catalysts": [
         {
-          "label": "General Updates",
+          "label": "Shareholders meeting",
           "type": "announcement",
           "verified": true
         },
-        {
-          "label": "ESOP/ESOS/ESPS",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Credit Rating- New",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "UPL Limited",
-      "symbol": "UPL",
-      "exchange": "NSE",
-      "confirmedNewsCount": 8,
-      "gossipCount": 0,
-      "horizon": "tomorrow",
-      "direction": "Neutral watch",
-      "predictionScore": 0.8,
-      "confidence": 55,
-      "riskLevel": "High",
-      "technicalSignal": "Unavailable",
-      "technicalConfidence": null,
-      "lastClose": null,
-      "catalysts": [
         {
           "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
           "type": "announcement",
@@ -816,81 +873,6 @@
         },
         {
           "label": "Investor Presentation",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Agreements",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "Opal Luxury Time Products Limited",
-      "symbol": "OPAL",
-      "exchange": "NSE",
-      "confirmedNewsCount": 15,
-      "gossipCount": 0,
-      "horizon": "tomorrow",
-      "direction": "Neutral watch",
-      "predictionScore": 0.0,
-      "confidence": 55,
-      "riskLevel": "High",
-      "technicalSignal": "Unavailable",
-      "technicalConfidence": null,
-      "lastClose": null,
-      "catalysts": [
-        {
-          "label": "Outcome of Board Meeting",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Outcome of Board Meeting",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Outcome of Board Meeting",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "Ravita Engineering Services Limited",
-      "symbol": "RAVITA",
-      "exchange": "NSE",
-      "confirmedNewsCount": 9,
-      "gossipCount": 0,
-      "horizon": "tomorrow",
-      "direction": "Neutral watch",
-      "predictionScore": 0.0,
-      "confidence": 55,
-      "riskLevel": "High",
-      "technicalSignal": "Unavailable",
-      "technicalConfidence": null,
-      "lastClose": null,
-      "catalysts": [
-        {
-          "label": "Preferential issue",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Change in Management",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Appointment",
           "type": "announcement",
           "verified": true
         }
