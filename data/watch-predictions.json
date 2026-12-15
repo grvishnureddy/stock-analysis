@@ -1,8 +1,43 @@
 {
-  "generatedAt": "2026-12-14T14:13:28+00:00",
+  "generatedAt": "2026-12-15T11:31:01+00:00",
   "method": "Heuristic ranking from recent verified news, downweighted social gossip, exchange events, and technical indicator agreement.",
   "disclaimer": "Research shortlist only. Predictions are not guaranteed and are not investment advice.",
   "today": [
+    {
+      "company": "Ansal Properties & Infrastructure Limited",
+      "symbol": "ANSALAPI",
+      "exchange": "NSE",
+      "confirmedNewsCount": 8,
+      "gossipCount": 0,
+      "horizon": "today",
+      "direction": "Positive watch",
+      "predictionScore": 3.7,
+      "confidence": 90,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bullish",
+      "technicalConfidence": 67,
+      "lastClose": 3.59,
+      "catalysts": [
+        {
+          "label": "Financial Results",
+          "type": "upcoming event",
+          "verified": true
+        },
+        {
+          "label": "Fund Raising",
+          "type": "upcoming event",
+          "verified": true
+        },
+        {
+          "label": "Copy of Newspaper Publication",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [],
+      "reason": "Fresh news and technical indicators agree."
+    },
     {
       "company": "Tata Consultancy Services Limited",
       "symbol": "TCS",
@@ -16,7 +51,7 @@
       "riskLevel": "Standard",
       "technicalSignal": "Bullish",
       "technicalConfidence": 100,
-      "lastClose": 2614.5,
+      "lastClose": 2630.0,
       "catalysts": [
         {
           "label": "Sensex Today Ends 174 Points Lower | Nifty Below 25,900 | Trent & TCS Among Top Losers - Equitymaster",
@@ -45,18 +80,59 @@
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
-      "company": "Coforge Limited",
-      "symbol": "COFORGE",
+      "company": "Steel Authority of India Limited",
+      "symbol": "SAIL",
       "exchange": "NSE",
       "confirmedNewsCount": 6,
       "gossipCount": 0,
       "horizon": "today",
+      "direction": "Negative watch",
+      "predictionScore": -2.8,
+      "confidence": 82,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bearish",
+      "technicalConfidence": 83,
+      "lastClose": 155.99,
+      "catalysts": [
+        {
+          "label": "MSCI India Index Rebalancing: NSE, SAIL and Three Stocks Eye Entry; ICICI Life and Waaree Face Possible Exit - Kotak Neo",
+          "type": "company news",
+          "verified": true
+        },
+        {
+          "label": "Trading Plan under PIT",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Appointment",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [
+        {
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOcXo1S1dPdVRnS3lFaVp0dWltU3hmbm5aODNoMVpDbHZKZ2dhS3l5d3RkRk82QTFILVgxMTN2SWswMEdTeE5WakE2SGZrdWJMR2d4c3gxYlhOYVZVV2RaVHZpSTg2OElZazRkbkozTXhoSWpZSWpLcDBWbnhfczhBVkFFUUcwSFZyeGVZSUhrcGQ3WmRhUE01Tks5dDRHR3VlQzhYN0VST1ZJSVFMbUFWYlhlQ0ZCZ3lYR2RvM2FUSGRxOUZlb1BOaWhJV0JXbXBfdUx3dl91djdXMVBTWFNDUHJ3?oc=5",
+          "verified": true
+        }
+      ],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "Coforge Limited",
+      "symbol": "COFORGE",
+      "exchange": "NSE",
+      "confirmedNewsCount": 5,
+      "gossipCount": 0,
+      "horizon": "today",
       "direction": "Positive watch",
-      "predictionScore": 3.3,
-      "confidence": 90,
+      "predictionScore": 2.8,
+      "confidence": 75,
       "riskLevel": "Standard",
       "technicalSignal": "Bullish",
-      "technicalConfidence": 100,
+      "technicalConfidence": 83,
       "lastClose": 2286.5,
       "catalysts": [
         {
@@ -80,22 +156,27 @@
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
-      "company": "Bank of India",
-      "symbol": "BANKINDIA",
+      "company": "Dynamic Services & Security Limited",
+      "symbol": "DYNAMIC",
       "exchange": "NSE",
       "confirmedNewsCount": 6,
       "gossipCount": 0,
       "horizon": "today",
       "direction": "Positive watch",
-      "predictionScore": 3.1,
-      "confidence": 89,
-      "riskLevel": "Medium",
-      "technicalSignal": "Bullish",
-      "technicalConfidence": 100,
-      "lastClose": 173.11,
+      "predictionScore": 4.5,
+      "confidence": 74,
+      "riskLevel": "Standard",
+      "technicalSignal": "Unavailable",
+      "technicalConfidence": null,
+      "lastClose": null,
       "catalysts": [
         {
-          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
+          "label": "Awarding of order(s)/contract(s)",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Change in Auditors",
           "type": "announcement",
           "verified": true
         },
@@ -103,39 +184,58 @@
           "label": "Outcome of Board Meeting",
           "type": "announcement",
           "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "Rentomojo Limited",
+      "symbol": "RENTOMOJO",
+      "exchange": "NSE",
+      "confirmedNewsCount": 2,
+      "gossipCount": 0,
+      "horizon": "today",
+      "direction": "Positive watch",
+      "predictionScore": 4.7,
+      "confidence": 72,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bullish",
+      "technicalConfidence": 100,
+      "lastClose": 610.75,
+      "catalysts": [
+        {
+          "label": "Rentomojo's IPO Investors Are Up 52%. Motilal Oswal Says 'The Rental Flywheel' Has 22% More To Give",
+          "type": "corporate action",
+          "verified": true
         },
         {
-          "label": "Fund Raising",
-          "type": "upcoming event",
+          "label": "General Updates",
+          "type": "announcement",
           "verified": true
         }
       ],
-      "risks": [
-        {
-          "label": "SBI, PNB, Bank of India: NIFTY PSU Bank falls 3% after SC revises pension norms; Morgan Stanley flags risks - Upstox",
-          "type": "company news",
-          "verified": true
-        }
-      ],
+      "risks": [],
       "sources": [
         {
-          "label": "Google News India Markets",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPeWRsQzVPUEtmRHVMUWZ4LURGTFNVdGZEODFmR3h2X1ZnTDJvMkZNdGxPSDVtODRhdUYwaWJ1aGxhNnZBRWFsN1FwQjFXREt3Z2RrQ2NEMnRvRkR6S0xWV3o0RGZ5Z2dON2liOWJRMkF0QUJaS3FUcTkyNFMtSWM1bXV5WFo0M0RYTWhacDEzajJXeUduM1N0SV9Gb2d0MkZkWk9RZlNCbFRabkpIR014blhVdjFCNEJXZEFKNER5aGlpZXFOYmZTVHR3SHp0NGNQVjduY0s2cGlnTXpmcHVVUEhGenl3LWRaNFJtMmxpRFY5RWM?oc=5",
+          "label": "NDTV Business",
+          "url": "https://www.ndtvprofit.com/markets/rentomojos-ipo-investors-are-up-52-percent-motilal-oswal-says-the-rental-flywheel-has-22-percent-more-to-give-rentomojo-share-price-online-rental-bse--12466056#publisher=newsstand",
           "verified": true
         }
       ],
-      "reason": "Mixed news and technical evidence; monitor carefully."
+      "reason": "Fresh news and technical indicators agree."
     },
     {
       "company": "Share India Securities Limited",
       "symbol": "SHAREINDIA",
       "exchange": "NSE",
-      "confirmedNewsCount": 8,
+      "confirmedNewsCount": 7,
       "gossipCount": 0,
       "horizon": "today",
       "direction": "Positive watch",
-      "predictionScore": 3.8,
-      "confidence": 82,
+      "predictionScore": 3.0,
+      "confidence": 70,
       "riskLevel": "Standard",
       "technicalSignal": "Unavailable",
       "technicalConfidence": null,
@@ -162,49 +262,8 @@
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
-      "company": "Bajaj Finserv Limited",
-      "symbol": "BAJAJFINSV",
-      "exchange": "NSE",
-      "confirmedNewsCount": 4,
-      "gossipCount": 0,
-      "horizon": "today",
-      "direction": "Positive watch",
-      "predictionScore": 4.2,
-      "confidence": 74,
-      "riskLevel": "Standard",
-      "technicalSignal": "Bullish",
-      "technicalConfidence": 67,
-      "lastClose": 1890.9,
-      "catalysts": [
-        {
-          "label": "Stock Market Highlights: Sensex, Nifty End Flat; Sun Pharma, Bajaj Finserv Gain; Trent, ITC Top Drag - NDTV Profit",
-          "type": "results",
-          "verified": true
-        },
-        {
-          "label": "Updates",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [
-        {
-          "label": "Google News India Markets",
-          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPZVBEMV9oLWI3SlFRTS1oMmlpYVN0MnduQWpxb1hudnNOc2M3aFJYZDhTUXpBOEF6V1FXM3M4YVRiWHFNc2E1QjBqRHhxTXlLZVg2dHVRcnJmdzhrdWJnM2VhSFZ4MWZHdmV2QlFLWTVCelkwMUc3WGVnNlVmYXB2SE40V3l6eWdOZ1ZhR3VtSl9kYTVaX2pvSTVZbUJWZG05LW1CMjZsU0VSeGRfMUMwN0tNYWc0UktIdW1tb0N5U0thMkgzV2JTZWxReTVXamFxWDBINHNUaE5vejJuT1liRlNXZjhHTFF5YUhxY19jaWFnWFoxT3FCalM4UFNWdDZGVDRWd0NkYWxTVkVtNzBsdG5R0gGaAkFVX3lxTE5ab3JRQmFLcE1VX25LbU5ncjkwQWdYU0h1Ty1jQU5EdEVYbm5lQ0dQT1djaDV4WkIzMmJjbTk1V2NGTUtZcUdDOGxzcmRsTjhKZGhCM1cwa09MSEYtZ2YzX21lQWktWS1tcnZYLVd3S1FOT3UyZlpqekZBeU1mRW5Ham5QTzZmYklGQ212TzVWbHJFNU1WWmpfUGNjSGw0Zlh3OVQ5bFhoZmxlV0MxZzdNSnYtZHBwMlZqTEZ0R2RLTHZhZURfVjgxZU42a3B2T2UtTXNFeU5FSHF5WDRVLXAzZHNiWlhNQUVfMHY4em81WDhLUzJnREJSWTdNNklsYXdrR29rUnVXSGVCYUs5VzhYeXlXV096SkxMQQ?oc=5",
-          "verified": true
-        }
-      ],
-      "reason": "Fresh news and technical indicators agree."
-    },
-    {
-      "company": "Arvind Limited",
-      "symbol": "ARVIND",
+      "company": "Tech Mahindra Limited",
+      "symbol": "TECHM",
       "exchange": "NSE",
       "confirmedNewsCount": 3,
       "gossipCount": 0,
@@ -215,10 +274,10 @@
       "riskLevel": "Standard",
       "technicalSignal": "Bullish",
       "technicalConfidence": 100,
-      "lastClose": 539.9,
+      "lastClose": 958.35,
       "catalysts": [
         {
-          "label": "India-Canada trade deal lifts textile stocks; Arvind, Gokaldas Exports among top gainers - all you need to know - Upstox",
+          "label": "Sensex Today Trades Higher | Nifty Above 26,000 | Tech Mahindra & Titan Top Gainer - Equitymaster",
           "type": "company news",
           "verified": true
         },
@@ -228,7 +287,7 @@
           "verified": true
         },
         {
-          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
+          "label": "Other Restructuring",
           "type": "announcement",
           "verified": true
         }
@@ -237,39 +296,39 @@
       "sources": [
         {
           "label": "Google News India Markets",
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxORmlQUWNsNElsN3hHMzdxeXBYYUszNTVTTjVVRTgtVTJqN0owdnYwRHd0d1ppY1Y0bWVYd1VnTXZwQ05qUFJlZ0dfNnFxTmNxWkRBM09wSmN2ZVdnVjVvMWFZNEQtekZaUzN1dHdvQkZVOWtnZ1lWZXRJU2tFZVZxb1BOX3pQdVJCOGxGS3RwS2luRERSN1kyeGp2ZUhuRWlGeEMxUGFhb0RoVjFna2pQRUhSRkVUYk1WdFR5OENkaVZSRGwzMVN2Z1I4aG5vTEdOYXk1a0dlRTYxcWF4N0VlY1ZRZFVHRWV4WC1qUkViOWFRY2V4SU9tUDRn?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQXJjRk1icEJvUnE3NXlkcjlSMnF0Q3NzNXVxTWdOeUpFcEZXUjBXQjJ3dFNpajVFeExySDQ4b2MxRzdBbGxHUVExUldNY1hVVDBvX0FtSG1iRWJfd0lXUlc5LTNwUzRwVFVfLUsycTVqeURTWVZNNU95QWJ4aDFyRFpWcUNyS0dtY0UxckIxei0xZFZLZU5LUmxweUxzT0J4SEtFVldkbUhIWGROZlpuX0JOUlBsdnVOdVlhYTNUR0dZQlE0U0RFbGg2Q21zMTBqdUs5SzNB?oc=5",
           "verified": true
         }
       ],
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
-      "company": "Shera Energy Limited",
-      "symbol": "SHERA",
+      "company": "Osia Hyper Retail Limited",
+      "symbol": "OSIAHYPER",
       "exchange": "NSE",
-      "confirmedNewsCount": 6,
+      "confirmedNewsCount": 4,
       "gossipCount": 0,
       "horizon": "today",
-      "direction": "Positive watch",
-      "predictionScore": 3.0,
-      "confidence": 63,
+      "direction": "Negative watch",
+      "predictionScore": -2.8,
+      "confidence": 68,
       "riskLevel": "Standard",
-      "technicalSignal": "Unavailable",
-      "technicalConfidence": null,
-      "lastClose": null,
+      "technicalSignal": "Bearish",
+      "technicalConfidence": 83,
+      "lastClose": 1.34,
       "catalysts": [
         {
-          "label": "General Updates",
+          "label": "Financial Results",
+          "type": "upcoming event",
+          "verified": true
+        },
+        {
+          "label": "Corporate Insolvency Resolution Process",
           "type": "announcement",
           "verified": true
         },
         {
-          "label": "Outcome of Board Meeting",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "General Updates",
+          "label": "Corporate Insolvency Resolution Process",
           "type": "announcement",
           "verified": true
         }
@@ -279,22 +338,88 @@
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
-      "company": "Infosys Limited",
-      "symbol": "INFY",
+      "company": "Premier Limited",
+      "symbol": "PREMIER",
       "exchange": "NSE",
       "confirmedNewsCount": 2,
       "gossipCount": 0,
       "horizon": "today",
-      "direction": "Positive watch",
-      "predictionScore": 3.3,
+      "direction": "Negative watch",
+      "predictionScore": -3.3,
       "confidence": 62,
       "riskLevel": "Standard",
-      "technicalSignal": "Bullish",
+      "technicalSignal": "Bearish",
       "technicalConfidence": 100,
-      "lastClose": 1189.2,
+      "lastClose": 2.56,
       "catalysts": [
         {
-          "label": "Copy of Newspaper Publication",
+          "label": "Avengers: Doomsday First Reviews: Fans Hail Robert Downey Jr, Action, Others Slam 'Exhausting' Storyline",
+          "type": "company news",
+          "verified": true
+        },
+        {
+          "label": "Clarification - Financial Results",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [
+        {
+          "label": "NDTV Business",
+          "url": "https://www.ndtvprofit.com/entertainment/avengers-doomsday-first-reviews-fans-hail-robert-downey-jr-action-others-slam-exhausting-storyline-12466447#publisher=newsstand",
+          "verified": true
+        }
+      ],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "Adani Enterprises Limited",
+      "symbol": "ADANIENT",
+      "exchange": "NSE",
+      "confirmedNewsCount": 2,
+      "gossipCount": 0,
+      "horizon": "today",
+      "direction": "Negative watch",
+      "predictionScore": -3.3,
+      "confidence": 62,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bearish",
+      "technicalConfidence": 100,
+      "lastClose": 2444.7,
+      "catalysts": [
+        {
+          "label": "General Updates",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Acquisition",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "Om Power Transmission Limited",
+      "symbol": "OMPOWER",
+      "exchange": "NSE",
+      "confirmedNewsCount": 4,
+      "gossipCount": 0,
+      "horizon": "today",
+      "direction": "Positive watch",
+      "predictionScore": 4.5,
+      "confidence": 60,
+      "riskLevel": "Standard",
+      "technicalSignal": "Unavailable",
+      "technicalConfidence": null,
+      "lastClose": null,
+      "catalysts": [
+        {
+          "label": "Bagging/Receiving of orders/contracts",
           "type": "announcement",
           "verified": true
         },
@@ -302,140 +427,9 @@
           "label": "Updates",
           "type": "announcement",
           "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "Dynamic Services & Security Limited",
-      "symbol": "DYNAMIC",
-      "exchange": "NSE",
-      "confirmedNewsCount": 5,
-      "gossipCount": 0,
-      "horizon": "today",
-      "direction": "Positive watch",
-      "predictionScore": 3.0,
-      "confidence": 56,
-      "riskLevel": "Standard",
-      "technicalSignal": "Unavailable",
-      "technicalConfidence": null,
-      "lastClose": null,
-      "catalysts": [
-        {
-          "label": "Change in Auditors",
-          "type": "announcement",
-          "verified": true
         },
         {
-          "label": "Outcome of Board Meeting",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Awarding of order(s)/contract(s)",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "The India Cements Limited",
-      "symbol": "INDIACEM",
-      "exchange": "NSE",
-      "confirmedNewsCount": 1,
-      "gossipCount": 0,
-      "horizon": "today",
-      "direction": "Negative watch",
-      "predictionScore": -3.3,
-      "confidence": 55,
-      "riskLevel": "Standard",
-      "technicalSignal": "Bearish",
-      "technicalConfidence": 100,
-      "lastClose": 278.9,
-      "catalysts": [
-        {
-          "label": "Copy of Newspaper Publication",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "Steel Authority of India Limited",
-      "symbol": "SAIL",
-      "exchange": "NSE",
-      "confirmedNewsCount": 6,
-      "gossipCount": 0,
-      "horizon": "today",
-      "direction": "Neutral watch",
-      "predictionScore": -1.8,
-      "confidence": 55,
-      "riskLevel": "High",
-      "technicalSignal": "Bearish",
-      "technicalConfidence": 83,
-      "lastClose": 155.95,
-      "catalysts": [
-        {
-          "label": "MSCI rebalancing: NSE, SAIL to enter MSCI India Index? 3 stocks eye upgrade; ICICI Life, Waaree may exit | Details here - Livemint",
-          "type": "company news",
-          "verified": true
-        },
-        {
-          "label": "Trading Plan under PIT",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Appointment",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [
-        {
-          "label": "Google News India Markets",
-          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQallNRk1MTTZwQmRBMnJneWp6YkFkck9KTmdySDA5TXlDcXlQZVc3Yk9TY3RuTWs1eHR2cHlZQzhPazhNVFNjbkpqLW9XTmVTS3VaazY1LVhZMVFsT0IyODdOMzViTERQN05mbzlkVGtrMDUwVDdSTjdlb3ZuaDNfbUM2eEg1NmgtbDVOdW5MRTdnVjlkam9UbFNzZ3RMQUdJWFdOZnZDa3dweXVmbXNrXzFWeUtNRC1qbm5YZW5ET1JKaElzcG80WnMwbTlyZkh3TVEtampsTUlTQXlkblp0VUJuNUZuNzhGTVN2a0o1VVp3NGNXUXM5NE5RZ2t4Z1RkS0pNM3hMRjZGMGFLNE5Z0gGUAkFVX3lxTE1KM3VuN0g2QnBwcmxjd2xPeXJSdVppeWNYdXFNdGVCNnpFWXIwWGJaVDUzczMzZ29jRTFHQTBGdHhKc3RsampFSWZZMW1LRF9Db1BIVkhkbFhnMldEalVlWmN2QzIyTFA2MVMzNEZ5ejM5RUdXTl9DYjBYQ3l3d2otdVgzSU1Zek5GR2hkZFhVWkJJM2dsSGZsdUw1VE9nTHd0N090ZFpKRmxEUERsWXJNOG43OUVVNmxTaE15M2p6Q0Q2cXdTbWc2TE01Z2RROFRxNmtHdjBlMDdtRkhSdkxDeGZsRWJ2WHMxZVRYTzIyQ2hSZ1hVX29RZ0dPZ2JDdnkzekhUcDVYZjAxUEF5T3Z3SXVQZg?oc=5",
-          "verified": true
-        }
-      ],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "Fortis Healthcare Limited",
-      "symbol": "FORTIS",
-      "exchange": "NSE",
-      "confirmedNewsCount": 12,
-      "gossipCount": 0,
-      "horizon": "today",
-      "direction": "Neutral watch",
-      "predictionScore": 0.8,
-      "confidence": 55,
-      "riskLevel": "High",
-      "technicalSignal": "Unavailable",
-      "technicalConfidence": null,
-      "lastClose": null,
-      "catalysts": [
-        {
-          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Copy of Newspaper Publication",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
+          "label": "Bagging/Receiving of orders/contracts",
           "type": "announcement",
           "verified": true
         }
@@ -459,7 +453,7 @@
       "riskLevel": "Standard",
       "technicalSignal": "Bullish",
       "technicalConfidence": 100,
-      "lastClose": 2614.5,
+      "lastClose": 2630.0,
       "catalysts": [
         {
           "label": "Sensex Today Ends 174 Points Lower | Nifty Below 25,900 | Trent & TCS Among Top Losers - Equitymaster",
@@ -488,18 +482,94 @@
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
-      "company": "Coforge Limited",
-      "symbol": "COFORGE",
+      "company": "Ansal Properties & Infrastructure Limited",
+      "symbol": "ANSALAPI",
+      "exchange": "NSE",
+      "confirmedNewsCount": 8,
+      "gossipCount": 0,
+      "horizon": "tomorrow",
+      "direction": "Positive watch",
+      "predictionScore": 4.7,
+      "confidence": 90,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bullish",
+      "technicalConfidence": 67,
+      "lastClose": 3.59,
+      "catalysts": [
+        {
+          "label": "Financial Results",
+          "type": "upcoming event",
+          "verified": true
+        },
+        {
+          "label": "Fund Raising",
+          "type": "upcoming event",
+          "verified": true
+        },
+        {
+          "label": "Copy of Newspaper Publication",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [],
+      "reason": "Fresh news and technical indicators agree."
+    },
+    {
+      "company": "Steel Authority of India Limited",
+      "symbol": "SAIL",
       "exchange": "NSE",
       "confirmedNewsCount": 6,
       "gossipCount": 0,
       "horizon": "tomorrow",
-      "direction": "Positive watch",
-      "predictionScore": 4.8,
+      "direction": "Negative watch",
+      "predictionScore": -4.0,
       "confidence": 90,
       "riskLevel": "Standard",
+      "technicalSignal": "Bearish",
+      "technicalConfidence": 83,
+      "lastClose": 155.99,
+      "catalysts": [
+        {
+          "label": "MSCI India Index Rebalancing: NSE, SAIL and Three Stocks Eye Entry; ICICI Life and Waaree Face Possible Exit - Kotak Neo",
+          "type": "company news",
+          "verified": true
+        },
+        {
+          "label": "Trading Plan under PIT",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Appointment",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [
+        {
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOcXo1S1dPdVRnS3lFaVp0dWltU3hmbm5aODNoMVpDbHZKZ2dhS3l5d3RkRk82QTFILVgxMTN2SWswMEdTeE5WakE2SGZrdWJMR2d4c3gxYlhOYVZVV2RaVHZpSTg2OElZazRkbkozTXhoSWpZSWpLcDBWbnhfczhBVkFFUUcwSFZyeGVZSUhrcGQ3WmRhUE01Tks5dDRHR3VlQzhYN0VST1ZJSVFMbUFWYlhlQ0ZCZ3lYR2RvM2FUSGRxOUZlb1BOaWhJV0JXbXBfdUx3dl91djdXMVBTWFNDUHJ3?oc=5",
+          "verified": true
+        }
+      ],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "Coforge Limited",
+      "symbol": "COFORGE",
+      "exchange": "NSE",
+      "confirmedNewsCount": 5,
+      "gossipCount": 0,
+      "horizon": "tomorrow",
+      "direction": "Positive watch",
+      "predictionScore": 4.0,
+      "confidence": 84,
+      "riskLevel": "Standard",
       "technicalSignal": "Bullish",
-      "technicalConfidence": 100,
+      "technicalConfidence": 83,
       "lastClose": 2286.5,
       "catalysts": [
         {
@@ -523,79 +593,68 @@
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
-      "company": "Bank of India",
-      "symbol": "BANKINDIA",
+      "company": "Rentomojo Limited",
+      "symbol": "RENTOMOJO",
       "exchange": "NSE",
-      "confirmedNewsCount": 6,
+      "confirmedNewsCount": 2,
       "gossipCount": 0,
       "horizon": "tomorrow",
       "direction": "Positive watch",
-      "predictionScore": 4.6,
-      "confidence": 90,
-      "riskLevel": "Medium",
+      "predictionScore": 6.0,
+      "confidence": 81,
+      "riskLevel": "Standard",
       "technicalSignal": "Bullish",
       "technicalConfidence": 100,
-      "lastClose": 173.11,
+      "lastClose": 610.75,
       "catalysts": [
         {
-          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
-          "type": "announcement",
+          "label": "Rentomojo's IPO Investors Are Up 52%. Motilal Oswal Says 'The Rental Flywheel' Has 22% More To Give",
+          "type": "corporate action",
           "verified": true
         },
         {
-          "label": "Outcome of Board Meeting",
+          "label": "General Updates",
           "type": "announcement",
           "verified": true
-        },
-        {
-          "label": "Fund Raising",
-          "type": "upcoming event",
-          "verified": true
         }
       ],
-      "risks": [
-        {
-          "label": "SBI, PNB, Bank of India: NIFTY PSU Bank falls 3% after SC revises pension norms; Morgan Stanley flags risks - Upstox",
-          "type": "company news",
-          "verified": true
-        }
-      ],
+      "risks": [],
       "sources": [
         {
-          "label": "Google News India Markets",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPeWRsQzVPUEtmRHVMUWZ4LURGTFNVdGZEODFmR3h2X1ZnTDJvMkZNdGxPSDVtODRhdUYwaWJ1aGxhNnZBRWFsN1FwQjFXREt3Z2RrQ2NEMnRvRkR6S0xWV3o0RGZ5Z2dON2liOWJRMkF0QUJaS3FUcTkyNFMtSWM1bXV5WFo0M0RYTWhacDEzajJXeUduM1N0SV9Gb2d0MkZkWk9RZlNCbFRabkpIR014blhVdjFCNEJXZEFKNER5aGlpZXFOYmZTVHR3SHp0NGNQVjduY0s2cGlnTXpmcHVVUEhGenl3LWRaNFJtMmxpRFY5RWM?oc=5",
+          "label": "NDTV Business",
+          "url": "https://www.ndtvprofit.com/markets/rentomojos-ipo-investors-are-up-52-percent-motilal-oswal-says-the-rental-flywheel-has-22-percent-more-to-give-rentomojo-share-price-online-rental-bse--12466056#publisher=newsstand",
           "verified": true
         }
       ],
-      "reason": "Mixed news and technical evidence; monitor carefully."
+      "reason": "Fresh news and technical indicators agree."
     },
     {
-      "company": "Steel Authority of India Limited",
-      "symbol": "SAIL",
+      "company": "Tech Mahindra Limited",
+      "symbol": "TECHM",
       "exchange": "NSE",
-      "confirmedNewsCount": 6,
+      "confirmedNewsCount": 3,
       "gossipCount": 0,
       "horizon": "tomorrow",
-      "direction": "Negative watch",
-      "predictionScore": -3.0,
-      "confidence": 84,
+      "direction": "Positive watch",
+      "predictionScore": 4.8,
+      "confidence": 80,
       "riskLevel": "Standard",
-      "technicalSignal": "Bearish",
-      "technicalConfidence": 83,
-      "lastClose": 155.95,
+      "technicalSignal": "Bullish",
+      "technicalConfidence": 100,
+      "lastClose": 958.35,
       "catalysts": [
         {
-          "label": "MSCI rebalancing: NSE, SAIL to enter MSCI India Index? 3 stocks eye upgrade; ICICI Life, Waaree may exit | Details here - Livemint",
+          "label": "Sensex Today Trades Higher | Nifty Above 26,000 | Tech Mahindra & Titan Top Gainer - Equitymaster",
           "type": "company news",
           "verified": true
         },
         {
-          "label": "Trading Plan under PIT",
+          "label": "General Updates",
           "type": "announcement",
           "verified": true
         },
         {
-          "label": "Appointment",
+          "label": "Other Restructuring",
           "type": "announcement",
           "verified": true
         }
@@ -604,22 +663,199 @@
       "sources": [
         {
           "label": "Google News India Markets",
-          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQallNRk1MTTZwQmRBMnJneWp6YkFkck9KTmdySDA5TXlDcXlQZVc3Yk9TY3RuTWs1eHR2cHlZQzhPazhNVFNjbkpqLW9XTmVTS3VaazY1LVhZMVFsT0IyODdOMzViTERQN05mbzlkVGtrMDUwVDdSTjdlb3ZuaDNfbUM2eEg1NmgtbDVOdW5MRTdnVjlkam9UbFNzZ3RMQUdJWFdOZnZDa3dweXVmbXNrXzFWeUtNRC1qbm5YZW5ET1JKaElzcG80WnMwbTlyZkh3TVEtampsTUlTQXlkblp0VUJuNUZuNzhGTVN2a0o1VVp3NGNXUXM5NE5RZ2t4Z1RkS0pNM3hMRjZGMGFLNE5Z0gGUAkFVX3lxTE1KM3VuN0g2QnBwcmxjd2xPeXJSdVppeWNYdXFNdGVCNnpFWXIwWGJaVDUzczMzZ29jRTFHQTBGdHhKc3RsampFSWZZMW1LRF9Db1BIVkhkbFhnMldEalVlWmN2QzIyTFA2MVMzNEZ5ejM5RUdXTl9DYjBYQ3l3d2otdVgzSU1Zek5GR2hkZFhVWkJJM2dsSGZsdUw1VE9nTHd0N090ZFpKRmxEUERsWXJNOG43OUVVNmxTaE15M2p6Q0Q2cXdTbWc2TE01Z2RROFRxNmtHdjBlMDdtRkhSdkxDeGZsRWJ2WHMxZVRYTzIyQ2hSZ1hVX29RZ0dPZ2JDdnkzekhUcDVYZjAxUEF5T3Z3SXVQZg?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQXJjRk1icEJvUnE3NXlkcjlSMnF0Q3NzNXVxTWdOeUpFcEZXUjBXQjJ3dFNpajVFeExySDQ4b2MxRzdBbGxHUVExUldNY1hVVDBvX0FtSG1iRWJfd0lXUlc5LTNwUzRwVFVfLUsycTVqeURTWVZNNU95QWJ4aDFyRFpWcUNyS0dtY0UxckIxei0xZFZLZU5LUmxweUxzT0J4SEtFVldkbUhIWGROZlpuX0JOUlBsdnVOdVlhYTNUR0dZQlE0U0RFbGg2Q21zMTBqdUs5SzNB?oc=5",
           "verified": true
         }
       ],
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
-      "company": "Share India Securities Limited",
-      "symbol": "SHAREINDIA",
+      "company": "TVS Motor Company Limited",
+      "symbol": "TVSMOTOR",
       "exchange": "NSE",
-      "confirmedNewsCount": 8,
+      "confirmedNewsCount": 7,
       "gossipCount": 0,
       "horizon": "tomorrow",
       "direction": "Positive watch",
-      "predictionScore": 3.8,
-      "confidence": 82,
+      "predictionScore": 2.4,
+      "confidence": 78,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bullish",
+      "technicalConfidence": 50,
+      "lastClose": 4475.2,
+      "catalysts": [
+        {
+          "label": "TVS Motor To Invest Rs 500 Crore In RCB, Acquire 44.64% Stake In Times Cricket",
+          "type": "company news",
+          "verified": true
+        },
+        {
+          "label": "Committee Meeting Updates",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Acquisition",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [
+        {
+          "label": "NDTV Business",
+          "url": "https://www.ndtvprofit.com/business/tvs-motor-to-invest-rs-500-crore-in-rcb-acquire-44-64-stake-in-times-cricket-12466106#publisher=newsstand",
+          "verified": true
+        }
+      ],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "Dynamic Services & Security Limited",
+      "symbol": "DYNAMIC",
+      "exchange": "NSE",
+      "confirmedNewsCount": 6,
+      "gossipCount": 0,
+      "horizon": "tomorrow",
+      "direction": "Positive watch",
+      "predictionScore": 4.5,
+      "confidence": 74,
+      "riskLevel": "Standard",
+      "technicalSignal": "Unavailable",
+      "technicalConfidence": null,
+      "lastClose": null,
+      "catalysts": [
+        {
+          "label": "Awarding of order(s)/contract(s)",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Change in Auditors",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Outcome of Board Meeting",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "Premier Limited",
+      "symbol": "PREMIER",
+      "exchange": "NSE",
+      "confirmedNewsCount": 2,
+      "gossipCount": 0,
+      "horizon": "tomorrow",
+      "direction": "Negative watch",
+      "predictionScore": -4.8,
+      "confidence": 73,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bearish",
+      "technicalConfidence": 100,
+      "lastClose": 2.56,
+      "catalysts": [
+        {
+          "label": "Avengers: Doomsday First Reviews: Fans Hail Robert Downey Jr, Action, Others Slam 'Exhausting' Storyline",
+          "type": "company news",
+          "verified": true
+        },
+        {
+          "label": "Clarification - Financial Results",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [
+        {
+          "label": "NDTV Business",
+          "url": "https://www.ndtvprofit.com/entertainment/avengers-doomsday-first-reviews-fans-hail-robert-downey-jr-action-others-slam-exhausting-storyline-12466447#publisher=newsstand",
+          "verified": true
+        }
+      ],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "Adani Enterprises Limited",
+      "symbol": "ADANIENT",
+      "exchange": "NSE",
+      "confirmedNewsCount": 2,
+      "gossipCount": 0,
+      "horizon": "tomorrow",
+      "direction": "Negative watch",
+      "predictionScore": -4.8,
+      "confidence": 73,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bearish",
+      "technicalConfidence": 100,
+      "lastClose": 2444.7,
+      "catalysts": [
+        {
+          "label": "General Updates",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Acquisition",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "Osia Hyper Retail Limited",
+      "symbol": "OSIAHYPER",
+      "exchange": "NSE",
+      "confirmedNewsCount": 4,
+      "gossipCount": 0,
+      "horizon": "tomorrow",
+      "direction": "Negative watch",
+      "predictionScore": -3.5,
+      "confidence": 73,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bearish",
+      "technicalConfidence": 83,
+      "lastClose": 1.34,
+      "catalysts": [
+        {
+          "label": "Financial Results",
+          "type": "upcoming event",
+          "verified": true
+        },
+        {
+          "label": "Corporate Insolvency Resolution Process",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Corporate Insolvency Resolution Process",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "Share India Securities Limited",
+      "symbol": "SHAREINDIA",
+      "exchange": "NSE",
+      "confirmedNewsCount": 7,
+      "gossipCount": 0,
+      "horizon": "tomorrow",
+      "direction": "Positive watch",
+      "predictionScore": 3.0,
+      "confidence": 70,
       "riskLevel": "Standard",
       "technicalSignal": "Unavailable",
       "technicalConfidence": null,
@@ -643,260 +879,6 @@
       ],
       "risks": [],
       "sources": [],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "Bajaj Finserv Limited",
-      "symbol": "BAJAJFINSV",
-      "exchange": "NSE",
-      "confirmedNewsCount": 4,
-      "gossipCount": 0,
-      "horizon": "tomorrow",
-      "direction": "Positive watch",
-      "predictionScore": 5.2,
-      "confidence": 81,
-      "riskLevel": "Standard",
-      "technicalSignal": "Bullish",
-      "technicalConfidence": 67,
-      "lastClose": 1890.9,
-      "catalysts": [
-        {
-          "label": "Stock Market Highlights: Sensex, Nifty End Flat; Sun Pharma, Bajaj Finserv Gain; Trent, ITC Top Drag - NDTV Profit",
-          "type": "results",
-          "verified": true
-        },
-        {
-          "label": "Updates",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [
-        {
-          "label": "Google News India Markets",
-          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPZVBEMV9oLWI3SlFRTS1oMmlpYVN0MnduQWpxb1hudnNOc2M3aFJYZDhTUXpBOEF6V1FXM3M4YVRiWHFNc2E1QjBqRHhxTXlLZVg2dHVRcnJmdzhrdWJnM2VhSFZ4MWZHdmV2QlFLWTVCelkwMUc3WGVnNlVmYXB2SE40V3l6eWdOZ1ZhR3VtSl9kYTVaX2pvSTVZbUJWZG05LW1CMjZsU0VSeGRfMUMwN0tNYWc0UktIdW1tb0N5U0thMkgzV2JTZWxReTVXamFxWDBINHNUaE5vejJuT1liRlNXZjhHTFF5YUhxY19jaWFnWFoxT3FCalM4UFNWdDZGVDRWd0NkYWxTVkVtNzBsdG5R0gGaAkFVX3lxTE5ab3JRQmFLcE1VX25LbU5ncjkwQWdYU0h1Ty1jQU5EdEVYbm5lQ0dQT1djaDV4WkIzMmJjbTk1V2NGTUtZcUdDOGxzcmRsTjhKZGhCM1cwa09MSEYtZ2YzX21lQWktWS1tcnZYLVd3S1FOT3UyZlpqekZBeU1mRW5Ham5QTzZmYklGQ212TzVWbHJFNU1WWmpfUGNjSGw0Zlh3OVQ5bFhoZmxlV0MxZzdNSnYtZHBwMlZqTEZ0R2RLTHZhZURfVjgxZU42a3B2T2UtTXNFeU5FSHF5WDRVLXAzZHNiWlhNQUVfMHY4em81WDhLUzJnREJSWTdNNklsYXdrR29rUnVXSGVCYUs5VzhYeXlXV096SkxMQQ?oc=5",
-          "verified": true
-        }
-      ],
-      "reason": "Fresh news and technical indicators agree."
-    },
-    {
-      "company": "Arvind Limited",
-      "symbol": "ARVIND",
-      "exchange": "NSE",
-      "confirmedNewsCount": 3,
-      "gossipCount": 0,
-      "horizon": "tomorrow",
-      "direction": "Positive watch",
-      "predictionScore": 4.8,
-      "confidence": 80,
-      "riskLevel": "Standard",
-      "technicalSignal": "Bullish",
-      "technicalConfidence": 100,
-      "lastClose": 539.9,
-      "catalysts": [
-        {
-          "label": "India-Canada trade deal lifts textile stocks; Arvind, Gokaldas Exports among top gainers - all you need to know - Upstox",
-          "type": "company news",
-          "verified": true
-        },
-        {
-          "label": "General Updates",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [
-        {
-          "label": "Google News India Markets",
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxORmlQUWNsNElsN3hHMzdxeXBYYUszNTVTTjVVRTgtVTJqN0owdnYwRHd0d1ppY1Y0bWVYd1VnTXZwQ05qUFJlZ0dfNnFxTmNxWkRBM09wSmN2ZVdnVjVvMWFZNEQtekZaUzN1dHdvQkZVOWtnZ1lWZXRJU2tFZVZxb1BOX3pQdVJCOGxGS3RwS2luRERSN1kyeGp2ZUhuRWlGeEMxUGFhb0RoVjFna2pQRUhSRkVUYk1WdFR5OENkaVZSRGwzMVN2Z1I4aG5vTEdOYXk1a0dlRTYxcWF4N0VlY1ZRZFVHRWV4WC1qUkViOWFRY2V4SU9tUDRn?oc=5",
-          "verified": true
-        }
-      ],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "Infosys Limited",
-      "symbol": "INFY",
-      "exchange": "NSE",
-      "confirmedNewsCount": 2,
-      "gossipCount": 0,
-      "horizon": "tomorrow",
-      "direction": "Positive watch",
-      "predictionScore": 4.8,
-      "confidence": 73,
-      "riskLevel": "Standard",
-      "technicalSignal": "Bullish",
-      "technicalConfidence": 100,
-      "lastClose": 1189.2,
-      "catalysts": [
-        {
-          "label": "Copy of Newspaper Publication",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Updates",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "The India Cements Limited",
-      "symbol": "INDIACEM",
-      "exchange": "NSE",
-      "confirmedNewsCount": 1,
-      "gossipCount": 0,
-      "horizon": "tomorrow",
-      "direction": "Negative watch",
-      "predictionScore": -4.8,
-      "confidence": 66,
-      "riskLevel": "Standard",
-      "technicalSignal": "Bearish",
-      "technicalConfidence": 100,
-      "lastClose": 278.9,
-      "catalysts": [
-        {
-          "label": "Copy of Newspaper Publication",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "Shera Energy Limited",
-      "symbol": "SHERA",
-      "exchange": "NSE",
-      "confirmedNewsCount": 6,
-      "gossipCount": 0,
-      "horizon": "tomorrow",
-      "direction": "Positive watch",
-      "predictionScore": 3.0,
-      "confidence": 63,
-      "riskLevel": "Standard",
-      "technicalSignal": "Unavailable",
-      "technicalConfidence": null,
-      "lastClose": null,
-      "catalysts": [
-        {
-          "label": "General Updates",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Outcome of Board Meeting",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "General Updates",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "Asian Paints Limited",
-      "symbol": "ASIANPAINT",
-      "exchange": "NSE",
-      "confirmedNewsCount": 3,
-      "gossipCount": 0,
-      "horizon": "tomorrow",
-      "direction": "Positive watch",
-      "predictionScore": 3.2,
-      "confidence": 60,
-      "riskLevel": "Standard",
-      "technicalSignal": "Bullish",
-      "technicalConfidence": 67,
-      "lastClose": 2628.7,
-      "catalysts": [
-        {
-          "label": "HPCL, Indian Oil, Asian Paints, IndiGo: Oil-sensitive stocks in focus as crude oil drops to 3-month-low - Upstox",
-          "type": "company news",
-          "verified": true
-        },
-        {
-          "label": "Trading Window",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "General Updates",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [
-        {
-          "label": "Google News India Markets",
-          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOMXh3WHJnRHBNcWNLamhiYmVjM05YV2pXX3d3UDNCTWU2NndTOVJ6NjJrY2ZhcmVqb2xUbnR3R25qSkZKb3plX3ZiZWJOcHNCNDBWdUs4NWVDb1J2XzQ1ajFnaXh5SGlUM3ZWWVVkMkU0cDI1RHpiY3hRQzlQSnlSbVlYOG8xUnBsbWxCYjR2bXR3QXlzSkVZYXlWelA4eWlrUFZudjdQYkFZVzhBSUFFeUdVdzVobENfOElRMmpVeFVIc0NTOGdGSkhBUmpkRG1jcm1kWW9ZRDZZTHFSMVhVd1BuR0RjUEMyS2w1bDFRREN6cktaVkdjLWotemF6WkozTWVqSldKeFpVN1BE?oc=5",
-          "verified": true
-        }
-      ],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "AVRO INDIA LIMITED",
-      "symbol": "AVROIND",
-      "exchange": "NSE",
-      "confirmedNewsCount": 4,
-      "gossipCount": 0,
-      "horizon": "tomorrow",
-      "direction": "Negative watch",
-      "predictionScore": -2.4,
-      "confidence": 57,
-      "riskLevel": "Standard",
-      "technicalSignal": "Bearish",
-      "technicalConfidence": 50,
-      "lastClose": 5.1,
-      "catalysts": [
-        {
-          "label": "Avro India Ltd (AVROIND: NSE) Stock Price & News - Google",
-          "type": "company news",
-          "verified": true
-        },
-        {
-          "label": "Resignation of Director/KMP/SMP",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Resignation",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [
-        {
-          "label": "Google News India Markets",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83ektvTGFONDhQUTRadnVPZkM4QkNIOWR0ZnhfMXFoaWl5ZmFQSHA5a29TMG10YlVxRHBzZFZ1XzA2MFh0Z2lGNEVuczJMVm4tdlJhSmlOMnM2NXRJ?oc=5",
-          "verified": true
-        }
-      ],
       "reason": "Mixed news and technical evidence; monitor carefully."
     }
   ]
