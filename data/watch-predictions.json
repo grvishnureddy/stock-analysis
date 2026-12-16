@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T11:31:01+00:00",
+  "generatedAt": "2026-12-16T05:58:38+00:00",
   "method": "Heuristic ranking from recent verified news, downweighted social gossip, exchange events, and technical indicator agreement.",
   "disclaimer": "Research shortlist only. Predictions are not guaranteed and are not investment advice.",
   "today": [
@@ -7,7 +7,7 @@
       "company": "Ansal Properties & Infrastructure Limited",
       "symbol": "ANSALAPI",
       "exchange": "NSE",
-      "confirmedNewsCount": 8,
+      "confirmedNewsCount": 7,
       "gossipCount": 0,
       "horizon": "today",
       "direction": "Positive watch",
@@ -16,7 +16,7 @@
       "riskLevel": "Standard",
       "technicalSignal": "Bullish",
       "technicalConfidence": 67,
-      "lastClose": 3.59,
+      "lastClose": 3.66,
       "catalysts": [
         {
           "label": "Financial Results",
@@ -39,32 +39,89 @@
       "reason": "Fresh news and technical indicators agree."
     },
     {
-      "company": "Tata Consultancy Services Limited",
-      "symbol": "TCS",
+      "company": "Infosys Limited",
+      "symbol": "INFY",
+      "exchange": "NSE",
+      "confirmedNewsCount": 6,
+      "gossipCount": 0,
+      "horizon": "today",
+      "direction": "Negative watch",
+      "predictionScore": -3.7,
+      "confidence": 89,
+      "riskLevel": "Medium",
+      "technicalSignal": "Bearish",
+      "technicalConfidence": 83,
+      "lastClose": 1128.7,
+      "catalysts": [
+        {
+          "label": "Stock Market Today: Sensex Slides 500 Points, Nifty 50 Near 25,750; Infosys, HCLTech, Trent Among Top Drags",
+          "type": "company news",
+          "verified": true
+        },
+        {
+          "label": "Sensex Today Tanks 736 points | Nifty Below 25,750 | HCL Tech & Infosys Top Losers - Equitymaster",
+          "type": "company news",
+          "verified": true
+        },
+        {
+          "label": "Financial Results",
+          "type": "upcoming event",
+          "verified": true
+        }
+      ],
+      "risks": [
+        {
+          "label": "IT Stocks In Red: TCS, Wipro, HCL Tech, Infosys, Others Fall. Nifty IT Down For Fourth Straight Session",
+          "type": "company news",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "NDTV Business",
+          "url": "https://www.ndtvprofit.com/markets/stock-market-today-live-december-16-sensex-today-nifty-nikkei-kospi-slide-wall-street-brent-near-83-oil-prices-stocks-to-watch-ipo-today-12470518#publisher=newsstand",
+          "verified": true
+        },
+        {
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQZkRyMi1YZXN6YXpQd3ZhbnB6Y0RYQzBzd3ZhanJjTjdzc1BKQWwyN1RUUDVlLTY4ejBycV9VLTJmQVQzeWpFamFaek4xZURXUE9OX0puRjdiQnZpLUVWVjBqN2pzMVkwVE9FZldZRXB6emNnc1NSdUJnUDdCRWVnaGt5NnlGZWdXa25PU0pDN3g0UW5Uc1Q5LWZGOHg4M0pMTjdyM0t0ZVNIRWZsalljVGlWYTNJeHFhQkRuRnBic3lmbnh3cmJVMkVGYVZpY0FyUWlmUEVxUVp6bzlvUFEyU1BHWW5BT3RvdlBJYVdtY0lFai1CVi10MFJWWm5YYlRWVFdxTHczS0g0WXZRRnRBTEpEZHNlczQzU001NFhXMldRWVYzYWJ5ZURoSTl2QlpBQTFLcHpSVm0tdw?oc=5",
+          "verified": true
+        },
+        {
+          "label": "NDTV Business",
+          "url": "https://www.ndtvprofit.com/markets/it-stocks-in-red-tcs-wipro-hcl-tech-infosys-others-fall-nifty-it-down-for-fourth-straight-session-12470621#publisher=newsstand",
+          "verified": true
+        }
+      ],
+      "reason": "Fresh news and technical indicators agree."
+    },
+    {
+      "company": "IndusInd Bank Limited",
+      "symbol": "INDUSINDBK",
       "exchange": "NSE",
       "confirmedNewsCount": 6,
       "gossipCount": 0,
       "horizon": "today",
       "direction": "Positive watch",
-      "predictionScore": 3.3,
-      "confidence": 90,
+      "predictionScore": 3.7,
+      "confidence": 89,
       "riskLevel": "Standard",
       "technicalSignal": "Bullish",
-      "technicalConfidence": 100,
-      "lastClose": 2630.0,
+      "technicalConfidence": 83,
+      "lastClose": 970.8,
       "catalysts": [
         {
-          "label": "Sensex Today Ends 174 Points Lower | Nifty Below 25,900 | Trent & TCS Among Top Losers - Equitymaster",
+          "label": "IndusInd Bank Shares: Motilal Oswal Upgrades Rating, Sees Up To 30% Upside; Check Revised Target Price",
           "type": "company news",
           "verified": true
         },
         {
-          "label": "Updates",
+          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
           "type": "announcement",
           "verified": true
         },
         {
-          "label": "Updates",
+          "label": "Investor Presentation",
           "type": "announcement",
           "verified": true
         }
@@ -72,12 +129,12 @@
       "risks": [],
       "sources": [
         {
-          "label": "Google News India Markets",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObUtIR3BzM05OeGw1OUp5OEl1S3VDLUF0M011STdFUjl0d3VkNHhZeklTTENKQW9iTk5CeU9fMERhUllCVUh5S0cwQXdFSy12WHlqSFlFNWM1ZXBDODd1bUFPSFlXSTNBNG5fRDRJM1hVbFcwRDdCaGtua1dQd3pCVld2UWp6ZDZXOTE5ZFRZWFlGUXE3LVo3VC1hejRDSTkxdVB3Q1FmVTd4YkRhWWpIWGJTb2dJYTdyRzBPWFF0WmJpZ1BWdXIzTnNKc1VPdWs5UDVaYTY5ZU1mb2s?oc=5",
+          "label": "NDTV Business",
+          "url": "https://www.ndtvprofit.com/markets/indusind-bank-shares-motilal-oswal-upgrades-rating-sees-30-upside-check-revised-target-price-12470567#publisher=newsstand",
           "verified": true
         }
       ],
-      "reason": "Mixed news and technical evidence; monitor carefully."
+      "reason": "Fresh news and technical indicators agree."
     },
     {
       "company": "Steel Authority of India Limited",
@@ -92,7 +149,7 @@
       "riskLevel": "Standard",
       "technicalSignal": "Bearish",
       "technicalConfidence": 83,
-      "lastClose": 155.99,
+      "lastClose": 156.46,
       "catalysts": [
         {
           "label": "MSCI India Index Rebalancing: NSE, SAIL and Three Stocks Eye Entry; ICICI Life and Waaree Face Possible Exit - Kotak Neo",
@@ -121,114 +178,8 @@
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
-      "company": "Coforge Limited",
-      "symbol": "COFORGE",
-      "exchange": "NSE",
-      "confirmedNewsCount": 5,
-      "gossipCount": 0,
-      "horizon": "today",
-      "direction": "Positive watch",
-      "predictionScore": 2.8,
-      "confidence": 75,
-      "riskLevel": "Standard",
-      "technicalSignal": "Bullish",
-      "technicalConfidence": 83,
-      "lastClose": 2286.5,
-      "catalysts": [
-        {
-          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "General Updates",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "General Updates",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "Dynamic Services & Security Limited",
-      "symbol": "DYNAMIC",
-      "exchange": "NSE",
-      "confirmedNewsCount": 6,
-      "gossipCount": 0,
-      "horizon": "today",
-      "direction": "Positive watch",
-      "predictionScore": 4.5,
-      "confidence": 74,
-      "riskLevel": "Standard",
-      "technicalSignal": "Unavailable",
-      "technicalConfidence": null,
-      "lastClose": null,
-      "catalysts": [
-        {
-          "label": "Awarding of order(s)/contract(s)",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Change in Auditors",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Outcome of Board Meeting",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "Rentomojo Limited",
-      "symbol": "RENTOMOJO",
-      "exchange": "NSE",
-      "confirmedNewsCount": 2,
-      "gossipCount": 0,
-      "horizon": "today",
-      "direction": "Positive watch",
-      "predictionScore": 4.7,
-      "confidence": 72,
-      "riskLevel": "Standard",
-      "technicalSignal": "Bullish",
-      "technicalConfidence": 100,
-      "lastClose": 610.75,
-      "catalysts": [
-        {
-          "label": "Rentomojo's IPO Investors Are Up 52%. Motilal Oswal Says 'The Rental Flywheel' Has 22% More To Give",
-          "type": "corporate action",
-          "verified": true
-        },
-        {
-          "label": "General Updates",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [
-        {
-          "label": "NDTV Business",
-          "url": "https://www.ndtvprofit.com/markets/rentomojos-ipo-investors-are-up-52-percent-motilal-oswal-says-the-rental-flywheel-has-22-percent-more-to-give-rentomojo-share-price-online-rental-bse--12466056#publisher=newsstand",
-          "verified": true
-        }
-      ],
-      "reason": "Fresh news and technical indicators agree."
-    },
-    {
-      "company": "Share India Securities Limited",
-      "symbol": "SHAREINDIA",
+      "company": "Pace Digitek Limited",
+      "symbol": "PACEDIGITK",
       "exchange": "NSE",
       "confirmedNewsCount": 7,
       "gossipCount": 0,
@@ -242,17 +193,17 @@
       "lastClose": null,
       "catalysts": [
         {
-          "label": "Action(s) taken or orders passed",
+          "label": "Bagging/Receiving of orders/contracts",
           "type": "announcement",
           "verified": true
         },
         {
-          "label": "Issue of Securities",
+          "label": "Press Release",
           "type": "announcement",
           "verified": true
         },
         {
-          "label": "Redemption",
+          "label": "Bagging/Receiving of orders/contracts",
           "type": "announcement",
           "verified": true
         }
@@ -274,7 +225,7 @@
       "riskLevel": "Standard",
       "technicalSignal": "Bullish",
       "technicalConfidence": 100,
-      "lastClose": 958.35,
+      "lastClose": 941.4,
       "catalysts": [
         {
           "label": "Sensex Today Trades Higher | Nifty Above 26,000 | Tech Mahindra & Titan Top Gainer - Equitymaster",
@@ -315,7 +266,7 @@
       "riskLevel": "Standard",
       "technicalSignal": "Bearish",
       "technicalConfidence": 83,
-      "lastClose": 1.34,
+      "lastClose": 1.32,
       "catalysts": [
         {
           "label": "Financial Results",
@@ -338,27 +289,32 @@
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
-      "company": "Premier Limited",
-      "symbol": "PREMIER",
+      "company": "CREDITACCESS GRAMEEN LIMITED",
+      "symbol": "CREDITACC",
       "exchange": "NSE",
-      "confirmedNewsCount": 2,
+      "confirmedNewsCount": 5,
       "gossipCount": 0,
       "horizon": "today",
       "direction": "Negative watch",
-      "predictionScore": -3.3,
-      "confidence": 62,
+      "predictionScore": -2.2,
+      "confidence": 67,
       "riskLevel": "Standard",
       "technicalSignal": "Bearish",
-      "technicalConfidence": 100,
-      "lastClose": 2.56,
+      "technicalConfidence": 67,
+      "lastClose": 965.2,
       "catalysts": [
         {
-          "label": "Avengers: Doomsday First Reviews: Fans Hail Robert Downey Jr, Action, Others Slam 'Exhausting' Storyline",
+          "label": "CreditAccess Grameen Shares Look Attractively Valued, Says Motilal Oswal; Check Target Price",
           "type": "company news",
           "verified": true
         },
         {
-          "label": "Clarification - Financial Results",
+          "label": "General Updates",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
           "type": "announcement",
           "verified": true
         }
@@ -367,15 +323,50 @@
       "sources": [
         {
           "label": "NDTV Business",
-          "url": "https://www.ndtvprofit.com/entertainment/avengers-doomsday-first-reviews-fans-hail-robert-downey-jr-action-others-slam-exhausting-storyline-12466447#publisher=newsstand",
+          "url": "https://www.ndtvprofit.com/markets/creditaccess-grameen-shares-look-attractively-valued-says-motilal-oswal-check-target-price-12470684#publisher=newsstand",
           "verified": true
         }
       ],
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
-      "company": "Adani Enterprises Limited",
-      "symbol": "ADANIENT",
+      "company": "Coforge Limited",
+      "symbol": "COFORGE",
+      "exchange": "NSE",
+      "confirmedNewsCount": 5,
+      "gossipCount": 0,
+      "horizon": "today",
+      "direction": "Positive watch",
+      "predictionScore": 2.2,
+      "confidence": 67,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bullish",
+      "technicalConfidence": 67,
+      "lastClose": 2250.8,
+      "catalysts": [
+        {
+          "label": "Press Release",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "General Updates",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "Aptus Value Housing Finance India Limited",
+      "symbol": "APTUS",
       "exchange": "NSE",
       "confirmedNewsCount": 2,
       "gossipCount": 0,
@@ -386,21 +377,27 @@
       "riskLevel": "Standard",
       "technicalSignal": "Bearish",
       "technicalConfidence": 100,
-      "lastClose": 2444.7,
+      "lastClose": 163.05,
       "catalysts": [
         {
-          "label": "General Updates",
-          "type": "announcement",
+          "label": "Aptus Value Housing Finance India Ltd. Share Price Live Today - CNBC TV18",
+          "type": "company news",
           "verified": true
         },
         {
-          "label": "Acquisition",
+          "label": "Shareholders meeting",
           "type": "announcement",
           "verified": true
         }
       ],
       "risks": [],
-      "sources": [],
+      "sources": [
+        {
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbnFuN2IxcVhJdGNqSDU1TURFVHN1TzBFcVV1cUJ0TkhCWENKVXJlaUZscXpScUducWNBZ0RBc3ZqWTQ5eGs1Y2lvOFFhV2lyTGZzMjJkVHJUYUdwSERBazlWRUZsWTk2VmtFRWl5WTM5YklqaGtnejF4MmF2czJkOTFuRU1HQVBkMzB6d1ZMaVlRblJESEtjd2xkc0M?oc=5",
+          "verified": true
+        }
+      ],
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
@@ -437,64 +434,58 @@
       "risks": [],
       "sources": [],
       "reason": "Mixed news and technical evidence; monitor carefully."
-    }
-  ],
-  "tomorrow": [
+    },
     {
-      "company": "Tata Consultancy Services Limited",
-      "symbol": "TCS",
+      "company": "Share India Securities Limited",
+      "symbol": "SHAREINDIA",
       "exchange": "NSE",
       "confirmedNewsCount": 6,
       "gossipCount": 0,
-      "horizon": "tomorrow",
+      "horizon": "today",
       "direction": "Positive watch",
-      "predictionScore": 4.8,
-      "confidence": 90,
+      "predictionScore": 2.2,
+      "confidence": 58,
       "riskLevel": "Standard",
-      "technicalSignal": "Bullish",
-      "technicalConfidence": 100,
-      "lastClose": 2630.0,
+      "technicalSignal": "Unavailable",
+      "technicalConfidence": null,
+      "lastClose": null,
       "catalysts": [
         {
-          "label": "Sensex Today Ends 174 Points Lower | Nifty Below 25,900 | Trent & TCS Among Top Losers - Equitymaster",
-          "type": "company news",
-          "verified": true
-        },
-        {
-          "label": "Updates",
+          "label": "Action(s) taken or orders passed",
           "type": "announcement",
           "verified": true
         },
         {
-          "label": "Updates",
+          "label": "Issue of Securities",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Redemption",
           "type": "announcement",
           "verified": true
         }
       ],
       "risks": [],
-      "sources": [
-        {
-          "label": "Google News India Markets",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObUtIR3BzM05OeGw1OUp5OEl1S3VDLUF0M011STdFUjl0d3VkNHhZeklTTENKQW9iTk5CeU9fMERhUllCVUh5S0cwQXdFSy12WHlqSFlFNWM1ZXBDODd1bUFPSFlXSTNBNG5fRDRJM1hVbFcwRDdCaGtua1dQd3pCVld2UWp6ZDZXOTE5ZFRZWFlGUXE3LVo3VC1hejRDSTkxdVB3Q1FmVTd4YkRhWWpIWGJTb2dJYTdyRzBPWFF0WmJpZ1BWdXIzTnNKc1VPdWs5UDVaYTY5ZU1mb2s?oc=5",
-          "verified": true
-        }
-      ],
+      "sources": [],
       "reason": "Mixed news and technical evidence; monitor carefully."
-    },
+    }
+  ],
+  "tomorrow": [
     {
       "company": "Ansal Properties & Infrastructure Limited",
       "symbol": "ANSALAPI",
       "exchange": "NSE",
-      "confirmedNewsCount": 8,
+      "confirmedNewsCount": 7,
       "gossipCount": 0,
       "horizon": "tomorrow",
       "direction": "Positive watch",
-      "predictionScore": 4.7,
+      "predictionScore": 5.2,
       "confidence": 90,
       "riskLevel": "Standard",
       "technicalSignal": "Bullish",
       "technicalConfidence": 67,
-      "lastClose": 3.59,
+      "lastClose": 3.66,
       "catalysts": [
         {
           "label": "Financial Results",
@@ -517,6 +508,104 @@
       "reason": "Fresh news and technical indicators agree."
     },
     {
+      "company": "Infosys Limited",
+      "symbol": "INFY",
+      "exchange": "NSE",
+      "confirmedNewsCount": 6,
+      "gossipCount": 0,
+      "horizon": "tomorrow",
+      "direction": "Negative watch",
+      "predictionScore": -5.0,
+      "confidence": 90,
+      "riskLevel": "Medium",
+      "technicalSignal": "Bearish",
+      "technicalConfidence": 83,
+      "lastClose": 1128.7,
+      "catalysts": [
+        {
+          "label": "Stock Market Today: Sensex Slides 500 Points, Nifty 50 Near 25,750; Infosys, HCLTech, Trent Among Top Drags",
+          "type": "company news",
+          "verified": true
+        },
+        {
+          "label": "Sensex Today Tanks 736 points | Nifty Below 25,750 | HCL Tech & Infosys Top Losers - Equitymaster",
+          "type": "company news",
+          "verified": true
+        },
+        {
+          "label": "Financial Results",
+          "type": "upcoming event",
+          "verified": true
+        }
+      ],
+      "risks": [
+        {
+          "label": "IT Stocks In Red: TCS, Wipro, HCL Tech, Infosys, Others Fall. Nifty IT Down For Fourth Straight Session",
+          "type": "company news",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "NDTV Business",
+          "url": "https://www.ndtvprofit.com/markets/stock-market-today-live-december-16-sensex-today-nifty-nikkei-kospi-slide-wall-street-brent-near-83-oil-prices-stocks-to-watch-ipo-today-12470518#publisher=newsstand",
+          "verified": true
+        },
+        {
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQZkRyMi1YZXN6YXpQd3ZhbnB6Y0RYQzBzd3ZhanJjTjdzc1BKQWwyN1RUUDVlLTY4ejBycV9VLTJmQVQzeWpFamFaek4xZURXUE9OX0puRjdiQnZpLUVWVjBqN2pzMVkwVE9FZldZRXB6emNnc1NSdUJnUDdCRWVnaGt5NnlGZWdXa25PU0pDN3g0UW5Uc1Q5LWZGOHg4M0pMTjdyM0t0ZVNIRWZsalljVGlWYTNJeHFhQkRuRnBic3lmbnh3cmJVMkVGYVZpY0FyUWlmUEVxUVp6bzlvUFEyU1BHWW5BT3RvdlBJYVdtY0lFai1CVi10MFJWWm5YYlRWVFdxTHczS0g0WXZRRnRBTEpEZHNlczQzU001NFhXMldRWVYzYWJ5ZURoSTl2QlpBQTFLcHpSVm0tdw?oc=5",
+          "verified": true
+        },
+        {
+          "label": "NDTV Business",
+          "url": "https://www.ndtvprofit.com/markets/it-stocks-in-red-tcs-wipro-hcl-tech-infosys-others-fall-nifty-it-down-for-fourth-straight-session-12470621#publisher=newsstand",
+          "verified": true
+        }
+      ],
+      "reason": "Fresh news and technical indicators agree."
+    },
+    {
+      "company": "IndusInd Bank Limited",
+      "symbol": "INDUSINDBK",
+      "exchange": "NSE",
+      "confirmedNewsCount": 6,
+      "gossipCount": 0,
+      "horizon": "tomorrow",
+      "direction": "Positive watch",
+      "predictionScore": 5.0,
+      "confidence": 90,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bullish",
+      "technicalConfidence": 83,
+      "lastClose": 970.8,
+      "catalysts": [
+        {
+          "label": "IndusInd Bank Shares: Motilal Oswal Upgrades Rating, Sees Up To 30% Upside; Check Revised Target Price",
+          "type": "company news",
+          "verified": true
+        },
+        {
+          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Investor Presentation",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [
+        {
+          "label": "NDTV Business",
+          "url": "https://www.ndtvprofit.com/markets/indusind-bank-shares-motilal-oswal-upgrades-rating-sees-30-upside-check-revised-target-price-12470567#publisher=newsstand",
+          "verified": true
+        }
+      ],
+      "reason": "Fresh news and technical indicators agree."
+    },
+    {
       "company": "Steel Authority of India Limited",
       "symbol": "SAIL",
       "exchange": "NSE",
@@ -529,7 +618,7 @@
       "riskLevel": "Standard",
       "technicalSignal": "Bearish",
       "technicalConfidence": 83,
-      "lastClose": 155.99,
+      "lastClose": 156.46,
       "catalysts": [
         {
           "label": "MSCI India Index Rebalancing: NSE, SAIL and Three Stocks Eye Entry; ICICI Life and Waaree Face Possible Exit - Kotak Neo",
@@ -558,77 +647,6 @@
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
-      "company": "Coforge Limited",
-      "symbol": "COFORGE",
-      "exchange": "NSE",
-      "confirmedNewsCount": 5,
-      "gossipCount": 0,
-      "horizon": "tomorrow",
-      "direction": "Positive watch",
-      "predictionScore": 4.0,
-      "confidence": 84,
-      "riskLevel": "Standard",
-      "technicalSignal": "Bullish",
-      "technicalConfidence": 83,
-      "lastClose": 2286.5,
-      "catalysts": [
-        {
-          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "General Updates",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "General Updates",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "Rentomojo Limited",
-      "symbol": "RENTOMOJO",
-      "exchange": "NSE",
-      "confirmedNewsCount": 2,
-      "gossipCount": 0,
-      "horizon": "tomorrow",
-      "direction": "Positive watch",
-      "predictionScore": 6.0,
-      "confidence": 81,
-      "riskLevel": "Standard",
-      "technicalSignal": "Bullish",
-      "technicalConfidence": 100,
-      "lastClose": 610.75,
-      "catalysts": [
-        {
-          "label": "Rentomojo's IPO Investors Are Up 52%. Motilal Oswal Says 'The Rental Flywheel' Has 22% More To Give",
-          "type": "corporate action",
-          "verified": true
-        },
-        {
-          "label": "General Updates",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [
-        {
-          "label": "NDTV Business",
-          "url": "https://www.ndtvprofit.com/markets/rentomojos-ipo-investors-are-up-52-percent-motilal-oswal-says-the-rental-flywheel-has-22-percent-more-to-give-rentomojo-share-price-online-rental-bse--12466056#publisher=newsstand",
-          "verified": true
-        }
-      ],
-      "reason": "Fresh news and technical indicators agree."
-    },
-    {
       "company": "Tech Mahindra Limited",
       "symbol": "TECHM",
       "exchange": "NSE",
@@ -641,7 +659,7 @@
       "riskLevel": "Standard",
       "technicalSignal": "Bullish",
       "technicalConfidence": 100,
-      "lastClose": 958.35,
+      "lastClose": 941.4,
       "catalysts": [
         {
           "label": "Sensex Today Trades Higher | Nifty Above 26,000 | Tech Mahindra & Titan Top Gainer - Equitymaster",
@@ -670,145 +688,115 @@
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
-      "company": "TVS Motor Company Limited",
-      "symbol": "TVSMOTOR",
+      "company": "CREDITACCESS GRAMEEN LIMITED",
+      "symbol": "CREDITACC",
       "exchange": "NSE",
-      "confirmedNewsCount": 7,
+      "confirmedNewsCount": 5,
       "gossipCount": 0,
       "horizon": "tomorrow",
-      "direction": "Positive watch",
-      "predictionScore": 2.4,
-      "confidence": 78,
-      "riskLevel": "Standard",
-      "technicalSignal": "Bullish",
-      "technicalConfidence": 50,
-      "lastClose": 4475.2,
-      "catalysts": [
-        {
-          "label": "TVS Motor To Invest Rs 500 Crore In RCB, Acquire 44.64% Stake In Times Cricket",
-          "type": "company news",
-          "verified": true
-        },
-        {
-          "label": "Committee Meeting Updates",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Acquisition",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [
-        {
-          "label": "NDTV Business",
-          "url": "https://www.ndtvprofit.com/business/tvs-motor-to-invest-rs-500-crore-in-rcb-acquire-44-64-stake-in-times-cricket-12466106#publisher=newsstand",
-          "verified": true
-        }
-      ],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "Dynamic Services & Security Limited",
-      "symbol": "DYNAMIC",
-      "exchange": "NSE",
-      "confirmedNewsCount": 6,
-      "gossipCount": 0,
-      "horizon": "tomorrow",
-      "direction": "Positive watch",
-      "predictionScore": 4.5,
+      "direction": "Negative watch",
+      "predictionScore": -3.2,
       "confidence": 74,
       "riskLevel": "Standard",
-      "technicalSignal": "Unavailable",
-      "technicalConfidence": null,
-      "lastClose": null,
-      "catalysts": [
-        {
-          "label": "Awarding of order(s)/contract(s)",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Change in Auditors",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Outcome of Board Meeting",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "Premier Limited",
-      "symbol": "PREMIER",
-      "exchange": "NSE",
-      "confirmedNewsCount": 2,
-      "gossipCount": 0,
-      "horizon": "tomorrow",
-      "direction": "Negative watch",
-      "predictionScore": -4.8,
-      "confidence": 73,
-      "riskLevel": "Standard",
       "technicalSignal": "Bearish",
-      "technicalConfidence": 100,
-      "lastClose": 2.56,
+      "technicalConfidence": 67,
+      "lastClose": 965.2,
       "catalysts": [
         {
-          "label": "Avengers: Doomsday First Reviews: Fans Hail Robert Downey Jr, Action, Others Slam 'Exhausting' Storyline",
+          "label": "CreditAccess Grameen Shares Look Attractively Valued, Says Motilal Oswal; Check Target Price",
           "type": "company news",
           "verified": true
         },
-        {
-          "label": "Clarification - Financial Results",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [
-        {
-          "label": "NDTV Business",
-          "url": "https://www.ndtvprofit.com/entertainment/avengers-doomsday-first-reviews-fans-hail-robert-downey-jr-action-others-slam-exhausting-storyline-12466447#publisher=newsstand",
-          "verified": true
-        }
-      ],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "Adani Enterprises Limited",
-      "symbol": "ADANIENT",
-      "exchange": "NSE",
-      "confirmedNewsCount": 2,
-      "gossipCount": 0,
-      "horizon": "tomorrow",
-      "direction": "Negative watch",
-      "predictionScore": -4.8,
-      "confidence": 73,
-      "riskLevel": "Standard",
-      "technicalSignal": "Bearish",
-      "technicalConfidence": 100,
-      "lastClose": 2444.7,
-      "catalysts": [
         {
           "label": "General Updates",
           "type": "announcement",
           "verified": true
         },
         {
-          "label": "Acquisition",
+          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [
+        {
+          "label": "NDTV Business",
+          "url": "https://www.ndtvprofit.com/markets/creditaccess-grameen-shares-look-attractively-valued-says-motilal-oswal-check-target-price-12470684#publisher=newsstand",
+          "verified": true
+        }
+      ],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "Coforge Limited",
+      "symbol": "COFORGE",
+      "exchange": "NSE",
+      "confirmedNewsCount": 5,
+      "gossipCount": 0,
+      "horizon": "tomorrow",
+      "direction": "Positive watch",
+      "predictionScore": 3.2,
+      "confidence": 74,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bullish",
+      "technicalConfidence": 67,
+      "lastClose": 2250.8,
+      "catalysts": [
+        {
+          "label": "Press Release",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "General Updates",
           "type": "announcement",
           "verified": true
         }
       ],
       "risks": [],
       "sources": [],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "Aptus Value Housing Finance India Limited",
+      "symbol": "APTUS",
+      "exchange": "NSE",
+      "confirmedNewsCount": 2,
+      "gossipCount": 0,
+      "horizon": "tomorrow",
+      "direction": "Negative watch",
+      "predictionScore": -4.8,
+      "confidence": 73,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bearish",
+      "technicalConfidence": 100,
+      "lastClose": 163.05,
+      "catalysts": [
+        {
+          "label": "Aptus Value Housing Finance India Ltd. Share Price Live Today - CNBC TV18",
+          "type": "company news",
+          "verified": true
+        },
+        {
+          "label": "Shareholders meeting",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [
+        {
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbnFuN2IxcVhJdGNqSDU1TURFVHN1TzBFcVV1cUJ0TkhCWENKVXJlaUZscXpScUducWNBZ0RBc3ZqWTQ5eGs1Y2lvOFFhV2lyTGZzMjJkVHJUYUdwSERBazlWRUZsWTk2VmtFRWl5WTM5YklqaGtnejF4MmF2czJkOTFuRU1HQVBkMzB6d1ZMaVlRblJESEtjd2xkc0M?oc=5",
+          "verified": true
+        }
+      ],
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
@@ -824,7 +812,7 @@
       "riskLevel": "Standard",
       "technicalSignal": "Bearish",
       "technicalConfidence": 83,
-      "lastClose": 1.34,
+      "lastClose": 1.32,
       "catalysts": [
         {
           "label": "Financial Results",
@@ -847,8 +835,8 @@
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
-      "company": "Share India Securities Limited",
-      "symbol": "SHAREINDIA",
+      "company": "Pace Digitek Limited",
+      "symbol": "PACEDIGITK",
       "exchange": "NSE",
       "confirmedNewsCount": 7,
       "gossipCount": 0,
@@ -862,17 +850,83 @@
       "lastClose": null,
       "catalysts": [
         {
-          "label": "Action(s) taken or orders passed",
+          "label": "Bagging/Receiving of orders/contracts",
           "type": "announcement",
           "verified": true
         },
         {
-          "label": "Issue of Securities",
+          "label": "Press Release",
           "type": "announcement",
           "verified": true
         },
         {
-          "label": "Redemption",
+          "label": "Bagging/Receiving of orders/contracts",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "L&T Finance Limited",
+      "symbol": "LTF",
+      "exchange": "NSE",
+      "confirmedNewsCount": 5,
+      "gossipCount": 0,
+      "horizon": "tomorrow",
+      "direction": "Negative watch",
+      "predictionScore": -2.2,
+      "confidence": 67,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bearish",
+      "technicalConfidence": 67,
+      "lastClose": 265.7,
+      "catalysts": [
+        {
+          "label": "STOCK OF THE DAY \n\nSell Ujjivan SFB Futures:\nSL 54.50 Tgt 52, 52, 50\nPressure on MFI stocks\n\nSell L&T Fin Futures:\nSL 275 Tgt 265, 262, 258\nProfit booking expected in NBFC\n\n#StockOfTheDay #UjjivanSFB #LTFinance #MFIStocks - Facebook",
+          "type": "results",
+          "verified": true
+        },
+        {
+          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Investor Presentation",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [
+        {
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOYVlxQUdBT1ZkcElaUlRGck50TnJWQVJEYzhDNTZUNEgwT1pzVmx3TklOb1FfSE9yTTdvbWR5dDF2UmdoN2x6OC1YbEFvR2JEOFFLVE9Sbk0tbm5uUHc4YS1uNlhtZG04UWVzZXZObm83YkxjMlJuVm1HWC0tRXhTTGY3YjdEcWNHVy03T2tqY2ZRTWtWMlNEd2kzX042QVlqTTU2di1jc0tCNjkyTWQyUWFKWGZRblc0ZUxDbmxaZnhsa1JMdjRzT09RQnFIdTA0SktDZE1XbE5uWUV5Snh3Q3VB?oc=5",
+          "verified": true
+        }
+      ],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "The India Cements Limited",
+      "symbol": "INDIACEM",
+      "exchange": "NSE",
+      "confirmedNewsCount": 1,
+      "gossipCount": 0,
+      "horizon": "tomorrow",
+      "direction": "Negative watch",
+      "predictionScore": -4.8,
+      "confidence": 66,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bearish",
+      "technicalConfidence": 100,
+      "lastClose": 269.7,
+      "catalysts": [
+        {
+          "label": "Copy of Newspaper Publication",
           "type": "announcement",
           "verified": true
         }
