@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T05:58:38+00:00",
+  "generatedAt": "2026-12-16T17:17:13+00:00",
   "method": "Heuristic ranking from recent verified news, downweighted social gossip, exchange events, and technical indicator agreement.",
   "disclaimer": "Research shortlist only. Predictions are not guaranteed and are not investment advice.",
   "today": [
@@ -39,25 +39,66 @@
       "reason": "Fresh news and technical indicators agree."
     },
     {
-      "company": "Infosys Limited",
-      "symbol": "INFY",
+      "company": "Bank of India",
+      "symbol": "BANKINDIA",
       "exchange": "NSE",
       "confirmedNewsCount": 6,
       "gossipCount": 0,
       "horizon": "today",
-      "direction": "Negative watch",
-      "predictionScore": -3.7,
-      "confidence": 89,
-      "riskLevel": "Medium",
-      "technicalSignal": "Bearish",
-      "technicalConfidence": 83,
-      "lastClose": 1128.7,
+      "direction": "Positive watch",
+      "predictionScore": 3.8,
+      "confidence": 77,
+      "riskLevel": "Standard",
+      "technicalSignal": "Neutral",
+      "technicalConfidence": 33,
+      "lastClose": 163.3,
       "catalysts": [
         {
-          "label": "Stock Market Today: Sensex Slides 500 Points, Nifty 50 Near 25,750; Infosys, HCLTech, Trent Among Top Drags",
+          "label": "Stock Market Highlights: Sensex Ends 923 Points Lower, Nifty 50 At 25,667; Bank of Maharashtra Cracks 9%, Sun Pharma Up 2% - NDTV Profit",
+          "type": "results",
+          "verified": true
+        },
+        {
+          "label": "Bank of India Share Price Today Down 5% - Equitymaster",
           "type": "company news",
           "verified": true
         },
+        {
+          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [
+        {
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQRF9CVUtvZ2k5NG9VdXh1ZGYtcVVTMlAyeWtTOHE5OW9MQ3ozS1Z4eE1pTVV0ZFFCNjk1MUhIaEd6NmVGVXI3bG91cWdWQ1VROHdMSFNvWTk5djBNT1p0MHJZcS1Rb3F0MldJV1RjaDk2WVpUSU1yZThMTHM5eWQtcDhMd25FX2NtaEdqUXBwdDJfVENTT3BXbHBFc3RBdkF5TVd1enNlWUlNQW5JT010anhOMWR5bEZSY0lTS3QwVFBTcUxjaHNJYlphOXpFOFY5cHA1b3plWERMZGlBbEdaNlNMd2RTRC1BX0lQU3VsclBzUDl1dF83MHJsa3E5d05wZDdpWVNXR0RBcUtw0gGUAkFVX3lxTE1FLURrOWkwbjZqaXNzbEpWQlViSFhITmVpc2s3VzhES0JFcWxCdVA3VGdIbXVyemZKRjZxMVpKOUd3QmdZQmZ0Q1paSklyZGhOYWIzQ1ZjTldpaTgxeV8wWmZGSWduQS1LVVhRNTNxT2JGWmJrWlVLTUxha01kdTJveE9ZQnc2WFhtTE9CYXZpLXVaMmc5cE91WldJOWpQSVZsaWRqdGdpTkhQd1AzRWtOMEdlQ2dsMEI5eU9VMXJMcjJ0ZVhkYUx5WjlLZ2VqcGVwZDJsVm1GTmo3TER6d081aXNCb21iT0luN3ZuQlNBUkFhaFY0SU1Bc0FUN2gxYW51VWk0cnN4SG5HNTdPdi1JT3FENQ?oc=5",
+          "verified": true
+        },
+        {
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOdWxrQTItSjhic1ZJN3RoVWFxbjdNYUJWRUhYdGczd0RNdk1LUW9MYnN3ZlY4UlE2VzdpQnNHM0JrMUFoX3FJUFZnck9xa2dKTVRCSVRSVHYtVzlYeWtaT1VUdURlX3hheWc3MEllT1IzM0t5ZUlaTlpibGgtYVgwRXBLLWEtQm9IVE1rVEhYVW1uY19sUUFfZXR5Z1k1MWliYURBQ0pLNk15M2w2OThoWTFMbndrM0tQY2JtWHVKcWpKUVVPTmJOOGRIaWRuVWNUMWdycFNsOHRheXhWNWVhUVdJWThKZkpEbFBlejBySXkwamd4cHp5SXdLNmRGM3BJUk1Mb3JSakRaWF9hanpxemhfbUhCRTFuUVo5d3Y3NEdPR3c?oc=5",
+          "verified": true
+        }
+      ],
+      "reason": "Fresh news and technical indicators agree."
+    },
+    {
+      "company": "Infosys Limited",
+      "symbol": "INFY",
+      "exchange": "NSE",
+      "confirmedNewsCount": 5,
+      "gossipCount": 0,
+      "horizon": "today",
+      "direction": "Negative watch",
+      "predictionScore": -2.8,
+      "confidence": 75,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bearish",
+      "technicalConfidence": 83,
+      "lastClose": 1127.8,
+      "catalysts": [
         {
           "label": "Sensex Today Tanks 736 points | Nifty Below 25,750 | HCL Tech & Infosys Top Losers - Equitymaster",
           "type": "company news",
@@ -67,102 +108,9 @@
           "label": "Financial Results",
           "type": "upcoming event",
           "verified": true
-        }
-      ],
-      "risks": [
-        {
-          "label": "IT Stocks In Red: TCS, Wipro, HCL Tech, Infosys, Others Fall. Nifty IT Down For Fourth Straight Session",
-          "type": "company news",
-          "verified": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "NDTV Business",
-          "url": "https://www.ndtvprofit.com/markets/stock-market-today-live-december-16-sensex-today-nifty-nikkei-kospi-slide-wall-street-brent-near-83-oil-prices-stocks-to-watch-ipo-today-12470518#publisher=newsstand",
-          "verified": true
         },
         {
-          "label": "Google News India Markets",
-          "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQZkRyMi1YZXN6YXpQd3ZhbnB6Y0RYQzBzd3ZhanJjTjdzc1BKQWwyN1RUUDVlLTY4ejBycV9VLTJmQVQzeWpFamFaek4xZURXUE9OX0puRjdiQnZpLUVWVjBqN2pzMVkwVE9FZldZRXB6emNnc1NSdUJnUDdCRWVnaGt5NnlGZWdXa25PU0pDN3g0UW5Uc1Q5LWZGOHg4M0pMTjdyM0t0ZVNIRWZsalljVGlWYTNJeHFhQkRuRnBic3lmbnh3cmJVMkVGYVZpY0FyUWlmUEVxUVp6bzlvUFEyU1BHWW5BT3RvdlBJYVdtY0lFai1CVi10MFJWWm5YYlRWVFdxTHczS0g0WXZRRnRBTEpEZHNlczQzU001NFhXMldRWVYzYWJ5ZURoSTl2QlpBQTFLcHpSVm0tdw?oc=5",
-          "verified": true
-        },
-        {
-          "label": "NDTV Business",
-          "url": "https://www.ndtvprofit.com/markets/it-stocks-in-red-tcs-wipro-hcl-tech-infosys-others-fall-nifty-it-down-for-fourth-straight-session-12470621#publisher=newsstand",
-          "verified": true
-        }
-      ],
-      "reason": "Fresh news and technical indicators agree."
-    },
-    {
-      "company": "IndusInd Bank Limited",
-      "symbol": "INDUSINDBK",
-      "exchange": "NSE",
-      "confirmedNewsCount": 6,
-      "gossipCount": 0,
-      "horizon": "today",
-      "direction": "Positive watch",
-      "predictionScore": 3.7,
-      "confidence": 89,
-      "riskLevel": "Standard",
-      "technicalSignal": "Bullish",
-      "technicalConfidence": 83,
-      "lastClose": 970.8,
-      "catalysts": [
-        {
-          "label": "IndusInd Bank Shares: Motilal Oswal Upgrades Rating, Sees Up To 30% Upside; Check Revised Target Price",
-          "type": "company news",
-          "verified": true
-        },
-        {
-          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Investor Presentation",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [
-        {
-          "label": "NDTV Business",
-          "url": "https://www.ndtvprofit.com/markets/indusind-bank-shares-motilal-oswal-upgrades-rating-sees-30-upside-check-revised-target-price-12470567#publisher=newsstand",
-          "verified": true
-        }
-      ],
-      "reason": "Fresh news and technical indicators agree."
-    },
-    {
-      "company": "Steel Authority of India Limited",
-      "symbol": "SAIL",
-      "exchange": "NSE",
-      "confirmedNewsCount": 6,
-      "gossipCount": 0,
-      "horizon": "today",
-      "direction": "Negative watch",
-      "predictionScore": -2.8,
-      "confidence": 82,
-      "riskLevel": "Standard",
-      "technicalSignal": "Bearish",
-      "technicalConfidence": 83,
-      "lastClose": 156.46,
-      "catalysts": [
-        {
-          "label": "MSCI India Index Rebalancing: NSE, SAIL and Three Stocks Eye Entry; ICICI Life and Waaree Face Possible Exit - Kotak Neo",
-          "type": "company news",
-          "verified": true
-        },
-        {
-          "label": "Trading Plan under PIT",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Appointment",
+          "label": "Copy of Newspaper Publication",
           "type": "announcement",
           "verified": true
         }
@@ -171,11 +119,52 @@
       "sources": [
         {
           "label": "Google News India Markets",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOcXo1S1dPdVRnS3lFaVp0dWltU3hmbm5aODNoMVpDbHZKZ2dhS3l5d3RkRk82QTFILVgxMTN2SWswMEdTeE5WakE2SGZrdWJMR2d4c3gxYlhOYVZVV2RaVHZpSTg2OElZazRkbkozTXhoSWpZSWpLcDBWbnhfczhBVkFFUUcwSFZyeGVZSUhrcGQ3WmRhUE01Tks5dDRHR3VlQzhYN0VST1ZJSVFMbUFWYlhlQ0ZCZ3lYR2RvM2FUSGRxOUZlb1BOaWhJV0JXbXBfdUx3dl91djdXMVBTWFNDUHJ3?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdXBxa0VkLXhyLVN4blVvelE1NUNfbnpLUURTUkk5TV91Z3YxbXZHYkxZMURlcTV0d1pXc29qZTRMaDN5WXdwaDBlZlE4Yi0wYlZmZHI1cjZUQmZEd1pXcFk0TGVkaTZWdmlZR2Y2elRJd25lOERVajBRN3ZLQWxWbTJLa1BSdGJQOWlCMUZaak9veWdNVWEwcVFwSENZWmlYYnRvZFdiZ3h4Z3FIeHJ2VmYySzd6al9OVlRqU3lYNlhaaHRyU0tjWjFOR2Z2MUtFMjRFS3h3?oc=5",
           "verified": true
         }
       ],
       "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "GAIL (India) Limited",
+      "symbol": "GAIL",
+      "exchange": "NSE",
+      "confirmedNewsCount": 5,
+      "gossipCount": 0,
+      "horizon": "today",
+      "direction": "Positive watch",
+      "predictionScore": 4.9,
+      "confidence": 74,
+      "riskLevel": "Standard",
+      "technicalSignal": "Neutral",
+      "technicalConfidence": 17,
+      "lastClose": 187.26,
+      "catalysts": [
+        {
+          "label": "GAIL board announces interim dividend of \u20b95 per share for FY27; check record date, other details - Upstox",
+          "type": "corporate action",
+          "verified": true
+        },
+        {
+          "label": "Record Date",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Dividend",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [
+        {
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVzFDcUpyblBvTnJtdEd0QktmWGRKY3RxOXdRcElJUEdKLXFUNVA5dm9CV3pFbmdzaXR4RTg4Q3Vqa1M5OW5vRlVkZGN1RHRzYzd3TTBUR0RSWHp5TV8wWTlDQlZEUVdpU3JMajNTUWFYMGt0WEFJUG1EM3RCbHYxUjdLNzYwaWdwZGlBdVRxZUtnVXV6SEJ6TlFJVEFmbElmdldETkZ2UWtCYzNMalRHTFpGRmFxX1A0eTFCQlRzdUtpM1FNeGtVRXRiWktnSzNSWkZBQS1CVDhOOVlQLUVlTWhkM1JWQTlC?oc=5",
+          "verified": true
+        }
+      ],
+      "reason": "Fresh news and technical indicators agree."
     },
     {
       "company": "Pace Digitek Limited",
@@ -213,32 +202,32 @@
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
-      "company": "Tech Mahindra Limited",
-      "symbol": "TECHM",
+      "company": "Indian Railway Catering And Tourism Corporation Limited",
+      "symbol": "IRCTC",
       "exchange": "NSE",
       "confirmedNewsCount": 3,
       "gossipCount": 0,
       "horizon": "today",
-      "direction": "Positive watch",
-      "predictionScore": 3.3,
+      "direction": "Negative watch",
+      "predictionScore": -3.3,
       "confidence": 69,
       "riskLevel": "Standard",
-      "technicalSignal": "Bullish",
+      "technicalSignal": "Bearish",
       "technicalConfidence": 100,
-      "lastClose": 941.4,
+      "lastClose": 438.9,
       "catalysts": [
         {
-          "label": "Sensex Today Trades Higher | Nifty Above 26,000 | Tech Mahindra & Titan Top Gainer - Equitymaster",
+          "label": "Indian Railways Announces Special Delhi-Katra Train For Christmas, New Year Travel: Check Timings, Fares",
           "type": "company news",
           "verified": true
         },
         {
-          "label": "General Updates",
+          "label": "Copy of Newspaper Publication",
           "type": "announcement",
           "verified": true
         },
         {
-          "label": "Other Restructuring",
+          "label": "General Updates",
           "type": "announcement",
           "verified": true
         }
@@ -246,8 +235,8 @@
       "risks": [],
       "sources": [
         {
-          "label": "Google News India Markets",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQXJjRk1icEJvUnE3NXlkcjlSMnF0Q3NzNXVxTWdOeUpFcEZXUjBXQjJ3dFNpajVFeExySDQ4b2MxRzdBbGxHUVExUldNY1hVVDBvX0FtSG1iRWJfd0lXUlc5LTNwUzRwVFVfLUsycTVqeURTWVZNNU95QWJ4aDFyRFpWcUNyS0dtY0UxckIxei0xZFZLZU5LUmxweUxzT0J4SEtFVldkbUhIWGROZlpuX0JOUlBsdnVOdVlhYTNUR0dZQlE0U0RFbGg2Q21zMTBqdUs5SzNB?oc=5",
+          "label": "NDTV Business",
+          "url": "https://www.ndtvprofit.com/india/indian-railways-announces-special-delhi-katra-train-for-christmas-new-year-travel-check-timings-fares-12474137#publisher=newsstand",
           "verified": true
         }
       ],
@@ -289,47 +278,6 @@
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
-      "company": "CREDITACCESS GRAMEEN LIMITED",
-      "symbol": "CREDITACC",
-      "exchange": "NSE",
-      "confirmedNewsCount": 5,
-      "gossipCount": 0,
-      "horizon": "today",
-      "direction": "Negative watch",
-      "predictionScore": -2.2,
-      "confidence": 67,
-      "riskLevel": "Standard",
-      "technicalSignal": "Bearish",
-      "technicalConfidence": 67,
-      "lastClose": 965.2,
-      "catalysts": [
-        {
-          "label": "CreditAccess Grameen Shares Look Attractively Valued, Says Motilal Oswal; Check Target Price",
-          "type": "company news",
-          "verified": true
-        },
-        {
-          "label": "General Updates",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [
-        {
-          "label": "NDTV Business",
-          "url": "https://www.ndtvprofit.com/markets/creditaccess-grameen-shares-look-attractively-valued-says-motilal-oswal-check-target-price-12470684#publisher=newsstand",
-          "verified": true
-        }
-      ],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
       "company": "Coforge Limited",
       "symbol": "COFORGE",
       "exchange": "NSE",
@@ -342,7 +290,7 @@
       "riskLevel": "Standard",
       "technicalSignal": "Bullish",
       "technicalConfidence": 67,
-      "lastClose": 2250.8,
+      "lastClose": 2258.0,
       "catalysts": [
         {
           "label": "Press Release",
@@ -365,8 +313,8 @@
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
-      "company": "Aptus Value Housing Finance India Limited",
-      "symbol": "APTUS",
+      "company": "GE Power India Limited",
+      "symbol": "GVPIL",
       "exchange": "NSE",
       "confirmedNewsCount": 2,
       "gossipCount": 0,
@@ -377,15 +325,15 @@
       "riskLevel": "Standard",
       "technicalSignal": "Bearish",
       "technicalConfidence": 100,
-      "lastClose": 163.05,
+      "lastClose": 514.5,
       "catalysts": [
         {
-          "label": "Aptus Value Housing Finance India Ltd. Share Price Live Today - CNBC TV18",
+          "label": "GE Power India Sets January 1 Effective Date for JSW Scheme - Multibagg AI",
           "type": "company news",
           "verified": true
         },
         {
-          "label": "Shareholders meeting",
+          "label": "General Updates",
           "type": "announcement",
           "verified": true
         }
@@ -394,7 +342,48 @@
       "sources": [
         {
           "label": "Google News India Markets",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbnFuN2IxcVhJdGNqSDU1TURFVHN1TzBFcVV1cUJ0TkhCWENKVXJlaUZscXpScUducWNBZ0RBc3ZqWTQ5eGs1Y2lvOFFhV2lyTGZzMjJkVHJUYUdwSERBazlWRUZsWTk2VmtFRWl5WTM5YklqaGtnejF4MmF2czJkOTFuRU1HQVBkMzB6d1ZMaVlRblJESEtjd2xkc0M?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5PTzd4NHE3WFJ3SDhFbnNfeHktVWIzVU1Ob0hXUzZGX1otODE5X0hfNXQ4WTlkeU5qbjVuX3Vxb0V6MlZOY3FkUks5dTl0WUVuaUQtbkp0WS02OEFvT1d2MEF5OFpKZHBGZUlDSXdsbEFyVi1TaFJ0QU1hM0E?oc=5",
+          "verified": true
+        }
+      ],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "Bharat Petroleum Corporation Limited",
+      "symbol": "BPCL",
+      "exchange": "NSE",
+      "confirmedNewsCount": 3,
+      "gossipCount": 0,
+      "horizon": "today",
+      "direction": "Negative watch",
+      "predictionScore": -2.8,
+      "confidence": 61,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bearish",
+      "technicalConfidence": 83,
+      "lastClose": 297.05,
+      "catalysts": [
+        {
+          "label": "Maruti Suzuki inks MoU with BPCL to deepen after-sales service network across India; shares gain 8% in a month - Upstox",
+          "type": "company news",
+          "verified": true
+        },
+        {
+          "label": "Investor Presentation",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [
+        {
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPb1B5VzV1ZXMwemZZN2xoaXhESlB1WldpQ0hXOTYwbVllaXpCR0ZNUU83OXVmbkVnT1pPdlBvMlRSNHFtMFlrOHJHLWFZOENkUEJISFI4X05WWHl6bkJBWXk0VzlLOHkyMjBvNEJ4eERRWGh4UmdDRTAxdmdmNmpxSG9oMXUyTl9iajl0b1BFUU1rZUVzRGJaOFRBcU4yYUM0ZUtzcVd2R2lNNFA4bU53YzJ6aS1EN1E4d0tLVGdEWFhRazNUcWdWWXJ1bGtvdUU0NDJfN2xqQVc2Z0llSUU3b1RaQnJfem1kQ0RYeUJ5a09LT3hJMTZVUUJtMnlRQ2p5WTgxRHZWUXVyR29HZVRZenJTX3dnMXJV?oc=5",
           "verified": true
         }
       ],
@@ -511,22 +500,17 @@
       "company": "Infosys Limited",
       "symbol": "INFY",
       "exchange": "NSE",
-      "confirmedNewsCount": 6,
+      "confirmedNewsCount": 5,
       "gossipCount": 0,
       "horizon": "tomorrow",
       "direction": "Negative watch",
-      "predictionScore": -5.0,
-      "confidence": 90,
-      "riskLevel": "Medium",
+      "predictionScore": -4.0,
+      "confidence": 84,
+      "riskLevel": "Standard",
       "technicalSignal": "Bearish",
       "technicalConfidence": 83,
-      "lastClose": 1128.7,
+      "lastClose": 1127.8,
       "catalysts": [
-        {
-          "label": "Stock Market Today: Sensex Slides 500 Points, Nifty 50 Near 25,750; Infosys, HCLTech, Trent Among Top Drags",
-          "type": "company news",
-          "verified": true
-        },
         {
           "label": "Sensex Today Tanks 736 points | Nifty Below 25,750 | HCL Tech & Infosys Top Losers - Equitymaster",
           "type": "company news",
@@ -536,102 +520,9 @@
           "label": "Financial Results",
           "type": "upcoming event",
           "verified": true
-        }
-      ],
-      "risks": [
-        {
-          "label": "IT Stocks In Red: TCS, Wipro, HCL Tech, Infosys, Others Fall. Nifty IT Down For Fourth Straight Session",
-          "type": "company news",
-          "verified": true
-        }
-      ],
-      "sources": [
-        {
-          "label": "NDTV Business",
-          "url": "https://www.ndtvprofit.com/markets/stock-market-today-live-december-16-sensex-today-nifty-nikkei-kospi-slide-wall-street-brent-near-83-oil-prices-stocks-to-watch-ipo-today-12470518#publisher=newsstand",
-          "verified": true
         },
         {
-          "label": "Google News India Markets",
-          "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQZkRyMi1YZXN6YXpQd3ZhbnB6Y0RYQzBzd3ZhanJjTjdzc1BKQWwyN1RUUDVlLTY4ejBycV9VLTJmQVQzeWpFamFaek4xZURXUE9OX0puRjdiQnZpLUVWVjBqN2pzMVkwVE9FZldZRXB6emNnc1NSdUJnUDdCRWVnaGt5NnlGZWdXa25PU0pDN3g0UW5Uc1Q5LWZGOHg4M0pMTjdyM0t0ZVNIRWZsalljVGlWYTNJeHFhQkRuRnBic3lmbnh3cmJVMkVGYVZpY0FyUWlmUEVxUVp6bzlvUFEyU1BHWW5BT3RvdlBJYVdtY0lFai1CVi10MFJWWm5YYlRWVFdxTHczS0g0WXZRRnRBTEpEZHNlczQzU001NFhXMldRWVYzYWJ5ZURoSTl2QlpBQTFLcHpSVm0tdw?oc=5",
-          "verified": true
-        },
-        {
-          "label": "NDTV Business",
-          "url": "https://www.ndtvprofit.com/markets/it-stocks-in-red-tcs-wipro-hcl-tech-infosys-others-fall-nifty-it-down-for-fourth-straight-session-12470621#publisher=newsstand",
-          "verified": true
-        }
-      ],
-      "reason": "Fresh news and technical indicators agree."
-    },
-    {
-      "company": "IndusInd Bank Limited",
-      "symbol": "INDUSINDBK",
-      "exchange": "NSE",
-      "confirmedNewsCount": 6,
-      "gossipCount": 0,
-      "horizon": "tomorrow",
-      "direction": "Positive watch",
-      "predictionScore": 5.0,
-      "confidence": 90,
-      "riskLevel": "Standard",
-      "technicalSignal": "Bullish",
-      "technicalConfidence": 83,
-      "lastClose": 970.8,
-      "catalysts": [
-        {
-          "label": "IndusInd Bank Shares: Motilal Oswal Upgrades Rating, Sees Up To 30% Upside; Check Revised Target Price",
-          "type": "company news",
-          "verified": true
-        },
-        {
-          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Investor Presentation",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [
-        {
-          "label": "NDTV Business",
-          "url": "https://www.ndtvprofit.com/markets/indusind-bank-shares-motilal-oswal-upgrades-rating-sees-30-upside-check-revised-target-price-12470567#publisher=newsstand",
-          "verified": true
-        }
-      ],
-      "reason": "Fresh news and technical indicators agree."
-    },
-    {
-      "company": "Steel Authority of India Limited",
-      "symbol": "SAIL",
-      "exchange": "NSE",
-      "confirmedNewsCount": 6,
-      "gossipCount": 0,
-      "horizon": "tomorrow",
-      "direction": "Negative watch",
-      "predictionScore": -4.0,
-      "confidence": 90,
-      "riskLevel": "Standard",
-      "technicalSignal": "Bearish",
-      "technicalConfidence": 83,
-      "lastClose": 156.46,
-      "catalysts": [
-        {
-          "label": "MSCI India Index Rebalancing: NSE, SAIL and Three Stocks Eye Entry; ICICI Life and Waaree Face Possible Exit - Kotak Neo",
-          "type": "company news",
-          "verified": true
-        },
-        {
-          "label": "Trading Plan under PIT",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Appointment",
+          "label": "Copy of Newspaper Publication",
           "type": "announcement",
           "verified": true
         }
@@ -640,39 +531,80 @@
       "sources": [
         {
           "label": "Google News India Markets",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOcXo1S1dPdVRnS3lFaVp0dWltU3hmbm5aODNoMVpDbHZKZ2dhS3l5d3RkRk82QTFILVgxMTN2SWswMEdTeE5WakE2SGZrdWJMR2d4c3gxYlhOYVZVV2RaVHZpSTg2OElZazRkbkozTXhoSWpZSWpLcDBWbnhfczhBVkFFUUcwSFZyeGVZSUhrcGQ3WmRhUE01Tks5dDRHR3VlQzhYN0VST1ZJSVFMbUFWYlhlQ0ZCZ3lYR2RvM2FUSGRxOUZlb1BOaWhJV0JXbXBfdUx3dl91djdXMVBTWFNDUHJ3?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdXBxa0VkLXhyLVN4blVvelE1NUNfbnpLUURTUkk5TV91Z3YxbXZHYkxZMURlcTV0d1pXc29qZTRMaDN5WXdwaDBlZlE4Yi0wYlZmZHI1cjZUQmZEd1pXcFk0TGVkaTZWdmlZR2Y2elRJd25lOERVajBRN3ZLQWxWbTJLa1BSdGJQOWlCMUZaak9veWdNVWEwcVFwSENZWmlYYnRvZFdiZ3h4Z3FIeHJ2VmYySzd6al9OVlRqU3lYNlhaaHRyU0tjWjFOR2Z2MUtFMjRFS3h3?oc=5",
           "verified": true
         }
       ],
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
-      "company": "Tech Mahindra Limited",
-      "symbol": "TECHM",
+      "company": "Indian Railway Catering And Tourism Corporation Limited",
+      "symbol": "IRCTC",
       "exchange": "NSE",
       "confirmedNewsCount": 3,
       "gossipCount": 0,
       "horizon": "tomorrow",
-      "direction": "Positive watch",
-      "predictionScore": 4.8,
+      "direction": "Negative watch",
+      "predictionScore": -4.8,
       "confidence": 80,
       "riskLevel": "Standard",
-      "technicalSignal": "Bullish",
+      "technicalSignal": "Bearish",
       "technicalConfidence": 100,
-      "lastClose": 941.4,
+      "lastClose": 438.9,
       "catalysts": [
         {
-          "label": "Sensex Today Trades Higher | Nifty Above 26,000 | Tech Mahindra & Titan Top Gainer - Equitymaster",
+          "label": "Indian Railways Announces Special Delhi-Katra Train For Christmas, New Year Travel: Check Timings, Fares",
           "type": "company news",
+          "verified": true
+        },
+        {
+          "label": "Copy of Newspaper Publication",
+          "type": "announcement",
           "verified": true
         },
         {
           "label": "General Updates",
           "type": "announcement",
           "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [
+        {
+          "label": "NDTV Business",
+          "url": "https://www.ndtvprofit.com/india/indian-railways-announces-special-delhi-katra-train-for-christmas-new-year-travel-check-timings-fares-12474137#publisher=newsstand",
+          "verified": true
+        }
+      ],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "Bank of India",
+      "symbol": "BANKINDIA",
+      "exchange": "NSE",
+      "confirmedNewsCount": 6,
+      "gossipCount": 0,
+      "horizon": "tomorrow",
+      "direction": "Positive watch",
+      "predictionScore": 4.3,
+      "confidence": 80,
+      "riskLevel": "Standard",
+      "technicalSignal": "Neutral",
+      "technicalConfidence": 33,
+      "lastClose": 163.3,
+      "catalysts": [
+        {
+          "label": "Stock Market Highlights: Sensex Ends 923 Points Lower, Nifty 50 At 25,667; Bank of Maharashtra Cracks 9%, Sun Pharma Up 2% - NDTV Profit",
+          "type": "results",
+          "verified": true
         },
         {
-          "label": "Other Restructuring",
+          "label": "Bank of India Share Price Today Down 5% - Equitymaster",
+          "type": "company news",
+          "verified": true
+        },
+        {
+          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
           "type": "announcement",
           "verified": true
         }
@@ -681,34 +613,80 @@
       "sources": [
         {
           "label": "Google News India Markets",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQXJjRk1icEJvUnE3NXlkcjlSMnF0Q3NzNXVxTWdOeUpFcEZXUjBXQjJ3dFNpajVFeExySDQ4b2MxRzdBbGxHUVExUldNY1hVVDBvX0FtSG1iRWJfd0lXUlc5LTNwUzRwVFVfLUsycTVqeURTWVZNNU95QWJ4aDFyRFpWcUNyS0dtY0UxckIxei0xZFZLZU5LUmxweUxzT0J4SEtFVldkbUhIWGROZlpuX0JOUlBsdnVOdVlhYTNUR0dZQlE0U0RFbGg2Q21zMTBqdUs5SzNB?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQRF9CVUtvZ2k5NG9VdXh1ZGYtcVVTMlAyeWtTOHE5OW9MQ3ozS1Z4eE1pTVV0ZFFCNjk1MUhIaEd6NmVGVXI3bG91cWdWQ1VROHdMSFNvWTk5djBNT1p0MHJZcS1Rb3F0MldJV1RjaDk2WVpUSU1yZThMTHM5eWQtcDhMd25FX2NtaEdqUXBwdDJfVENTT3BXbHBFc3RBdkF5TVd1enNlWUlNQW5JT010anhOMWR5bEZSY0lTS3QwVFBTcUxjaHNJYlphOXpFOFY5cHA1b3plWERMZGlBbEdaNlNMd2RTRC1BX0lQU3VsclBzUDl1dF83MHJsa3E5d05wZDdpWVNXR0RBcUtw0gGUAkFVX3lxTE1FLURrOWkwbjZqaXNzbEpWQlViSFhITmVpc2s3VzhES0JFcWxCdVA3VGdIbXVyemZKRjZxMVpKOUd3QmdZQmZ0Q1paSklyZGhOYWIzQ1ZjTldpaTgxeV8wWmZGSWduQS1LVVhRNTNxT2JGWmJrWlVLTUxha01kdTJveE9ZQnc2WFhtTE9CYXZpLXVaMmc5cE91WldJOWpQSVZsaWRqdGdpTkhQd1AzRWtOMEdlQ2dsMEI5eU9VMXJMcjJ0ZVhkYUx5WjlLZ2VqcGVwZDJsVm1GTmo3TER6d081aXNCb21iT0luN3ZuQlNBUkFhaFY0SU1Bc0FUN2gxYW51VWk0cnN4SG5HNTdPdi1JT3FENQ?oc=5",
+          "verified": true
+        },
+        {
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOdWxrQTItSjhic1ZJN3RoVWFxbjdNYUJWRUhYdGczd0RNdk1LUW9MYnN3ZlY4UlE2VzdpQnNHM0JrMUFoX3FJUFZnck9xa2dKTVRCSVRSVHYtVzlYeWtaT1VUdURlX3hheWc3MEllT1IzM0t5ZUlaTlpibGgtYVgwRXBLLWEtQm9IVE1rVEhYVW1uY19sUUFfZXR5Z1k1MWliYURBQ0pLNk15M2w2OThoWTFMbndrM0tQY2JtWHVKcWpKUVVPTmJOOGRIaWRuVWNUMWdycFNsOHRheXhWNWVhUVdJWThKZkpEbFBlejBySXkwamd4cHp5SXdLNmRGM3BJUk1Mb3JSakRaWF9hanpxemhfbUhCRTFuUVo5d3Y3NEdPR3c?oc=5",
           "verified": true
         }
       ],
-      "reason": "Mixed news and technical evidence; monitor carefully."
+      "reason": "Fresh news and technical indicators agree."
     },
     {
-      "company": "CREDITACCESS GRAMEEN LIMITED",
-      "symbol": "CREDITACC",
+      "company": "GAIL (India) Limited",
+      "symbol": "GAIL",
       "exchange": "NSE",
       "confirmedNewsCount": 5,
       "gossipCount": 0,
       "horizon": "tomorrow",
-      "direction": "Negative watch",
-      "predictionScore": -3.2,
-      "confidence": 74,
+      "direction": "Positive watch",
+      "predictionScore": 5.2,
+      "confidence": 76,
       "riskLevel": "Standard",
-      "technicalSignal": "Bearish",
-      "technicalConfidence": 67,
-      "lastClose": 965.2,
+      "technicalSignal": "Neutral",
+      "technicalConfidence": 17,
+      "lastClose": 187.26,
       "catalysts": [
         {
-          "label": "CreditAccess Grameen Shares Look Attractively Valued, Says Motilal Oswal; Check Target Price",
-          "type": "company news",
+          "label": "GAIL board announces interim dividend of \u20b95 per share for FY27; check record date, other details - Upstox",
+          "type": "corporate action",
           "verified": true
         },
         {
-          "label": "General Updates",
+          "label": "Record Date",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Dividend",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [
+        {
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVzFDcUpyblBvTnJtdEd0QktmWGRKY3RxOXdRcElJUEdKLXFUNVA5dm9CV3pFbmdzaXR4RTg4Q3Vqa1M5OW5vRlVkZGN1RHRzYzd3TTBUR0RSWHp5TV8wWTlDQlZEUVdpU3JMajNTUWFYMGt0WEFJUG1EM3RCbHYxUjdLNzYwaWdwZGlBdVRxZUtnVXV6SEJ6TlFJVEFmbElmdldETkZ2UWtCYzNMalRHTFpGRmFxX1A0eTFCQlRzdUtpM1FNeGtVRXRiWktnSzNSWkZBQS1CVDhOOVlQLUVlTWhkM1JWQTlC?oc=5",
+          "verified": true
+        }
+      ],
+      "reason": "Fresh news and technical indicators agree."
+    },
+    {
+      "company": "L&T Finance Limited",
+      "symbol": "LTF",
+      "exchange": "NSE",
+      "confirmedNewsCount": 6,
+      "gossipCount": 0,
+      "horizon": "tomorrow",
+      "direction": "Negative watch",
+      "predictionScore": -2.3,
+      "confidence": 75,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bearish",
+      "technicalConfidence": 67,
+      "lastClose": 265.6,
+      "catalysts": [
+        {
+          "label": "STOCK OF THE DAY \n\nSell Ujjivan SFB Futures:\nSL 54.50 Tgt 52, 52, 50\nPressure on MFI stocks\n\nSell L&T Fin Futures:\nSL 275 Tgt 265, 262, 258\nProfit booking expected in NBFC\n\n#StockOfTheDay #UjjivanSFB #LTFinance #MFIStocks - Facebook",
+          "type": "results",
+          "verified": true
+        },
+        {
+          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
           "type": "announcement",
           "verified": true
         },
@@ -721,8 +699,8 @@
       "risks": [],
       "sources": [
         {
-          "label": "NDTV Business",
-          "url": "https://www.ndtvprofit.com/markets/creditaccess-grameen-shares-look-attractively-valued-says-motilal-oswal-check-target-price-12470684#publisher=newsstand",
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOYVlxQUdBT1ZkcElaUlRGck50TnJWQVJEYzhDNTZUNEgwT1pzVmx3TklOb1FfSE9yTTdvbWR5dDF2UmdoN2x6OC1YbEFvR2JEOFFLVE9Sbk0tbm5uUHc4YS1uNlhtZG04UWVzZXZObm83YkxjMlJuVm1HWC0tRXhTTGY3YjdEcWNHVy03T2tqY2ZRTWtWMlNEd2kzX042QVlqTTU2di1jc0tCNjkyTWQyUWFKWGZRblc0ZUxDbmxaZnhsa1JMdjRzT09RQnFIdTA0SktDZE1XbE5uWUV5Snh3Q3VB?oc=5",
           "verified": true
         }
       ],
@@ -741,7 +719,7 @@
       "riskLevel": "Standard",
       "technicalSignal": "Bullish",
       "technicalConfidence": 67,
-      "lastClose": 2250.8,
+      "lastClose": 2258.0,
       "catalysts": [
         {
           "label": "Press Release",
@@ -764,8 +742,8 @@
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
-      "company": "Aptus Value Housing Finance India Limited",
-      "symbol": "APTUS",
+      "company": "GE Power India Limited",
+      "symbol": "GVPIL",
       "exchange": "NSE",
       "confirmedNewsCount": 2,
       "gossipCount": 0,
@@ -776,15 +754,15 @@
       "riskLevel": "Standard",
       "technicalSignal": "Bearish",
       "technicalConfidence": 100,
-      "lastClose": 163.05,
+      "lastClose": 514.5,
       "catalysts": [
         {
-          "label": "Aptus Value Housing Finance India Ltd. Share Price Live Today - CNBC TV18",
+          "label": "GE Power India Sets January 1 Effective Date for JSW Scheme - Multibagg AI",
           "type": "company news",
           "verified": true
         },
         {
-          "label": "Shareholders meeting",
+          "label": "General Updates",
           "type": "announcement",
           "verified": true
         }
@@ -793,7 +771,7 @@
       "sources": [
         {
           "label": "Google News India Markets",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbnFuN2IxcVhJdGNqSDU1TURFVHN1TzBFcVV1cUJ0TkhCWENKVXJlaUZscXpScUducWNBZ0RBc3ZqWTQ5eGs1Y2lvOFFhV2lyTGZzMjJkVHJUYUdwSERBazlWRUZsWTk2VmtFRWl5WTM5YklqaGtnejF4MmF2czJkOTFuRU1HQVBkMzB6d1ZMaVlRblJESEtjd2xkc0M?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5PTzd4NHE3WFJ3SDhFbnNfeHktVWIzVU1Ob0hXUzZGX1otODE5X0hfNXQ4WTlkeU5qbjVuX3Vxb0V6MlZOY3FkUks5dTl0WUVuaUQtbkp0WS02OEFvT1d2MEF5OFpKZHBGZUlDSXdsbEFyVi1TaFJ0QU1hM0E?oc=5",
           "verified": true
         }
       ],
@@ -835,6 +813,47 @@
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
+      "company": "Bharat Petroleum Corporation Limited",
+      "symbol": "BPCL",
+      "exchange": "NSE",
+      "confirmedNewsCount": 3,
+      "gossipCount": 0,
+      "horizon": "tomorrow",
+      "direction": "Negative watch",
+      "predictionScore": -4.0,
+      "confidence": 70,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bearish",
+      "technicalConfidence": 83,
+      "lastClose": 297.05,
+      "catalysts": [
+        {
+          "label": "Maruti Suzuki inks MoU with BPCL to deepen after-sales service network across India; shares gain 8% in a month - Upstox",
+          "type": "company news",
+          "verified": true
+        },
+        {
+          "label": "Investor Presentation",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [
+        {
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPb1B5VzV1ZXMwemZZN2xoaXhESlB1WldpQ0hXOTYwbVllaXpCR0ZNUU83OXVmbkVnT1pPdlBvMlRSNHFtMFlrOHJHLWFZOENkUEJISFI4X05WWHl6bkJBWXk0VzlLOHkyMjBvNEJ4eERRWGh4UmdDRTAxdmdmNmpxSG9oMXUyTl9iajl0b1BFUU1rZUVzRGJaOFRBcU4yYUM0ZUtzcVd2R2lNNFA4bU53YzJ6aS1EN1E4d0tLVGdEWFhRazNUcWdWWXJ1bGtvdUU0NDJfN2xqQVc2Z0llSUU3b1RaQnJfem1kQ0RYeUJ5a09LT3hJMTZVUUJtMnlRQ2p5WTgxRHZWUXVyR29HZVRZenJTX3dnMXJV?oc=5",
+          "verified": true
+        }
+      ],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
       "company": "Pace Digitek Limited",
       "symbol": "PACEDIGITK",
       "exchange": "NSE",
@@ -870,47 +889,6 @@
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
-      "company": "L&T Finance Limited",
-      "symbol": "LTF",
-      "exchange": "NSE",
-      "confirmedNewsCount": 5,
-      "gossipCount": 0,
-      "horizon": "tomorrow",
-      "direction": "Negative watch",
-      "predictionScore": -2.2,
-      "confidence": 67,
-      "riskLevel": "Standard",
-      "technicalSignal": "Bearish",
-      "technicalConfidence": 67,
-      "lastClose": 265.7,
-      "catalysts": [
-        {
-          "label": "STOCK OF THE DAY \n\nSell Ujjivan SFB Futures:\nSL 54.50 Tgt 52, 52, 50\nPressure on MFI stocks\n\nSell L&T Fin Futures:\nSL 275 Tgt 265, 262, 258\nProfit booking expected in NBFC\n\n#StockOfTheDay #UjjivanSFB #LTFinance #MFIStocks - Facebook",
-          "type": "results",
-          "verified": true
-        },
-        {
-          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Investor Presentation",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [
-        {
-          "label": "Google News India Markets",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOYVlxQUdBT1ZkcElaUlRGck50TnJWQVJEYzhDNTZUNEgwT1pzVmx3TklOb1FfSE9yTTdvbWR5dDF2UmdoN2x6OC1YbEFvR2JEOFFLVE9Sbk0tbm5uUHc4YS1uNlhtZG04UWVzZXZObm83YkxjMlJuVm1HWC0tRXhTTGY3YjdEcWNHVy03T2tqY2ZRTWtWMlNEd2kzX042QVlqTTU2di1jc0tCNjkyTWQyUWFKWGZRblc0ZUxDbmxaZnhsa1JMdjRzT09RQnFIdTA0SktDZE1XbE5uWUV5Snh3Q3VB?oc=5",
-          "verified": true
-        }
-      ],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
       "company": "The India Cements Limited",
       "symbol": "INDIACEM",
       "exchange": "NSE",
@@ -923,7 +901,7 @@
       "riskLevel": "Standard",
       "technicalSignal": "Bearish",
       "technicalConfidence": 100,
-      "lastClose": 269.7,
+      "lastClose": 266.25,
       "catalysts": [
         {
           "label": "Copy of Newspaper Publication",
