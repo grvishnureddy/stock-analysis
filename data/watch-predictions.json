@@ -1,23 +1,69 @@
 {
-  "generatedAt": "2026-12-17T13:11:32+00:00",
+  "generatedAt": "2026-12-17T19:02:52+00:00",
   "method": "Heuristic ranking from recent verified news, downweighted social gossip, exchange events, and technical indicator agreement.",
   "disclaimer": "Research shortlist only. Predictions are not guaranteed and are not investment advice.",
   "today": [
     {
-      "company": "HDFC Bank Limited",
-      "symbol": "HDFCBANK",
+      "company": "Shalimar Paints Limited",
+      "symbol": "SHALPAINTS",
       "exchange": "NSE",
-      "confirmedNewsCount": 8,
+      "confirmedNewsCount": 16,
       "gossipCount": 0,
       "horizon": "today",
       "direction": "Positive watch",
-      "predictionScore": 2.2,
-      "confidence": 88,
+      "predictionScore": 5.7,
+      "confidence": 90,
       "riskLevel": "Standard",
       "technicalSignal": "Bullish",
       "technicalConfidence": 67,
-      "lastClose": 877.5,
+      "lastClose": 147.31,
       "catalysts": [
+        {
+          "label": "Shalimar Paints Is Becoming Infra Market: What The Rs 4,054 Crore Deal Means For Shareholders",
+          "type": "corporate action",
+          "verified": true
+        },
+        {
+          "label": "Resignation of Director/KMP/SMP",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Press Release",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [
+        {
+          "label": "NDTV Business",
+          "url": "https://www.ndtvprofit.com/business/shalimar-paints-is-becoming-infra-market-what-the-rs-4-054-crore-deal-means-for-shareholders-12480121#publisher=newsstand",
+          "verified": true
+        }
+      ],
+      "reason": "Fresh news and technical indicators agree."
+    },
+    {
+      "company": "HDFC Bank Limited",
+      "symbol": "HDFCBANK",
+      "exchange": "NSE",
+      "confirmedNewsCount": 9,
+      "gossipCount": 0,
+      "horizon": "today",
+      "direction": "Positive watch",
+      "predictionScore": 5.1,
+      "confidence": 90,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bullish",
+      "technicalConfidence": 67,
+      "lastClose": 879.0,
+      "catalysts": [
+        {
+          "label": "Dividend jackpot: Who paid the biggest dividends in 2026? TCS, HDFC Bank, ITC, Infosys or ONGC? Top 7 companies ranked - Livemint",
+          "type": "corporate action",
+          "verified": true
+        },
         {
           "label": "Sensex Today Trades Lower | Nifty Below 25,550 | HDFC Bank & Infosys Top Losers - Equitymaster",
           "type": "company news",
@@ -27,15 +73,15 @@
           "label": "Top Traded by Value Today 17-Dec-2026: HDFC Bank Leads - Multibagg AI",
           "type": "company news",
           "verified": true
-        },
-        {
-          "label": "ESOP/ESOS/ESPS",
-          "type": "announcement",
-          "verified": true
         }
       ],
       "risks": [],
       "sources": [
+        {
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOX3JfNlBOMm55MW9ER2xVeGUwRmFPN0ZfOXY4RDBwY0VHODlvV3Y4VENrbDkyU1FzMTg5UVBrSGZGOEI1bFNyeWRhTzZubV9nbkVRY1BOb1ZLSEp4dnd2STVDWkV1ZDRycDdhcEhleTdqbjZUcnRHN09ScEpnYkpWbDlMTGpycTM4dEZ3dTNyZnZ3RVNVdXZKSWFtOHdxbGhES3MwVXlhSTRhNFRQUFFSb000b05IOUNyZUM2Z0pNRzM5U2syYTF5NG16YXZiUzVvNnp0MC1PNFNOb2NVNXpHdlU3T1hhdThXRmFDZmh2dFdreHowUVNXdTE5cnJrRFh2Z0kycVpydlBMYkxHMFRn0gGUAkFVX3lxTE5EMWRZdmZESjZFajVZcmM4SUtZVmc0MWxLbkZ4ZUhSandWSThVTHFEb3lwMUtXcXFwZFNYSnFwOVRpN2pYbkpJMkZDSXA1RUdnOTNwSTYzcmwzRE01c0RyWU9MR2FkQ1dqd0ZBU3BzVTMxZHBNY2xueC05ZTVhc2hsVnJoSENkTzhmTWZvRHlISUtZbHo1VUFBVGI2ZTYwTUNpRElvWmhjOFZ0S3c1WnZxOU5vbHgwWHNBMGxxbFFzbS1ZNUdsaG9EN01lSXIzNjlMMjMtY2Rvc1dmc2dUVVhNT2xGcGNNTjJrZWY5MWxjQkhKZjhvQzhFZHJwbTItZmlmR1c4cU5nOHZQTjlBUHd4c2pRSg?oc=5",
+          "verified": true
+        },
         {
           "label": "Google News India Markets",
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQelZ2VXZRTEkxaHh4a2FDbXptSEFiY1VGajUxQ3d2RjV3TjhYakxmbnZUYjdlX0FyMnJFWThDMHBsNmhTX0liTGVMNlIxOHZxdDdpMHp3UnJGVjlhSVl2NDRwaW93SkpSYVkwUUNwRmVrVmh5TXJIaUxQMlFrMXo1SlVUYkszVlRDVmJHRjFuOWxGYndKdzBTdG80X0M5Rko1MUdqVkRkNnZEalR5d1c2LWd4QXFIS211Rmp0b3FRbzBSdkcwdkVfQ2psTl9nSm41RkE?oc=5",
@@ -47,7 +93,7 @@
           "verified": true
         }
       ],
-      "reason": "Mixed news and technical evidence; monitor carefully."
+      "reason": "Fresh news and technical indicators agree."
     },
     {
       "company": "Pace Digitek Limited",
@@ -85,41 +131,6 @@
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
-      "company": "Coforge Limited",
-      "symbol": "COFORGE",
-      "exchange": "NSE",
-      "confirmedNewsCount": 5,
-      "gossipCount": 0,
-      "horizon": "today",
-      "direction": "Positive watch",
-      "predictionScore": 2.8,
-      "confidence": 75,
-      "riskLevel": "Standard",
-      "technicalSignal": "Bullish",
-      "technicalConfidence": 83,
-      "lastClose": 2258.0,
-      "catalysts": [
-        {
-          "label": "ESOP/ESOS/ESPS",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Press Release",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
       "company": "Bharat Forge Limited",
       "symbol": "BHARATFORG",
       "exchange": "NSE",
@@ -132,7 +143,7 @@
       "riskLevel": "Standard",
       "technicalSignal": "Bullish",
       "technicalConfidence": 100,
-      "lastClose": 1932.8,
+      "lastClose": 1932.2,
       "catalysts": [
         {
           "label": "How India-EU trade deal will impact Gokaldas Exports, SRF, Bharat Forge stocks and others - Explained; check list here - Livemint",
@@ -173,7 +184,7 @@
       "riskLevel": "Standard",
       "technicalSignal": "Bullish",
       "technicalConfidence": 67,
-      "lastClose": 3.73,
+      "lastClose": 3.66,
       "catalysts": [
         {
           "label": "Financial Results",
@@ -196,6 +207,88 @@
       "reason": "Fresh news and technical indicators agree."
     },
     {
+      "company": "Jio Financial Services Limited",
+      "symbol": "JIOFIN",
+      "exchange": "NSE",
+      "confirmedNewsCount": 3,
+      "gossipCount": 0,
+      "horizon": "today",
+      "direction": "Negative watch",
+      "predictionScore": -3.3,
+      "confidence": 69,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bearish",
+      "technicalConfidence": 100,
+      "lastClose": 210.55,
+      "catalysts": [
+        {
+          "label": "Stocks To Watch Today: Oil India, Reliance Industries, Tata Motors PV, Jio Financial Services And Vedanta Aluminium",
+          "type": "company news",
+          "verified": true
+        },
+        {
+          "label": "Acquisition",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "General Updates",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [
+        {
+          "label": "NDTV Business",
+          "url": "https://www.ndtvprofit.com/markets/stocks-to-watch-today-oil-india-reliance-industries-tata-motors-pv-jio-financial-services-and-vedanta-aluminium-12480114#publisher=newsstand",
+          "verified": true
+        }
+      ],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "EPL Limited",
+      "symbol": "EPL",
+      "exchange": "NSE",
+      "confirmedNewsCount": 3,
+      "gossipCount": 0,
+      "horizon": "today",
+      "direction": "Negative watch",
+      "predictionScore": -3.3,
+      "confidence": 69,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bearish",
+      "technicalConfidence": 100,
+      "lastClose": 213.45,
+      "catalysts": [
+        {
+          "label": "EPL files investor presentation for Indovida India amalgamation - scanx.trade",
+          "type": "company news",
+          "verified": true
+        },
+        {
+          "label": "Investor Presentation",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Updates",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [
+        {
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeXdka2IwTXpSak8yRHJRZ0VpYk1ieHc1RjhlWFV0QmR5OXBtVzFKMkZHM3ItR2RTa2VKUGdDaFd6QXktSjFaMEVNSGo3Q3lib0RDU2Ixa2pWRHVGbTFrUmFBdEhlTEhKaEs3WEZVazJEem5OeVRVQk1pWWZwM2pfTlNlSzVoMGI1dDVXNTdVWlkxaHIxdzdPaTY2R0NmOEhISHNOMmJsb18tclhwMjRiaUVfczZxWmM?oc=5",
+          "verified": true
+        }
+      ],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
       "company": "Infosys Limited",
       "symbol": "INFY",
       "exchange": "NSE",
@@ -208,7 +301,7 @@
       "riskLevel": "Standard",
       "technicalSignal": "Bearish",
       "technicalConfidence": 83,
-      "lastClose": 1095.2,
+      "lastClose": 1127.8,
       "catalysts": [
         {
           "label": "Financial Results",
@@ -231,6 +324,82 @@
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
+      "company": "Coforge Limited",
+      "symbol": "COFORGE",
+      "exchange": "NSE",
+      "confirmedNewsCount": 5,
+      "gossipCount": 0,
+      "horizon": "today",
+      "direction": "Positive watch",
+      "predictionScore": 2.2,
+      "confidence": 67,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bullish",
+      "technicalConfidence": 67,
+      "lastClose": 2258.0,
+      "catalysts": [
+        {
+          "label": "ESOP/ESOS/ESPS",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Press Release",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "United Breweries Limited",
+      "symbol": "UBL",
+      "exchange": "NSE",
+      "confirmedNewsCount": 3,
+      "gossipCount": 0,
+      "horizon": "today",
+      "direction": "Positive watch",
+      "predictionScore": 4.1,
+      "confidence": 66,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bullish",
+      "technicalConfidence": 67,
+      "lastClose": 1300.8,
+      "catalysts": [
+        {
+          "label": "Carlsberg India IPO: How premium beer maker derives higher profits than UBL at lower revenue - Upstox",
+          "type": "results",
+          "verified": true
+        },
+        {
+          "label": "Copy of Newspaper Publication",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Updates",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [
+        {
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPS3phUnowZG5pNGtjWjZLaWszOFI2Q0ZFUFhqMHRySkhsZXJiMFNDNF80c0xkSGZBVkY4bWZmVGRKb095QmVNZTNDb3FwSmNvaVl0eGs5aDBsWGN3UFcwU1NGN3hXeUh0ZUpCb2VpdTFTdXdXVGNRdm1scm1GU0ZGV3ZyLUpvV0NoSTVXc2RIajhDU2JNVUZPRnhzQjBWa3BEV0hrcEZlRU01TzFxV2dtWUxrRVhUWl9vTXIyNGRkc2pYbUtWRF82dk1tSVh6UVN5Y2owUUdEZEtLU2VUcVh1eExLbTdMb1ZzWmZmeG93?oc=5",
+          "verified": true
+        }
+      ],
+      "reason": "Fresh news and technical indicators agree."
+    },
+    {
       "company": "Deep Industries Limited",
       "symbol": "DEEPINDS",
       "exchange": "NSE",
@@ -238,12 +407,12 @@
       "gossipCount": 1,
       "horizon": "today",
       "direction": "Positive watch",
-      "predictionScore": 5.4,
+      "predictionScore": 5.3,
       "confidence": 64,
       "riskLevel": "Standard",
       "technicalSignal": "Bullish",
       "technicalConfidence": 67,
-      "lastClose": 636.75,
+      "lastClose": 636.25,
       "catalysts": [
         {
           "label": "Deep Industries Bags Major Three-Year ONGC Contract | Saatvik Green Energy Bags 100 MW Solar EPC Order | Top Buzzing Stocks Today - Equitymaster",
@@ -272,8 +441,8 @@
       "reason": "Fresh news and technical indicators agree."
     },
     {
-      "company": "The India Cements Limited",
-      "symbol": "INDIACEM",
+      "company": "Hyundai Motor India Limited",
+      "symbol": "HYUNDAI",
       "exchange": "NSE",
       "confirmedNewsCount": 2,
       "gossipCount": 0,
@@ -284,122 +453,11 @@
       "riskLevel": "Standard",
       "technicalSignal": "Bearish",
       "technicalConfidence": 100,
-      "lastClose": 263.25,
+      "lastClose": 1931.0,
       "catalysts": [
         {
-          "label": "Financial Results/Other business matters",
-          "type": "upcoming event",
-          "verified": true
-        },
-        {
-          "label": "Copy of Newspaper Publication",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "Tata Motors Limited",
-      "symbol": "TMCV",
-      "exchange": "NSE",
-      "confirmedNewsCount": 3,
-      "gossipCount": 0,
-      "horizon": "today",
-      "direction": "Negative watch",
-      "predictionScore": -2.8,
-      "confidence": 61,
-      "riskLevel": "Standard",
-      "technicalSignal": "Bearish",
-      "technicalConfidence": 83,
-      "lastClose": 419.65,
-      "catalysts": [
-        {
-          "label": "Tata Motors Cars And EVs Get Costlier From January 2027. Here\u2019s How Much More You\u2019ll Pay",
+          "label": "Hyundai Motor India shares: Can upcoming SUV and EV launches restore lost market share? Here's what Motilal Oswal says - Livemint",
           "type": "company news",
-          "verified": true
-        },
-        {
-          "label": "ESOP/ESOS/ESPS",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Press Release",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [
-        {
-          "label": "NDTV Business",
-          "url": "https://www.ndtvprofit.com/business/tata-motors-cars-and-evs-get-costlier-from-january-2027-here-s-how-much-more-you-ll-pay-12477814#publisher=newsstand",
-          "verified": true
-        }
-      ],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "Bharat Petroleum Corporation Limited",
-      "symbol": "BPCL",
-      "exchange": "NSE",
-      "confirmedNewsCount": 3,
-      "gossipCount": 0,
-      "horizon": "today",
-      "direction": "Negative watch",
-      "predictionScore": -2.8,
-      "confidence": 61,
-      "riskLevel": "Standard",
-      "technicalSignal": "Bearish",
-      "technicalConfidence": 83,
-      "lastClose": 295.3,
-      "catalysts": [
-        {
-          "label": "Press Release",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Investor Presentation",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "Om Power Transmission Limited",
-      "symbol": "OMPOWER",
-      "exchange": "NSE",
-      "confirmedNewsCount": 4,
-      "gossipCount": 0,
-      "horizon": "today",
-      "direction": "Positive watch",
-      "predictionScore": 4.5,
-      "confidence": 60,
-      "riskLevel": "Standard",
-      "technicalSignal": "Unavailable",
-      "technicalConfidence": null,
-      "lastClose": null,
-      "catalysts": [
-        {
-          "label": "Bagging/Receiving of orders/contracts",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Bagging/Receiving of orders/contracts",
-          "type": "announcement",
           "verified": true
         },
         {
@@ -409,45 +467,10 @@
         }
       ],
       "risks": [],
-      "sources": [],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "Axis Bank Limited",
-      "symbol": "AXISBANK",
-      "exchange": "NSE",
-      "confirmedNewsCount": 4,
-      "gossipCount": 0,
-      "horizon": "today",
-      "direction": "Positive watch",
-      "predictionScore": 2.2,
-      "confidence": 60,
-      "riskLevel": "Standard",
-      "technicalSignal": "Bullish",
-      "technicalConfidence": 67,
-      "lastClose": 1429.7,
-      "catalysts": [
-        {
-          "label": "Axis Bank Sees Rupee At 100 In 2027. Here's How Much More You'll Pay For Studies, Trips And US Stocks",
-          "type": "company news",
-          "verified": true
-        },
-        {
-          "label": "Credit Rating",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "ESOP/ESOS/ESPS",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
       "sources": [
         {
-          "label": "NDTV Business",
-          "url": "https://www.ndtvprofit.com/economy/axis-bank-sees-rupee-at-100-in-2027-heres-how-much-more-youll-pay-for-studies-trips-and-us-stocks-12478236#publisher=newsstand",
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQcDVtYlhnZUNVVndoejlmb29xRGx0SWJxSmNlNHJJeWJkWTN0RmJpWnNRajRhcHdGbjlRbkM4QmEyMnJVSHhvZ05Ic3hMemM1SlZmRUpBMElvYWNVVXVaQThMbFJtMENsanZpR1JOcnBfUmxZR01YNUppUS1KMExodGV1WjhITmcyRjlxU2dVTDVOY1ZoeHpFODF5RTFEbFQ5Tk50dlBDV0NaaTlLczdEcV9OdjBvMXNWM0RSR1NMbF9md3FlbnFKZHNrdkJiM3Vmdy1lNEdUc3g3ZGJ2NkhFaWZJNngyclN0VHh2RS1VT0RJWGNWOTVSa0FIY9IBgAJBVV95cUxQSm14LU14N3JvOXEwN1dyNWpKbEUwYjhCRER6WWdqb1lfX3luNTQ3bm04Y3RyRVBFYTg1V2FZUS1ReWtwVEFEVTNMYVItQmFySGVIaExfN3o2UUUxM29wWW91UTJoS2FXZTZkSWc4WDZ5UU83Rm0yTkJjQ3J2aDdrbHYwdzRpN1ZKbUtXa1dtZEdVbjZoRlk1TDg1STZwR1RyRWhEZTkzbWo5MkxoaVpIUTZ1LWZFRFdiNV9qczRDX1VQLW9RaEFFbHhFRWR1SkZhNGszNVlFQmVIVmF4ZGVUQjRDRmFzZjhjS0llTUdZQzFMbnRCWS1XOGV4SUpJc1Ez?oc=5",
           "verified": true
         }
       ],
@@ -456,20 +479,66 @@
   ],
   "tomorrow": [
     {
-      "company": "HDFC Bank Limited",
-      "symbol": "HDFCBANK",
+      "company": "Shalimar Paints Limited",
+      "symbol": "SHALPAINTS",
       "exchange": "NSE",
-      "confirmedNewsCount": 8,
+      "confirmedNewsCount": 16,
       "gossipCount": 0,
       "horizon": "tomorrow",
       "direction": "Positive watch",
-      "predictionScore": 3.2,
+      "predictionScore": 6.7,
       "confidence": 90,
       "riskLevel": "Standard",
       "technicalSignal": "Bullish",
       "technicalConfidence": 67,
-      "lastClose": 877.5,
+      "lastClose": 147.31,
       "catalysts": [
+        {
+          "label": "Shalimar Paints Is Becoming Infra Market: What The Rs 4,054 Crore Deal Means For Shareholders",
+          "type": "corporate action",
+          "verified": true
+        },
+        {
+          "label": "Resignation of Director/KMP/SMP",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Press Release",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [
+        {
+          "label": "NDTV Business",
+          "url": "https://www.ndtvprofit.com/business/shalimar-paints-is-becoming-infra-market-what-the-rs-4-054-crore-deal-means-for-shareholders-12480121#publisher=newsstand",
+          "verified": true
+        }
+      ],
+      "reason": "Fresh news and technical indicators agree."
+    },
+    {
+      "company": "HDFC Bank Limited",
+      "symbol": "HDFCBANK",
+      "exchange": "NSE",
+      "confirmedNewsCount": 9,
+      "gossipCount": 0,
+      "horizon": "tomorrow",
+      "direction": "Positive watch",
+      "predictionScore": 6.1,
+      "confidence": 90,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bullish",
+      "technicalConfidence": 67,
+      "lastClose": 879.0,
+      "catalysts": [
+        {
+          "label": "Dividend jackpot: Who paid the biggest dividends in 2026? TCS, HDFC Bank, ITC, Infosys or ONGC? Top 7 companies ranked - Livemint",
+          "type": "corporate action",
+          "verified": true
+        },
         {
           "label": "Sensex Today Trades Lower | Nifty Below 25,550 | HDFC Bank & Infosys Top Losers - Equitymaster",
           "type": "company news",
@@ -479,15 +548,15 @@
           "label": "Top Traded by Value Today 17-Dec-2026: HDFC Bank Leads - Multibagg AI",
           "type": "company news",
           "verified": true
-        },
-        {
-          "label": "ESOP/ESOS/ESPS",
-          "type": "announcement",
-          "verified": true
         }
       ],
       "risks": [],
       "sources": [
+        {
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOX3JfNlBOMm55MW9ER2xVeGUwRmFPN0ZfOXY4RDBwY0VHODlvV3Y4VENrbDkyU1FzMTg5UVBrSGZGOEI1bFNyeWRhTzZubV9nbkVRY1BOb1ZLSEp4dnd2STVDWkV1ZDRycDdhcEhleTdqbjZUcnRHN09ScEpnYkpWbDlMTGpycTM4dEZ3dTNyZnZ3RVNVdXZKSWFtOHdxbGhES3MwVXlhSTRhNFRQUFFSb000b05IOUNyZUM2Z0pNRzM5U2syYTF5NG16YXZiUzVvNnp0MC1PNFNOb2NVNXpHdlU3T1hhdThXRmFDZmh2dFdreHowUVNXdTE5cnJrRFh2Z0kycVpydlBMYkxHMFRn0gGUAkFVX3lxTE5EMWRZdmZESjZFajVZcmM4SUtZVmc0MWxLbkZ4ZUhSandWSThVTHFEb3lwMUtXcXFwZFNYSnFwOVRpN2pYbkpJMkZDSXA1RUdnOTNwSTYzcmwzRE01c0RyWU9MR2FkQ1dqd0ZBU3BzVTMxZHBNY2xueC05ZTVhc2hsVnJoSENkTzhmTWZvRHlISUtZbHo1VUFBVGI2ZTYwTUNpRElvWmhjOFZ0S3c1WnZxOU5vbHgwWHNBMGxxbFFzbS1ZNUdsaG9EN01lSXIzNjlMMjMtY2Rvc1dmc2dUVVhNT2xGcGNNTjJrZWY5MWxjQkhKZjhvQzhFZHJwbTItZmlmR1c4cU5nOHZQTjlBUHd4c2pRSg?oc=5",
+          "verified": true
+        },
         {
           "label": "Google News India Markets",
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQelZ2VXZRTEkxaHh4a2FDbXptSEFiY1VGajUxQ3d2RjV3TjhYakxmbnZUYjdlX0FyMnJFWThDMHBsNmhTX0liTGVMNlIxOHZxdDdpMHp3UnJGVjlhSVl2NDRwaW93SkpSYVkwUUNwRmVrVmh5TXJIaUxQMlFrMXo1SlVUYkszVlRDVmJHRjFuOWxGYndKdzBTdG80X0M5Rko1MUdqVkRkNnZEalR5d1c2LWd4QXFIS211Rmp0b3FRbzBSdkcwdkVfQ2psTl9nSm41RkE?oc=5",
@@ -499,7 +568,7 @@
           "verified": true
         }
       ],
-      "reason": "Mixed news and technical evidence; monitor carefully."
+      "reason": "Fresh news and technical indicators agree."
     },
     {
       "company": "Bharat Forge Limited",
@@ -514,7 +583,7 @@
       "riskLevel": "Standard",
       "technicalSignal": "Bullish",
       "technicalConfidence": 100,
-      "lastClose": 1932.8,
+      "lastClose": 1932.2,
       "catalysts": [
         {
           "label": "How India-EU trade deal will impact Gokaldas Exports, SRF, Bharat Forge stocks and others - Explained; check list here - Livemint",
@@ -555,7 +624,7 @@
       "riskLevel": "Standard",
       "technicalSignal": "Bearish",
       "technicalConfidence": 100,
-      "lastClose": 313.0,
+      "lastClose": 330.0,
       "catalysts": [
         {
           "label": "Sensex Today Ends Flat | Nifty Below 25,700 | Patanjali Foods Down 5% - Equitymaster",
@@ -584,41 +653,6 @@
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
-      "company": "Coforge Limited",
-      "symbol": "COFORGE",
-      "exchange": "NSE",
-      "confirmedNewsCount": 5,
-      "gossipCount": 0,
-      "horizon": "tomorrow",
-      "direction": "Positive watch",
-      "predictionScore": 4.0,
-      "confidence": 84,
-      "riskLevel": "Standard",
-      "technicalSignal": "Bullish",
-      "technicalConfidence": 83,
-      "lastClose": 2258.0,
-      "catalysts": [
-        {
-          "label": "ESOP/ESOS/ESPS",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Press Release",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
       "company": "Ansal Properties & Infrastructure Limited",
       "symbol": "ANSALAPI",
       "exchange": "NSE",
@@ -631,7 +665,7 @@
       "riskLevel": "Standard",
       "technicalSignal": "Bullish",
       "technicalConfidence": 67,
-      "lastClose": 3.73,
+      "lastClose": 3.66,
       "catalysts": [
         {
           "label": "Financial Results",
@@ -654,6 +688,88 @@
       "reason": "Fresh news and technical indicators agree."
     },
     {
+      "company": "Jio Financial Services Limited",
+      "symbol": "JIOFIN",
+      "exchange": "NSE",
+      "confirmedNewsCount": 3,
+      "gossipCount": 0,
+      "horizon": "tomorrow",
+      "direction": "Negative watch",
+      "predictionScore": -4.8,
+      "confidence": 80,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bearish",
+      "technicalConfidence": 100,
+      "lastClose": 210.55,
+      "catalysts": [
+        {
+          "label": "Stocks To Watch Today: Oil India, Reliance Industries, Tata Motors PV, Jio Financial Services And Vedanta Aluminium",
+          "type": "company news",
+          "verified": true
+        },
+        {
+          "label": "Acquisition",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "General Updates",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [
+        {
+          "label": "NDTV Business",
+          "url": "https://www.ndtvprofit.com/markets/stocks-to-watch-today-oil-india-reliance-industries-tata-motors-pv-jio-financial-services-and-vedanta-aluminium-12480114#publisher=newsstand",
+          "verified": true
+        }
+      ],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "EPL Limited",
+      "symbol": "EPL",
+      "exchange": "NSE",
+      "confirmedNewsCount": 3,
+      "gossipCount": 0,
+      "horizon": "tomorrow",
+      "direction": "Negative watch",
+      "predictionScore": -4.8,
+      "confidence": 80,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bearish",
+      "technicalConfidence": 100,
+      "lastClose": 213.45,
+      "catalysts": [
+        {
+          "label": "EPL files investor presentation for Indovida India amalgamation - scanx.trade",
+          "type": "company news",
+          "verified": true
+        },
+        {
+          "label": "Investor Presentation",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Updates",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [
+        {
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeXdka2IwTXpSak8yRHJRZ0VpYk1ieHc1RjhlWFV0QmR5OXBtVzFKMkZHM3ItR2RTa2VKUGdDaFd6QXktSjFaMEVNSGo3Q3lib0RDU2Ixa2pWRHVGbTFrUmFBdEhlTEhKaEs3WEZVazJEem5OeVRVQk1pWWZwM2pfTlNlSzVoMGI1dDVXNTdVWlkxaHIxdzdPaTY2R0NmOEhISHNOMmJsb18tclhwMjRiaUVfczZxWmM?oc=5",
+          "verified": true
+        }
+      ],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
       "company": "Infosys Limited",
       "symbol": "INFY",
       "exchange": "NSE",
@@ -666,7 +782,7 @@
       "riskLevel": "Standard",
       "technicalSignal": "Bearish",
       "technicalConfidence": 83,
-      "lastClose": 1095.2,
+      "lastClose": 1127.8,
       "catalysts": [
         {
           "label": "Financial Results",
@@ -724,96 +840,20 @@
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
-      "company": "The India Cements Limited",
-      "symbol": "INDIACEM",
+      "company": "Coforge Limited",
+      "symbol": "COFORGE",
       "exchange": "NSE",
-      "confirmedNewsCount": 2,
+      "confirmedNewsCount": 5,
       "gossipCount": 0,
       "horizon": "tomorrow",
-      "direction": "Negative watch",
-      "predictionScore": -4.8,
-      "confidence": 73,
-      "riskLevel": "Standard",
-      "technicalSignal": "Bearish",
-      "technicalConfidence": 100,
-      "lastClose": 263.25,
-      "catalysts": [
-        {
-          "label": "Financial Results/Other business matters",
-          "type": "upcoming event",
-          "verified": true
-        },
-        {
-          "label": "Copy of Newspaper Publication",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "Deep Industries Limited",
-      "symbol": "DEEPINDS",
-      "exchange": "NSE",
-      "confirmedNewsCount": 2,
-      "gossipCount": 1,
-      "horizon": "tomorrow",
       "direction": "Positive watch",
-      "predictionScore": 6.4,
-      "confidence": 71,
+      "predictionScore": 3.2,
+      "confidence": 74,
       "riskLevel": "Standard",
       "technicalSignal": "Bullish",
       "technicalConfidence": 67,
-      "lastClose": 636.75,
+      "lastClose": 2258.0,
       "catalysts": [
-        {
-          "label": "Deep Industries Bags Major Three-Year ONGC Contract | Saatvik Green Energy Bags 100 MW Solar EPC Order | Top Buzzing Stocks Today - Equitymaster",
-          "type": "contract",
-          "verified": false
-        },
-        {
-          "label": "General Updates",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Bagging/Receiving of orders/contracts",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [
-        {
-          "label": "Google News India Markets",
-          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPTXNBVVhEQ3IxT2lueVRwUldkSVFjR2JlbXA5eldXbnp3VG9VemozTUN1Nmo2bEoxbTUyM1QxRnRQSVFjRWNPWC1VcVdBcmZfXzZzX3JGeFBsUnZJRGpsZld6c3hMUHdHOWt3QmdycVJhU2g1T2w3TEtlUk9JRmF6UWJzeEhFOUVneWhha3hBc29nbkM3bW0wOVNmSXBrQmEwTzFhSGpJWUFaR0Y4N0hkYm0zU25KOXlFcVpXSUl6UDNGdUZ4Y05DXzJ2QmdBeHBjTGFZRUc3RV9FNW9iRlZRVjlHclZUc0F6R2ZYV29DTHpZWTUtaVdLNXprMGxJLU1UR1E4NWVrQmdXSVlSNTBjbGlPOUo5LVU?oc=5",
-          "verified": false
-        }
-      ],
-      "reason": "Fresh news and technical indicators agree."
-    },
-    {
-      "company": "Tata Motors Limited",
-      "symbol": "TMCV",
-      "exchange": "NSE",
-      "confirmedNewsCount": 3,
-      "gossipCount": 0,
-      "horizon": "tomorrow",
-      "direction": "Negative watch",
-      "predictionScore": -4.0,
-      "confidence": 70,
-      "riskLevel": "Standard",
-      "technicalSignal": "Bearish",
-      "technicalConfidence": 83,
-      "lastClose": 419.65,
-      "catalysts": [
-        {
-          "label": "Tata Motors Cars And EVs Get Costlier From January 2027. Here\u2019s How Much More You\u2019ll Pay",
-          "type": "company news",
-          "verified": true
-        },
         {
           "label": "ESOP/ESOS/ESPS",
           "type": "announcement",
@@ -821,42 +861,6 @@
         },
         {
           "label": "Press Release",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [
-        {
-          "label": "NDTV Business",
-          "url": "https://www.ndtvprofit.com/business/tata-motors-cars-and-evs-get-costlier-from-january-2027-here-s-how-much-more-you-ll-pay-12477814#publisher=newsstand",
-          "verified": true
-        }
-      ],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "Bharat Petroleum Corporation Limited",
-      "symbol": "BPCL",
-      "exchange": "NSE",
-      "confirmedNewsCount": 3,
-      "gossipCount": 0,
-      "horizon": "tomorrow",
-      "direction": "Negative watch",
-      "predictionScore": -4.0,
-      "confidence": 70,
-      "riskLevel": "Standard",
-      "technicalSignal": "Bearish",
-      "technicalConfidence": 83,
-      "lastClose": 295.3,
-      "catalysts": [
-        {
-          "label": "Press Release",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Investor Presentation",
           "type": "announcement",
           "verified": true
         },
@@ -871,32 +875,32 @@
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
-      "company": "Axis Bank Limited",
-      "symbol": "AXISBANK",
+      "company": "United Breweries Limited",
+      "symbol": "UBL",
       "exchange": "NSE",
-      "confirmedNewsCount": 4,
+      "confirmedNewsCount": 3,
       "gossipCount": 0,
       "horizon": "tomorrow",
       "direction": "Positive watch",
-      "predictionScore": 3.2,
-      "confidence": 67,
+      "predictionScore": 5.1,
+      "confidence": 73,
       "riskLevel": "Standard",
       "technicalSignal": "Bullish",
       "technicalConfidence": 67,
-      "lastClose": 1429.7,
+      "lastClose": 1300.8,
       "catalysts": [
         {
-          "label": "Axis Bank Sees Rupee At 100 In 2027. Here's How Much More You'll Pay For Studies, Trips And US Stocks",
-          "type": "company news",
+          "label": "Carlsberg India IPO: How premium beer maker derives higher profits than UBL at lower revenue - Upstox",
+          "type": "results",
           "verified": true
         },
         {
-          "label": "Credit Rating",
+          "label": "Copy of Newspaper Publication",
           "type": "announcement",
           "verified": true
         },
         {
-          "label": "ESOP/ESOS/ESPS",
+          "label": "Updates",
           "type": "announcement",
           "verified": true
         }
@@ -904,8 +908,44 @@
       "risks": [],
       "sources": [
         {
-          "label": "NDTV Business",
-          "url": "https://www.ndtvprofit.com/economy/axis-bank-sees-rupee-at-100-in-2027-heres-how-much-more-youll-pay-for-studies-trips-and-us-stocks-12478236#publisher=newsstand",
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPS3phUnowZG5pNGtjWjZLaWszOFI2Q0ZFUFhqMHRySkhsZXJiMFNDNF80c0xkSGZBVkY4bWZmVGRKb095QmVNZTNDb3FwSmNvaVl0eGs5aDBsWGN3UFcwU1NGN3hXeUh0ZUpCb2VpdTFTdXdXVGNRdm1scm1GU0ZGV3ZyLUpvV0NoSTVXc2RIajhDU2JNVUZPRnhzQjBWa3BEV0hrcEZlRU01TzFxV2dtWUxrRVhUWl9vTXIyNGRkc2pYbUtWRF82dk1tSVh6UVN5Y2owUUdEZEtLU2VUcVh1eExLbTdMb1ZzWmZmeG93?oc=5",
+          "verified": true
+        }
+      ],
+      "reason": "Fresh news and technical indicators agree."
+    },
+    {
+      "company": "Hyundai Motor India Limited",
+      "symbol": "HYUNDAI",
+      "exchange": "NSE",
+      "confirmedNewsCount": 2,
+      "gossipCount": 0,
+      "horizon": "tomorrow",
+      "direction": "Negative watch",
+      "predictionScore": -4.8,
+      "confidence": 73,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bearish",
+      "technicalConfidence": 100,
+      "lastClose": 1931.0,
+      "catalysts": [
+        {
+          "label": "Hyundai Motor India shares: Can upcoming SUV and EV launches restore lost market share? Here's what Motilal Oswal says - Livemint",
+          "type": "company news",
+          "verified": true
+        },
+        {
+          "label": "Updates",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [
+        {
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQcDVtYlhnZUNVVndoejlmb29xRGx0SWJxSmNlNHJJeWJkWTN0RmJpWnNRajRhcHdGbjlRbkM4QmEyMnJVSHhvZ05Ic3hMemM1SlZmRUpBMElvYWNVVXVaQThMbFJtMENsanZpR1JOcnBfUmxZR01YNUppUS1KMExodGV1WjhITmcyRjlxU2dVTDVOY1ZoeHpFODF5RTFEbFQ5Tk50dlBDV0NaaTlLczdEcV9OdjBvMXNWM0RSR1NMbF9md3FlbnFKZHNrdkJiM3Vmdy1lNEdUc3g3ZGJ2NkhFaWZJNngyclN0VHh2RS1VT0RJWGNWOTVSa0FIY9IBgAJBVV95cUxQSm14LU14N3JvOXEwN1dyNWpKbEUwYjhCRER6WWdqb1lfX3luNTQ3bm04Y3RyRVBFYTg1V2FZUS1ReWtwVEFEVTNMYVItQmFySGVIaExfN3o2UUUxM29wWW91UTJoS2FXZTZkSWc4WDZ5UU83Rm0yTkJjQ3J2aDdrbHYwdzRpN1ZKbUtXa1dtZEdVbjZoRlk1TDg1STZwR1RyRWhEZTkzbWo5MkxoaVpIUTZ1LWZFRFdiNV9qczRDX1VQLW9RaEFFbHhFRWR1SkZhNGszNVlFQmVIVmF4ZGVUQjRDRmFzZjhjS0llTUdZQzFMbnRCWS1XOGV4SUpJc1Ez?oc=5",
           "verified": true
         }
       ],
