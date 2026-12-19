@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-19T05:17:05+00:00",
-  "recordCount": 13,
-  "sources": [],
-  "errors": [
-    "Could not fetch https://www.nseindia.com/api/event-calendar?index=equities&from_date=19-12-2026&to_date=17-06-2027: Expecting value: line 2 column 1 (char 1)"
+  "updatedAt": "2026-12-19T17:11:33+00:00",
+  "recordCount": 14,
+  "sources": [
+    "NSE Event Calendar"
   ],
+  "errors": [],
   "verification": {
-    "officialExchange": 13,
+    "officialExchange": 14,
     "externalFeed": 0,
     "legacyUnverified": 0,
-    "confirmed": 13,
+    "confirmed": 14,
     "estimated": 0
   },
   "verificationPolicy": "NSE event-calendar matches are official-exchange verified. External feeds remain estimated unless they explicitly report confirmed status."
