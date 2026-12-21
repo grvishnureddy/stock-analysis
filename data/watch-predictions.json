@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T23:36:56+00:00",
+  "generatedAt": "2026-12-21T05:45:22+00:00",
   "method": "Heuristic ranking from recent verified news, downweighted social gossip, exchange events, and technical indicator agreement.",
   "disclaimer": "Research shortlist only. Predictions are not guaranteed and are not investment advice.",
   "today": [
@@ -10,19 +10,14 @@
       "confirmedNewsCount": 9,
       "gossipCount": 0,
       "horizon": "today",
-      "direction": "Positive watch",
-      "predictionScore": 2.2,
+      "direction": "Negative watch",
+      "predictionScore": -5.5,
       "confidence": 90,
-      "riskLevel": "Standard",
-      "technicalSignal": "Bullish",
-      "technicalConfidence": 67,
-      "lastClose": 171.99,
+      "riskLevel": "Medium",
+      "technicalSignal": "Neutral",
+      "technicalConfidence": 17,
+      "lastClose": 162.85,
       "catalysts": [
-        {
-          "label": "Bank of Maharashtra Rs 92.5 Crore Cyber Heist: Is Your Account Safe? What Customers Should Know",
-          "type": "company news",
-          "verified": true
-        },
         {
           "label": "General Updates",
           "type": "announcement",
@@ -32,45 +27,107 @@
           "label": "Appointment",
           "type": "announcement",
           "verified": true
+        },
+        {
+          "label": "Appointment",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [
+        {
+          "label": "Bank Of Maharashtra Shares Fall 3% After Cybersecurity Incident Disclosure",
+          "type": "risk",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "NDTV Business",
+          "url": "https://www.ndtvprofit.com/business/bank-of-maharashtra-shares-fall-3-after-cybersecurity-incident-disclosure-12492309#publisher=newsstand",
+          "verified": true
+        }
+      ],
+      "reason": "Fresh news and technical indicators agree."
+    },
+    {
+      "company": "Patanjali Foods Limited",
+      "symbol": "PATANJALI",
+      "exchange": "NSE",
+      "confirmedNewsCount": 11,
+      "gossipCount": 0,
+      "horizon": "today",
+      "direction": "Positive watch",
+      "predictionScore": 5.4,
+      "confidence": 90,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bearish",
+      "technicalConfidence": 100,
+      "lastClose": 305.45,
+      "catalysts": [
+        {
+          "label": "Patanjali Foods Hits 52-Week Low For Second Straight Session, Rs 965 Crore Buyback Now Faces A January 4 Reset",
+          "type": "corporate action",
+          "verified": true
+        },
+        {
+          "label": "Patanjali Foods Buyback Is 'Absolutely On', Cash Availability Not A Constraint, CEO Says",
+          "type": "corporate action",
+          "verified": true
+        },
+        {
+          "label": "Top stocks to watch today: Patanjali Foods, NSE, Kotak Mahindra shares in focus on Monday, Dec 21 | Full list here - Livemint",
+          "type": "company news",
+          "verified": true
         }
       ],
       "risks": [],
       "sources": [
         {
           "label": "NDTV Business",
-          "url": "https://www.ndtvprofit.com/business/bank-of-maharashtra-rs-92-5-crore-cyber-heist-is-your-account-safe-what-customers-should-know-12491028#publisher=newsstand",
+          "url": "https://www.ndtvprofit.com/markets/patanjali-foods-shares-fall-nearly-4-at-open-after-buyback-plan-reset-12492297#publisher=newsstand",
+          "verified": true
+        },
+        {
+          "label": "NDTV Business",
+          "url": "https://www.ndtvprofit.com/markets/patanjali-buyback-is-absolutely-on-cash-availability-not-a-constraint-ceo-says-12492509#publisher=newsstand",
+          "verified": true
+        },
+        {
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQcjI2ejVKMlBMNVgyXzdVTVJuakxfRjNlUW8yU1o4OEZNYUZEbmFjZkJadG9fZ0VDWW1TekUya083RnEyV0hWQm9RV0pscTlaczVXQ09WX3lDZExzSmdIZ0dsZGRvTzJzbU82X2diSXhwS1NjeGFjeVJmS0UwMkNoR2NPS2xmdWlIVmZTNFJ3NHJrSHNEWlR4Z2l2R1hRR2ctWUFiYXU4RGJkWlI4WGt4WDhSUmEtRnRxSUlmMlBxUkpUNHZXY1RTbHB4di1UYng1Q3VJZG5naWxfUXJmR3JSX09DWGRzOHJ4VXRabXFXQXhaOU1XOXl3aGxpVzJ3eG53ZnhrOGRMZGJ1d9IBjwJBVV95cUxNZ25mWGlzY0JiRHVRNVBHZVEya2NUWHo0aFl2djltT1hJU1RpSmhRSGQzV3NrVUVOQklUMG5wQjRNMF9FYlR0QlktR2ViNkZjMHVMYlJjTWhDcDRnTmdJak1QNUMwaktsXzVPMnVSN1VWdkZGbjhrOE4tWERMQ3lfR3YxQTh1Mm54d0l0Y3JFT2FvTkYzMnVoR0x0dmluSjNIWldVTkhwYmtJQW5DanVxc09Vc3VyN3ZuQUZsUTZhRDdJeTlUSVNfdFZNVFhPdDViMlVzamJvSDZISW1kLWFpa0FuUjBZYmozTmYxQnBXWXFsY1N1aDFPUk9LVDRpTjZIRGJObko3T3ZwcF8zcjA0?oc=5",
           "verified": true
         }
       ],
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
-      "company": "Indian Railway Catering And Tourism Corporation Limited",
-      "symbol": "IRCTC",
+      "company": "Belrise Industries Limited",
+      "symbol": "BELRISE",
       "exchange": "NSE",
-      "confirmedNewsCount": 5,
+      "confirmedNewsCount": 9,
       "gossipCount": 0,
       "horizon": "today",
-      "direction": "Negative watch",
-      "predictionScore": -3.3,
-      "confidence": 83,
+      "direction": "Positive watch",
+      "predictionScore": 2.8,
+      "confidence": 90,
       "riskLevel": "Standard",
-      "technicalSignal": "Bearish",
-      "technicalConfidence": 100,
-      "lastClose": 437.85,
+      "technicalSignal": "Bullish",
+      "technicalConfidence": 83,
+      "lastClose": 272.44,
       "catalysts": [
         {
-          "label": "Stocks To Watch Today: Wipro, IRCTC, InterGlobe Aviation, IndusInd Bank, Marico & More",
+          "label": "Over 62% Return In One Year: This Auto Component Stock Zooms 11%, Hits Fresh 52-Week High. Here's Why",
           "type": "company news",
           "verified": true
         },
         {
-          "label": "Press Release",
+          "label": "Reply to Clarification- Financial results",
           "type": "announcement",
           "verified": true
         },
         {
-          "label": "General Updates",
+          "label": "Reasons for Delayed/Non-submission of Financial Results",
           "type": "announcement",
           "verified": true
         }
@@ -79,11 +136,47 @@
       "sources": [
         {
           "label": "NDTV Business",
-          "url": "https://www.ndtvprofit.com/markets/stocks-to-watch-today-wipro-irctc-interglobe-aviation-indusind-bank-marico-more-12491583#publisher=newsstand",
+          "url": "https://www.ndtvprofit.com/markets/over-62-percent-return-in-one-year-this-auto-component-stock-belrise-industries-share-price-today-zooms-11-percent-hit-fresh-52-week-high-heres-why-se-12492456#publisher=newsstand",
           "verified": true
         }
       ],
       "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "Hindustan Aeronautics Limited",
+      "symbol": "HAL",
+      "exchange": "NSE",
+      "confirmedNewsCount": 2,
+      "gossipCount": 0,
+      "horizon": "today",
+      "direction": "Positive watch",
+      "predictionScore": 7.2,
+      "confidence": 81,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bullish",
+      "technicalConfidence": 67,
+      "lastClose": 5827.0,
+      "catalysts": [
+        {
+          "label": "HAL Shares Hit Record High, But Five Brokerages See Up To 17% More Upside As Tejas Mk1A Deliveries Near",
+          "type": "contract",
+          "verified": true
+        },
+        {
+          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [
+        {
+          "label": "NDTV Business",
+          "url": "https://www.ndtvprofit.com/markets/hal-shares-hit-record-high-but-five-brokerages-see-up-to-17-more-upside-as-tejas-mk1a-deliveries-near-hindustan-aeronautics-share-price-today-defence--12492323#publisher=newsstand",
+          "verified": true
+        }
+      ],
+      "reason": "Fresh news and technical indicators agree."
     },
     {
       "company": "Ansal Properties & Infrastructure Limited",
@@ -98,7 +191,7 @@
       "riskLevel": "Standard",
       "technicalSignal": "Bullish",
       "technicalConfidence": 67,
-      "lastClose": 3.8,
+      "lastClose": 3.87,
       "catalysts": [
         {
           "label": "Financial Results",
@@ -119,6 +212,82 @@
       "risks": [],
       "sources": [],
       "reason": "Fresh news and technical indicators agree."
+    },
+    {
+      "company": "Bosch Limited",
+      "symbol": "BOSCHLTD",
+      "exchange": "NSE",
+      "confirmedNewsCount": 4,
+      "gossipCount": 0,
+      "horizon": "today",
+      "direction": "Positive watch",
+      "predictionScore": 3.3,
+      "confidence": 76,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bullish",
+      "technicalConfidence": 100,
+      "lastClose": 56805.0,
+      "catalysts": [
+        {
+          "label": "Updates",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Shareholders meeting",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Trading Window",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "Vishal Mega Mart Limited",
+      "symbol": "VMM",
+      "exchange": "NSE",
+      "confirmedNewsCount": 3,
+      "gossipCount": 0,
+      "horizon": "today",
+      "direction": "Negative watch",
+      "predictionScore": -3.3,
+      "confidence": 69,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bearish",
+      "technicalConfidence": 100,
+      "lastClose": 83.85,
+      "catalysts": [
+        {
+          "label": "Vishal Mega Mart Shares May Rally Up To 39%; Motilal Oswal Says Correction Overdone; Check Revised Target Price",
+          "type": "company news",
+          "verified": true
+        },
+        {
+          "label": "Shareholders meeting",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [
+        {
+          "label": "NDTV Business",
+          "url": "https://www.ndtvprofit.com/markets/vishal-mega-mart-shares-may-rally-up-to-39-percent-motilal-oswal-says-correction-overdone-check-revised-target-price-12492404#publisher=newsstand",
+          "verified": true
+        }
+      ],
+      "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
       "company": "UTI Asset Management Company Limited",
@@ -133,7 +302,7 @@
       "riskLevel": "Standard",
       "technicalSignal": "Bearish",
       "technicalConfidence": 100,
-      "lastClose": 820.7,
+      "lastClose": 818.25,
       "catalysts": [
         {
           "label": "Trading Window",
@@ -151,32 +320,32 @@
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
-      "company": "Bosch Limited",
-      "symbol": "BOSCHLTD",
+      "company": "Bharat Petroleum Corporation Limited",
+      "symbol": "BPCL",
       "exchange": "NSE",
-      "confirmedNewsCount": 4,
+      "confirmedNewsCount": 3,
       "gossipCount": 0,
       "horizon": "today",
-      "direction": "Positive watch",
-      "predictionScore": 2.2,
-      "confidence": 60,
+      "direction": "Negative watch",
+      "predictionScore": -2.8,
+      "confidence": 61,
       "riskLevel": "Standard",
-      "technicalSignal": "Bullish",
-      "technicalConfidence": 67,
-      "lastClose": 59100.0,
+      "technicalSignal": "Bearish",
+      "technicalConfidence": 83,
+      "lastClose": 297.65,
       "catalysts": [
         {
-          "label": "Updates",
+          "label": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
           "type": "announcement",
           "verified": true
         },
         {
-          "label": "Shareholders meeting",
+          "label": "Press Release",
           "type": "announcement",
           "verified": true
         },
         {
-          "label": "Trading Window",
+          "label": "Investor Presentation",
           "type": "announcement",
           "verified": true
         }
@@ -221,37 +390,6 @@
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
-      "company": "IDBI Bank Limited",
-      "symbol": "IDBI",
-      "exchange": "NSE",
-      "confirmedNewsCount": 1,
-      "gossipCount": 0,
-      "horizon": "today",
-      "direction": "Negative watch",
-      "predictionScore": -3.3,
-      "confidence": 55,
-      "riskLevel": "Standard",
-      "technicalSignal": "Bearish",
-      "technicalConfidence": 100,
-      "lastClose": 74.83,
-      "catalysts": [
-        {
-          "label": "PSU Disinvestment Hits 8-Year High At Rs 60,262 Crore; IDBI Bank Sale Emerges Marquee Deal",
-          "type": "company news",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [
-        {
-          "label": "NDTV Business",
-          "url": "https://www.ndtvprofit.com/business/psu-disinvestment-hits-8-year-high-at-rs-60-262-crore-idbi-bank-sale-emerges-marquee-deal-12491536#publisher=newsstand",
-          "verified": true
-        }
-      ],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
       "company": "The India Cements Limited",
       "symbol": "INDIACEM",
       "exchange": "NSE",
@@ -264,7 +402,7 @@
       "riskLevel": "Standard",
       "technicalSignal": "Bearish",
       "technicalConfidence": 100,
-      "lastClose": 266.95,
+      "lastClose": 261.1,
       "catalysts": [
         {
           "label": "Financial Results/Other business matters",
@@ -289,121 +427,10 @@
       "riskLevel": "Standard",
       "technicalSignal": "Bearish",
       "technicalConfidence": 100,
-      "lastClose": 2385.8,
+      "lastClose": 2271.3,
       "catalysts": [
         {
           "label": "News Verification",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "Patanjali Foods Limited",
-      "symbol": "PATANJALI",
-      "exchange": "NSE",
-      "confirmedNewsCount": 11,
-      "gossipCount": 0,
-      "horizon": "today",
-      "direction": "Neutral watch",
-      "predictionScore": 1.2,
-      "confidence": 55,
-      "riskLevel": "High",
-      "technicalSignal": "Bearish",
-      "technicalConfidence": 100,
-      "lastClose": 311.4,
-      "catalysts": [
-        {
-          "label": "Sensex Today Ends Flat | Nifty Below 25,700 | Patanjali Foods Down 5% - Equitymaster",
-          "type": "company news",
-          "verified": true
-        },
-        {
-          "label": "Buyback",
-          "type": "upcoming event",
-          "verified": true
-        },
-        {
-          "label": "Buyback",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [
-        {
-          "label": "Google News India Markets",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeDJYVWtzSWs2b20tamNUR1J0SktYWVRmY3pBelhTTTYzdmNaSEFtdE5kSVpDOWFNZmdpcUoweWxVR18ydVVqV0pRYzhhWUhNTG04dmFCcWowWl82MUFHV09SNHFfUE82SG9OcVV4aHgzUEtJWUpFckpBSmUwYW0tODlEV1hVbURlV3N3aWk4X1d1aFZfRERhaW1JZmk2TlY5LXVXNDR2cWxFQ0g3YjN2XzdkR0ZQZDJHWmpZTnZZeUpzdVdw?oc=5",
-          "verified": true
-        }
-      ],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "Insolation Energy Limited",
-      "symbol": "INA",
-      "exchange": "NSE",
-      "confirmedNewsCount": 11,
-      "gossipCount": 0,
-      "horizon": "today",
-      "direction": "Neutral watch",
-      "predictionScore": 0.8,
-      "confidence": 55,
-      "riskLevel": "High",
-      "technicalSignal": "Unavailable",
-      "technicalConfidence": null,
-      "lastClose": null,
-      "catalysts": [
-        {
-          "label": "Copy of Newspaper Publication",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Updates",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "ESOP/ESOS/ESPS",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "Onelife Capital Advisors Limited",
-      "symbol": "ONELIFECAP",
-      "exchange": "NSE",
-      "confirmedNewsCount": 9,
-      "gossipCount": 0,
-      "horizon": "today",
-      "direction": "Neutral watch",
-      "predictionScore": 0.8,
-      "confidence": 55,
-      "riskLevel": "High",
-      "technicalSignal": "Unavailable",
-      "technicalConfidence": null,
-      "lastClose": null,
-      "catalysts": [
-        {
-          "label": "Resignation of Director/KMP/SMP",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Resignation of Director/KMP/SMP",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "General Updates",
           "type": "announcement",
           "verified": true
         }
@@ -415,66 +442,20 @@
   ],
   "tomorrow": [
     {
-      "company": "Indian Railway Catering And Tourism Corporation Limited",
-      "symbol": "IRCTC",
-      "exchange": "NSE",
-      "confirmedNewsCount": 5,
-      "gossipCount": 0,
-      "horizon": "tomorrow",
-      "direction": "Negative watch",
-      "predictionScore": -4.8,
-      "confidence": 90,
-      "riskLevel": "Standard",
-      "technicalSignal": "Bearish",
-      "technicalConfidence": 100,
-      "lastClose": 437.85,
-      "catalysts": [
-        {
-          "label": "Stocks To Watch Today: Wipro, IRCTC, InterGlobe Aviation, IndusInd Bank, Marico & More",
-          "type": "company news",
-          "verified": true
-        },
-        {
-          "label": "Press Release",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "General Updates",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [
-        {
-          "label": "NDTV Business",
-          "url": "https://www.ndtvprofit.com/markets/stocks-to-watch-today-wipro-irctc-interglobe-aviation-indusind-bank-marico-more-12491583#publisher=newsstand",
-          "verified": true
-        }
-      ],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
       "company": "Bank of India",
       "symbol": "BANKINDIA",
       "exchange": "NSE",
       "confirmedNewsCount": 9,
       "gossipCount": 0,
       "horizon": "tomorrow",
-      "direction": "Positive watch",
-      "predictionScore": 3.2,
+      "direction": "Negative watch",
+      "predictionScore": -5.8,
       "confidence": 90,
-      "riskLevel": "Standard",
-      "technicalSignal": "Bullish",
-      "technicalConfidence": 67,
-      "lastClose": 171.99,
+      "riskLevel": "Medium",
+      "technicalSignal": "Neutral",
+      "technicalConfidence": 17,
+      "lastClose": 162.85,
       "catalysts": [
-        {
-          "label": "Bank of Maharashtra Rs 92.5 Crore Cyber Heist: Is Your Account Safe? What Customers Should Know",
-          "type": "company news",
-          "verified": true
-        },
         {
           "label": "General Updates",
           "type": "announcement",
@@ -484,17 +465,28 @@
           "label": "Appointment",
           "type": "announcement",
           "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [
+        },
         {
-          "label": "NDTV Business",
-          "url": "https://www.ndtvprofit.com/business/bank-of-maharashtra-rs-92-5-crore-cyber-heist-is-your-account-safe-what-customers-should-know-12491028#publisher=newsstand",
+          "label": "Appointment",
+          "type": "announcement",
           "verified": true
         }
       ],
-      "reason": "Mixed news and technical evidence; monitor carefully."
+      "risks": [
+        {
+          "label": "Bank Of Maharashtra Shares Fall 3% After Cybersecurity Incident Disclosure",
+          "type": "risk",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "NDTV Business",
+          "url": "https://www.ndtvprofit.com/business/bank-of-maharashtra-shares-fall-3-after-cybersecurity-incident-disclosure-12492309#publisher=newsstand",
+          "verified": true
+        }
+      ],
+      "reason": "Fresh news and technical indicators agree."
     },
     {
       "company": "Ansal Properties & Infrastructure Limited",
@@ -504,12 +496,12 @@
       "gossipCount": 0,
       "horizon": "tomorrow",
       "direction": "Positive watch",
-      "predictionScore": 4.0,
-      "confidence": 86,
+      "predictionScore": 4.5,
+      "confidence": 90,
       "riskLevel": "Standard",
       "technicalSignal": "Bullish",
       "technicalConfidence": 67,
-      "lastClose": 3.8,
+      "lastClose": 3.87,
       "catalysts": [
         {
           "label": "Financial Results",
@@ -532,34 +524,132 @@
       "reason": "Fresh news and technical indicators agree."
     },
     {
-      "company": "UTI Asset Management Company Limited",
-      "symbol": "UTIAMC",
+      "company": "Belrise Industries Limited",
+      "symbol": "BELRISE",
       "exchange": "NSE",
-      "confirmedNewsCount": 2,
+      "confirmedNewsCount": 9,
       "gossipCount": 0,
       "horizon": "tomorrow",
-      "direction": "Negative watch",
-      "predictionScore": -4.8,
-      "confidence": 73,
+      "direction": "Positive watch",
+      "predictionScore": 4.0,
+      "confidence": 90,
       "riskLevel": "Standard",
-      "technicalSignal": "Bearish",
-      "technicalConfidence": 100,
-      "lastClose": 820.7,
+      "technicalSignal": "Bullish",
+      "technicalConfidence": 83,
+      "lastClose": 272.44,
       "catalysts": [
         {
-          "label": "Trading Window",
+          "label": "Over 62% Return In One Year: This Auto Component Stock Zooms 11%, Hits Fresh 52-Week High. Here's Why",
+          "type": "company news",
+          "verified": true
+        },
+        {
+          "label": "Reply to Clarification- Financial results",
           "type": "announcement",
           "verified": true
         },
         {
-          "label": "Copy of Newspaper Publication",
+          "label": "Reasons for Delayed/Non-submission of Financial Results",
           "type": "announcement",
           "verified": true
         }
       ],
       "risks": [],
-      "sources": [],
+      "sources": [
+        {
+          "label": "NDTV Business",
+          "url": "https://www.ndtvprofit.com/markets/over-62-percent-return-in-one-year-this-auto-component-stock-belrise-industries-share-price-today-zooms-11-percent-hit-fresh-52-week-high-heres-why-se-12492456#publisher=newsstand",
+          "verified": true
+        }
+      ],
       "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "Patanjali Foods Limited",
+      "symbol": "PATANJALI",
+      "exchange": "NSE",
+      "confirmedNewsCount": 11,
+      "gossipCount": 0,
+      "horizon": "tomorrow",
+      "direction": "Positive watch",
+      "predictionScore": 3.9,
+      "confidence": 90,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bearish",
+      "technicalConfidence": 100,
+      "lastClose": 305.45,
+      "catalysts": [
+        {
+          "label": "Patanjali Foods Hits 52-Week Low For Second Straight Session, Rs 965 Crore Buyback Now Faces A January 4 Reset",
+          "type": "corporate action",
+          "verified": true
+        },
+        {
+          "label": "Patanjali Foods Buyback Is 'Absolutely On', Cash Availability Not A Constraint, CEO Says",
+          "type": "corporate action",
+          "verified": true
+        },
+        {
+          "label": "Top stocks to watch today: Patanjali Foods, NSE, Kotak Mahindra shares in focus on Monday, Dec 21 | Full list here - Livemint",
+          "type": "company news",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [
+        {
+          "label": "NDTV Business",
+          "url": "https://www.ndtvprofit.com/markets/patanjali-foods-shares-fall-nearly-4-at-open-after-buyback-plan-reset-12492297#publisher=newsstand",
+          "verified": true
+        },
+        {
+          "label": "NDTV Business",
+          "url": "https://www.ndtvprofit.com/markets/patanjali-buyback-is-absolutely-on-cash-availability-not-a-constraint-ceo-says-12492509#publisher=newsstand",
+          "verified": true
+        },
+        {
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQcjI2ejVKMlBMNVgyXzdVTVJuakxfRjNlUW8yU1o4OEZNYUZEbmFjZkJadG9fZ0VDWW1TekUya083RnEyV0hWQm9RV0pscTlaczVXQ09WX3lDZExzSmdIZ0dsZGRvTzJzbU82X2diSXhwS1NjeGFjeVJmS0UwMkNoR2NPS2xmdWlIVmZTNFJ3NHJrSHNEWlR4Z2l2R1hRR2ctWUFiYXU4RGJkWlI4WGt4WDhSUmEtRnRxSUlmMlBxUkpUNHZXY1RTbHB4di1UYng1Q3VJZG5naWxfUXJmR3JSX09DWGRzOHJ4VXRabXFXQXhaOU1XOXl3aGxpVzJ3eG53ZnhrOGRMZGJ1d9IBjwJBVV95cUxNZ25mWGlzY0JiRHVRNVBHZVEya2NUWHo0aFl2djltT1hJU1RpSmhRSGQzV3NrVUVOQklUMG5wQjRNMF9FYlR0QlktR2ViNkZjMHVMYlJjTWhDcDRnTmdJak1QNUMwaktsXzVPMnVSN1VWdkZGbjhrOE4tWERMQ3lfR3YxQTh1Mm54d0l0Y3JFT2FvTkYzMnVoR0x0dmluSjNIWldVTkhwYmtJQW5DanVxc09Vc3VyN3ZuQUZsUTZhRDdJeTlUSVNfdFZNVFhPdDViMlVzamJvSDZISW1kLWFpa0FuUjBZYmozTmYxQnBXWXFsY1N1aDFPUk9LVDRpTjZIRGJObko3T3ZwcF8zcjA0?oc=5",
+          "verified": true
+        }
+      ],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "Hindustan Aeronautics Limited",
+      "symbol": "HAL",
+      "exchange": "NSE",
+      "confirmedNewsCount": 2,
+      "gossipCount": 0,
+      "horizon": "tomorrow",
+      "direction": "Positive watch",
+      "predictionScore": 8.2,
+      "confidence": 88,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bullish",
+      "technicalConfidence": 67,
+      "lastClose": 5827.0,
+      "catalysts": [
+        {
+          "label": "HAL Shares Hit Record High, But Five Brokerages See Up To 17% More Upside As Tejas Mk1A Deliveries Near",
+          "type": "contract",
+          "verified": true
+        },
+        {
+          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [
+        {
+          "label": "NDTV Business",
+          "url": "https://www.ndtvprofit.com/markets/hal-shares-hit-record-high-but-five-brokerages-see-up-to-17-more-upside-as-tejas-mk1a-deliveries-near-hindustan-aeronautics-share-price-today-defence--12492323#publisher=newsstand",
+          "verified": true
+        }
+      ],
+      "reason": "Fresh news and technical indicators agree."
     },
     {
       "company": "Bosch Limited",
@@ -569,12 +659,12 @@
       "gossipCount": 0,
       "horizon": "tomorrow",
       "direction": "Positive watch",
-      "predictionScore": 3.2,
-      "confidence": 67,
+      "predictionScore": 4.8,
+      "confidence": 87,
       "riskLevel": "Standard",
       "technicalSignal": "Bullish",
-      "technicalConfidence": 67,
-      "lastClose": 59100.0,
+      "technicalConfidence": 100,
+      "lastClose": 56805.0,
       "catalysts": [
         {
           "label": "Updates",
@@ -597,23 +687,33 @@
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
-      "company": "IDBI Bank Limited",
-      "symbol": "IDBI",
+      "company": "Vishal Mega Mart Limited",
+      "symbol": "VMM",
       "exchange": "NSE",
-      "confirmedNewsCount": 1,
+      "confirmedNewsCount": 3,
       "gossipCount": 0,
       "horizon": "tomorrow",
       "direction": "Negative watch",
       "predictionScore": -4.8,
-      "confidence": 66,
+      "confidence": 80,
       "riskLevel": "Standard",
       "technicalSignal": "Bearish",
       "technicalConfidence": 100,
-      "lastClose": 74.83,
+      "lastClose": 83.85,
       "catalysts": [
         {
-          "label": "PSU Disinvestment Hits 8-Year High At Rs 60,262 Crore; IDBI Bank Sale Emerges Marquee Deal",
+          "label": "Vishal Mega Mart Shares May Rally Up To 39%; Motilal Oswal Says Correction Overdone; Check Revised Target Price",
           "type": "company news",
+          "verified": true
+        },
+        {
+          "label": "Shareholders meeting",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
+          "type": "announcement",
           "verified": true
         }
       ],
@@ -621,10 +721,75 @@
       "sources": [
         {
           "label": "NDTV Business",
-          "url": "https://www.ndtvprofit.com/business/psu-disinvestment-hits-8-year-high-at-rs-60-262-crore-idbi-bank-sale-emerges-marquee-deal-12491536#publisher=newsstand",
+          "url": "https://www.ndtvprofit.com/markets/vishal-mega-mart-shares-may-rally-up-to-39-percent-motilal-oswal-says-correction-overdone-check-revised-target-price-12492404#publisher=newsstand",
           "verified": true
         }
       ],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "UTI Asset Management Company Limited",
+      "symbol": "UTIAMC",
+      "exchange": "NSE",
+      "confirmedNewsCount": 2,
+      "gossipCount": 0,
+      "horizon": "tomorrow",
+      "direction": "Negative watch",
+      "predictionScore": -4.8,
+      "confidence": 73,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bearish",
+      "technicalConfidence": 100,
+      "lastClose": 818.25,
+      "catalysts": [
+        {
+          "label": "Trading Window",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Copy of Newspaper Publication",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "Bharat Petroleum Corporation Limited",
+      "symbol": "BPCL",
+      "exchange": "NSE",
+      "confirmedNewsCount": 3,
+      "gossipCount": 0,
+      "horizon": "tomorrow",
+      "direction": "Negative watch",
+      "predictionScore": -4.0,
+      "confidence": 70,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bearish",
+      "technicalConfidence": 83,
+      "lastClose": 297.65,
+      "catalysts": [
+        {
+          "label": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Press Release",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Investor Presentation",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [],
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
@@ -640,7 +805,7 @@
       "riskLevel": "Standard",
       "technicalSignal": "Bearish",
       "technicalConfidence": 100,
-      "lastClose": 266.95,
+      "lastClose": 261.1,
       "catalysts": [
         {
           "label": "Financial Results/Other business matters",
@@ -665,7 +830,7 @@
       "riskLevel": "Standard",
       "technicalSignal": "Bearish",
       "technicalConfidence": 100,
-      "lastClose": 2385.8,
+      "lastClose": 2271.3,
       "catalysts": [
         {
           "label": "News Verification",
@@ -678,149 +843,33 @@
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
-      "company": "RITES Limited",
-      "symbol": "RITES",
+      "company": "Coforge Limited",
+      "symbol": "COFORGE",
       "exchange": "NSE",
-      "confirmedNewsCount": 5,
+      "confirmedNewsCount": 2,
       "gossipCount": 0,
       "horizon": "tomorrow",
       "direction": "Positive watch",
-      "predictionScore": 3.0,
-      "confidence": 56,
+      "predictionScore": 4.0,
+      "confidence": 63,
       "riskLevel": "Standard",
-      "technicalSignal": "Unavailable",
-      "technicalConfidence": null,
-      "lastClose": null,
+      "technicalSignal": "Bullish",
+      "technicalConfidence": 83,
+      "lastClose": 2292.0,
       "catalysts": [
-        {
-          "label": "Bagging/Receiving of orders/contracts",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Change in Management",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "Insolation Energy Limited",
-      "symbol": "INA",
-      "exchange": "NSE",
-      "confirmedNewsCount": 11,
-      "gossipCount": 0,
-      "horizon": "tomorrow",
-      "direction": "Neutral watch",
-      "predictionScore": 0.8,
-      "confidence": 55,
-      "riskLevel": "High",
-      "technicalSignal": "Unavailable",
-      "technicalConfidence": null,
-      "lastClose": null,
-      "catalysts": [
-        {
-          "label": "Copy of Newspaper Publication",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Updates",
-          "type": "announcement",
-          "verified": true
-        },
         {
           "label": "ESOP/ESOS/ESPS",
           "type": "announcement",
           "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "Onelife Capital Advisors Limited",
-      "symbol": "ONELIFECAP",
-      "exchange": "NSE",
-      "confirmedNewsCount": 9,
-      "gossipCount": 0,
-      "horizon": "tomorrow",
-      "direction": "Neutral watch",
-      "predictionScore": 0.8,
-      "confidence": 55,
-      "riskLevel": "High",
-      "technicalSignal": "Unavailable",
-      "technicalConfidence": null,
-      "lastClose": null,
-      "catalysts": [
-        {
-          "label": "Resignation of Director/KMP/SMP",
-          "type": "announcement",
-          "verified": true
         },
         {
-          "label": "Resignation of Director/KMP/SMP",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "General Updates",
+          "label": "Press Release",
           "type": "announcement",
           "verified": true
         }
       ],
       "risks": [],
       "sources": [],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "Patanjali Foods Limited",
-      "symbol": "PATANJALI",
-      "exchange": "NSE",
-      "confirmedNewsCount": 11,
-      "gossipCount": 0,
-      "horizon": "tomorrow",
-      "direction": "Neutral watch",
-      "predictionScore": -0.3,
-      "confidence": 55,
-      "riskLevel": "High",
-      "technicalSignal": "Bearish",
-      "technicalConfidence": 100,
-      "lastClose": 311.4,
-      "catalysts": [
-        {
-          "label": "Sensex Today Ends Flat | Nifty Below 25,700 | Patanjali Foods Down 5% - Equitymaster",
-          "type": "company news",
-          "verified": true
-        },
-        {
-          "label": "Buyback",
-          "type": "upcoming event",
-          "verified": true
-        },
-        {
-          "label": "Buyback",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [
-        {
-          "label": "Google News India Markets",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeDJYVWtzSWs2b20tamNUR1J0SktYWVRmY3pBelhTTTYzdmNaSEFtdE5kSVpDOWFNZmdpcUoweWxVR18ydVVqV0pRYzhhWUhNTG04dmFCcWowWl82MUFHV09SNHFfUE82SG9OcVV4aHgzUEtJWUpFckpBSmUwYW0tODlEV1hVbURlV3N3aWk4X1d1aFZfRERhaW1JZmk2TlY5LXVXNDR2cWxFQ0g3YjN2XzdkR0ZQZDJHWmpZTnZZeUpzdVdw?oc=5",
-          "verified": true
-        }
-      ],
       "reason": "Mixed news and technical evidence; monitor carefully."
     }
   ]
