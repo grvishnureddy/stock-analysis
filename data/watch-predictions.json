@@ -1,59 +1,55 @@
 {
-  "generatedAt": "2026-12-25T13:53:47+00:00",
+  "generatedAt": "2026-12-25T19:53:26+00:00",
   "method": "Heuristic ranking from recent verified news, downweighted social gossip, exchange events, and technical indicator agreement.",
   "disclaimer": "Research shortlist only. Predictions are not guaranteed and are not investment advice.",
   "today": [
     {
-      "company": "Carlsberg India Limited",
-      "symbol": "CARLINDIA",
+      "company": "Bank of India",
+      "symbol": "BANKINDIA",
       "exchange": "NSE",
-      "confirmedNewsCount": 16,
+      "confirmedNewsCount": 11,
       "gossipCount": 0,
       "horizon": "today",
-      "direction": "Positive watch",
-      "predictionScore": 4.4,
+      "direction": "Negative watch",
+      "predictionScore": -4.4,
       "confidence": 90,
-      "riskLevel": "Standard",
-      "technicalSignal": "Unavailable",
-      "technicalConfidence": null,
-      "lastClose": null,
+      "riskLevel": "Medium",
+      "technicalSignal": "Neutral",
+      "technicalConfidence": 17,
+      "lastClose": 162.2,
       "catalysts": [
         {
-          "label": "Carlsberg India Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
-          "type": "results",
-          "verified": true
-        },
-        {
-          "label": "Carlsberg India Lists At Rs 510 On BSE, Rs 509 On NSE. Three Brokerages See Up To 18% Upside, But One Target Is Just 1% Away - NDTV Profit",
-          "type": "results",
-          "verified": true
-        },
-        {
-          "label": "CARLSBERG INDIA LTD. Stock/Share price , NSE/BSE Forecast News and Live Quotes - Equitymaster",
+          "label": "Banking cyber attack: Bank of Maharashtra, Indian Bank, CSB, Bank of India; stocks to watch when market opens on Monday - Livemint",
           "type": "company news",
+          "verified": true
+        },
+        {
+          "label": "General Updates",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Trading Window",
+          "type": "announcement",
           "verified": true
         }
       ],
-      "risks": [],
+      "risks": [
+        {
+          "label": "Bank Of Maharashtra Cyber Fraud: Pune Police Question 30 People, Examine 60,000 Accounts",
+          "type": "risk",
+          "verified": true
+        }
+      ],
       "sources": [
         {
-          "label": "Google News India Markets",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5pd1VBQmlDZzQwLS1LczhsMEdoWU0zVTV3SUw2Zk9ld3plQmtIa2RxenFVZGFpeXJXTU9MVXBKNExLa0p6R2MwMDZKZ3ZzekhVWFZzMVQ3OVVELXZKSWtJeEo1YS1OMGtYQThXaWNvTkpEWVR1bGpfTmplZw?oc=5",
+          "label": "NDTV Business",
+          "url": "https://www.ndtvprofit.com/india/bank-of-maharashtra-cyber-fraud-pune-police-question-30-people-examine-60-000-accounts-12513057#publisher=newsstand",
           "verified": true
         },
         {
           "label": "Google News India Markets",
-          "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNdldpWWJZcXpUOFlWQVJKaGItSHBjbFB6Zm1yenJvT0FQSVdScnZocFNnbVc5dzNpa2FYa2t5blRaampGVmRET0pUMy1zS0NXRzBicFh3WmFWbkhOYW1rb2FqQ2dJN09XMDhBQkNpWDlOSjMxQkJrRzMzd3JGMXMtb2lYVmRtTzdjQjBYVGxZd1lpV3haMTNpTjdTUUd4MHBVOThuZEdXVVhZczdnZFNwUlBPNmpSR0hFYzNEb3dTZU84a2RtZjNWT3Z4d0x4VDg5cGdpaTZHZGRIU2J1Y1ZwTjRjVmdmVmNoNWE2Z0ZDcWdyNWVrOXNFSmNJUHFKS1FoRFd6cXpVMnFodmV6TUFBVXBjeUdMMXFEbEFldzVRa9IBpwJBVV95cUxQUnFoVUJ1WGttTm1sUFZsMWUxSUQwalVaeUl4bTkxLVJnOW12WFVENlFuY0hNOHNuQy0zeUFaR0pxeVIyM01oMEo0N1B3SzJPOEVEdUxhbkptaFd0TkN3bFE5ZU1IckpuMTBvdDJnZHY0blBBdGVneEU1eWRsOWRXMExuS0Q1emhxRzJyekVJVEs3TTUxdk5wdjN5RmpLWkhiZE1TcC1neDdTaDNFQXl2VlpEVU1PYktGckIzOGlpZTF5X0Zqbl9RSGdoeVVtTmxLa3p3eUxfaDhuY0VteUZDb0hkOWpaTlVVR2ZiSFQ4NnlqRHlOdEQxektLNy1RMkdvalp2LTRrRnpNLUpPem1xQUFhcEJseHl3T3g1UGMyOXVGdUJLYTJR?oc=5",
-          "verified": true
-        },
-        {
-          "label": "Google News India Markets",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaS1hb1V2NjI1T1RyT2FFbEZ6OTV0LVVXMWk3WVVLYjRfUmNJd0FyQTZuXzJGYmVwZ2NlZFBBT1RHa1daT1R4N0tvRFVvX0dMN0xIRVdnVkJJTGw5T0NCZHhROUdxc0ROeUwtdnlPT09Mc2tfcnFNM3FPS0RKNWlXMldYWm5JbUcyT3FQZV9SaHlPdk9PdUFpa3Zn?oc=5",
-          "verified": true
-        },
-        {
-          "label": "Google News India Markets",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONTV5QngzUl8zVE1rdXEzYkpjOXZRMC1jMnJ3MXpvd285V19fN0gxamZNZE9vX3lIZkM1ZDZ4NUVCVzZNajJmaE9CWlRZTm1XZms4SmJiRC1tVUQxSWt6OHE4RXFvQ1BrNklSSlJyNnQwaUtrdHhqZDZMRDR2ZTh3V2UtUUR1N2RvZUJR?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNZ002bmE0c1lSWUFlZXUtS0FYU2FtNEs5WmVmQ0loSHlNMk44d1dIS0ZrSFIxb3NCTVE2VWNRSm9OWDNJaVVKenZIMm5WTXpCT1otWXpObWljZTFqdnpoYUtEd0IwaVRZYmY4ZzJROU9SR3BJTzNXT25BX2tFOUZvbENTLXVDVm16QWFxYWpPM3IxZzhQWklwUDhoQ1BGSVM2SzhXZ3RFWktxby00Yjd0YjFqMlhoSzN5aXF5RE11RFQ3d2tpYXlmYl9kQkl3V2hpYUdCeVFuM2E2X1RWejBWWjBjMlZtUVJ3Y2o4bng3TUxBZVJmV2tKMW5mZHAxbC1HR29jcVprd2dOZ0JWTjFYVGpR0gGXAkFVX3lxTE9ZamY0cXN3bWpSSjYtWVlXWmFXQW92di1IcDNtVGhJUmUtQ0lDYVRCZWt5R25rWlBNOHpQd1prSGotYWoxUVdxUmc5allWNFBZRGlFU2RONF9rV2pRQTFHR2c2VTNHb3E4NmJkZHFrYWRCM0FwalZicDNjRll6NTFZNEVmNjZDdmtnWTdwMC1IYlppaDY1emRkVzZFTldBTlJOWklqbTVoWkpDTnhHZmNhdGdYeFBkSVZFVURFQl82S1c2Zk52SzRKd0YtVlZNMzB2WjRHYjZYdEtRVnJLSXFCdWtrOFN0UHRYdGI0djZId09uZF9QOEpkamUzYXc1cC1Ha0VxRlFyRVZjUjJuZzJpd0g3Z0VINA?oc=5",
           "verified": true
         }
       ],
@@ -136,6 +132,62 @@
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
+      "company": "Carlsberg India Limited",
+      "symbol": "CARLINDIA",
+      "exchange": "NSE",
+      "confirmedNewsCount": 14,
+      "gossipCount": 0,
+      "horizon": "today",
+      "direction": "Positive watch",
+      "predictionScore": 2.5,
+      "confidence": 90,
+      "riskLevel": "Standard",
+      "technicalSignal": "Unavailable",
+      "technicalConfidence": null,
+      "lastClose": null,
+      "catalysts": [
+        {
+          "label": "Carlsberg India Lists At Rs 510 On BSE, Rs 509 On NSE. Three Brokerages See Up To 18% Upside, But One Target Is Just 1% Away - NDTV Profit",
+          "type": "results",
+          "verified": true
+        },
+        {
+          "label": "CARLSBERG INDIA LTD. Stock/Share price , NSE/BSE Forecast News and Live Quotes - Equitymaster",
+          "type": "company news",
+          "verified": true
+        },
+        {
+          "label": "Carlsberg India holds 18.5% gain after volatile debut - Multibagg AI",
+          "type": "company news",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [
+        {
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNdldpWWJZcXpUOFlWQVJKaGItSHBjbFB6Zm1yenJvT0FQSVdScnZocFNnbVc5dzNpa2FYa2t5blRaampGVmRET0pUMy1zS0NXRzBicFh3WmFWbkhOYW1rb2FqQ2dJN09XMDhBQkNpWDlOSjMxQkJrRzMzd3JGMXMtb2lYVmRtTzdjQjBYVGxZd1lpV3haMTNpTjdTUUd4MHBVOThuZEdXVVhZczdnZFNwUlBPNmpSR0hFYzNEb3dTZU84a2RtZjNWT3Z4d0x4VDg5cGdpaTZHZGRIU2J1Y1ZwTjRjVmdmVmNoNWE2Z0ZDcWdyNWVrOXNFSmNJUHFKS1FoRFd6cXpVMnFodmV6TUFBVXBjeUdMMXFEbEFldzVRa9IBpwJBVV95cUxQUnFoVUJ1WGttTm1sUFZsMWUxSUQwalVaeUl4bTkxLVJnOW12WFVENlFuY0hNOHNuQy0zeUFaR0pxeVIyM01oMEo0N1B3SzJPOEVEdUxhbkptaFd0TkN3bFE5ZU1IckpuMTBvdDJnZHY0blBBdGVneEU1eWRsOWRXMExuS0Q1emhxRzJyekVJVEs3TTUxdk5wdjN5RmpLWkhiZE1TcC1neDdTaDNFQXl2VlpEVU1PYktGckIzOGlpZTF5X0Zqbl9RSGdoeVVtTmxLa3p3eUxfaDhuY0VteUZDb0hkOWpaTlVVR2ZiSFQ4NnlqRHlOdEQxektLNy1RMkdvalp2LTRrRnpNLUpPem1xQUFhcEJseHl3T3g1UGMyOXVGdUJLYTJR?oc=5",
+          "verified": true
+        },
+        {
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaS1hb1V2NjI1T1RyT2FFbEZ6OTV0LVVXMWk3WVVLYjRfUmNJd0FyQTZuXzJGYmVwZ2NlZFBBT1RHa1daT1R4N0tvRFVvX0dMN0xIRVdnVkJJTGw5T0NCZHhROUdxc0ROeUwtdnlPT09Mc2tfcnFNM3FPS0RKNWlXMldYWm5JbUcyT3FQZV9SaHlPdk9PdUFpa3Zn?oc=5",
+          "verified": true
+        },
+        {
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONTV5QngzUl8zVE1rdXEzYkpjOXZRMC1jMnJ3MXpvd285V19fN0gxamZNZE9vX3lIZkM1ZDZ4NUVCVzZNajJmaE9CWlRZTm1XZms4SmJiRC1tVUQxSWt6OHE4RXFvQ1BrNklSSlJyNnQwaUtrdHhqZDZMRDR2ZTh3V2UtUUR1N2RvZUJR?oc=5",
+          "verified": true
+        },
+        {
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQLWZMTW9VVzVFeUtFejBtQlZYZmp6alQzZFFmMk5veTBIOWNDNmxQd0dacnNjcGxjYXhrd1JIZDJ2OHU5Z3hJSjJNWDFFZjlXOEttUnUwUHFESHdPUkd2Rmo5WHJjMklEU1NPSVQ1MXRXd2xoeW9DaWNXSjFCOXJvNFcwUVFQUGFJTERNOWFWbUFuOWM4ZmlLQUx0RFp2bERjUnp3elpTMjdDZkFKdUIyT29nNGJ4WW40SDZ0VXdrTE9XdWs0UWZ2SNIBzgFBVV95cUxNb1hXX1oxVVNWTDJ6MTNUVWphczhQNzc5dTEwUHExazlYSXZ4bWlJMXl1X3NqQmEyTVE0V202RDdQUENlODJRc1RtaFNKcDlLMGZxRlN5ejV1QzQ2UlJNakl1M1ZjTFkyS3V4elE5MGQtaWtHVEVqSS0tcm1WTll5MnV0aEVvMGRqd1lnN0ZwZ0F3ek5VNjM5SWlTWml3Y084M3NkSnh6YlZTM2NLeERiQ0F3OWJKeHROWkhJSU5WcmlaaW5RQm9VLXFmSXFsZw?oc=5",
+          "verified": true
+        }
+      ],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
       "company": "Rail Vikas Nigam Limited",
       "symbol": "RVNL",
       "exchange": "NSE",
@@ -143,7 +195,7 @@
       "gossipCount": 0,
       "horizon": "today",
       "direction": "Positive watch",
-      "predictionScore": 2.6,
+      "predictionScore": 2.5,
       "confidence": 90,
       "riskLevel": "Standard",
       "technicalSignal": "Bearish",
@@ -245,47 +297,6 @@
       "risks": [],
       "sources": [],
       "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "Mankind Pharma Limited",
-      "symbol": "MANKIND",
-      "exchange": "NSE",
-      "confirmedNewsCount": 5,
-      "gossipCount": 0,
-      "horizon": "today",
-      "direction": "Positive watch",
-      "predictionScore": 4.2,
-      "confidence": 81,
-      "riskLevel": "Standard",
-      "technicalSignal": "Bullish",
-      "technicalConfidence": 67,
-      "lastClose": 2810.0,
-      "catalysts": [
-        {
-          "label": "Mankind Pharma Q3 Results: Date, Time, Dividend News, Earnings Call Schedule And More",
-          "type": "results",
-          "verified": true
-        },
-        {
-          "label": "Financial Results",
-          "type": "upcoming event",
-          "verified": true
-        },
-        {
-          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [
-        {
-          "label": "NDTV Business",
-          "url": "https://www.ndtvprofit.com/markets/mankind-pharma-q3-results-date-time-dividend-news-earnings-call-schedule-and-more-12512544#publisher=newsstand",
-          "verified": true
-        }
-      ],
-      "reason": "Fresh news and technical indicators agree."
     },
     {
       "company": "Sudarshan Chemical Industries Limited",
@@ -541,62 +552,6 @@
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
-      "company": "Carlsberg India Limited",
-      "symbol": "CARLINDIA",
-      "exchange": "NSE",
-      "confirmedNewsCount": 16,
-      "gossipCount": 0,
-      "horizon": "tomorrow",
-      "direction": "Positive watch",
-      "predictionScore": 4.4,
-      "confidence": 90,
-      "riskLevel": "Standard",
-      "technicalSignal": "Unavailable",
-      "technicalConfidence": null,
-      "lastClose": null,
-      "catalysts": [
-        {
-          "label": "Carlsberg India Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
-          "type": "results",
-          "verified": true
-        },
-        {
-          "label": "Carlsberg India Lists At Rs 510 On BSE, Rs 509 On NSE. Three Brokerages See Up To 18% Upside, But One Target Is Just 1% Away - NDTV Profit",
-          "type": "results",
-          "verified": true
-        },
-        {
-          "label": "CARLSBERG INDIA LTD. Stock/Share price , NSE/BSE Forecast News and Live Quotes - Equitymaster",
-          "type": "company news",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [
-        {
-          "label": "Google News India Markets",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5pd1VBQmlDZzQwLS1LczhsMEdoWU0zVTV3SUw2Zk9ld3plQmtIa2RxenFVZGFpeXJXTU9MVXBKNExLa0p6R2MwMDZKZ3ZzekhVWFZzMVQ3OVVELXZKSWtJeEo1YS1OMGtYQThXaWNvTkpEWVR1bGpfTmplZw?oc=5",
-          "verified": true
-        },
-        {
-          "label": "Google News India Markets",
-          "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNdldpWWJZcXpUOFlWQVJKaGItSHBjbFB6Zm1yenJvT0FQSVdScnZocFNnbVc5dzNpa2FYa2t5blRaampGVmRET0pUMy1zS0NXRzBicFh3WmFWbkhOYW1rb2FqQ2dJN09XMDhBQkNpWDlOSjMxQkJrRzMzd3JGMXMtb2lYVmRtTzdjQjBYVGxZd1lpV3haMTNpTjdTUUd4MHBVOThuZEdXVVhZczdnZFNwUlBPNmpSR0hFYzNEb3dTZU84a2RtZjNWT3Z4d0x4VDg5cGdpaTZHZGRIU2J1Y1ZwTjRjVmdmVmNoNWE2Z0ZDcWdyNWVrOXNFSmNJUHFKS1FoRFd6cXpVMnFodmV6TUFBVXBjeUdMMXFEbEFldzVRa9IBpwJBVV95cUxQUnFoVUJ1WGttTm1sUFZsMWUxSUQwalVaeUl4bTkxLVJnOW12WFVENlFuY0hNOHNuQy0zeUFaR0pxeVIyM01oMEo0N1B3SzJPOEVEdUxhbkptaFd0TkN3bFE5ZU1IckpuMTBvdDJnZHY0blBBdGVneEU1eWRsOWRXMExuS0Q1emhxRzJyekVJVEs3TTUxdk5wdjN5RmpLWkhiZE1TcC1neDdTaDNFQXl2VlpEVU1PYktGckIzOGlpZTF5X0Zqbl9RSGdoeVVtTmxLa3p3eUxfaDhuY0VteUZDb0hkOWpaTlVVR2ZiSFQ4NnlqRHlOdEQxektLNy1RMkdvalp2LTRrRnpNLUpPem1xQUFhcEJseHl3T3g1UGMyOXVGdUJLYTJR?oc=5",
-          "verified": true
-        },
-        {
-          "label": "Google News India Markets",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaS1hb1V2NjI1T1RyT2FFbEZ6OTV0LVVXMWk3WVVLYjRfUmNJd0FyQTZuXzJGYmVwZ2NlZFBBT1RHa1daT1R4N0tvRFVvX0dMN0xIRVdnVkJJTGw5T0NCZHhROUdxc0ROeUwtdnlPT09Mc2tfcnFNM3FPS0RKNWlXMldYWm5JbUcyT3FQZV9SaHlPdk9PdUFpa3Zn?oc=5",
-          "verified": true
-        },
-        {
-          "label": "Google News India Markets",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONTV5QngzUl8zVE1rdXEzYkpjOXZRMC1jMnJ3MXpvd285V19fN0gxamZNZE9vX3lIZkM1ZDZ4NUVCVzZNajJmaE9CWlRZTm1XZms4SmJiRC1tVUQxSWt6OHE4RXFvQ1BrNklSSlJyNnQwaUtrdHhqZDZMRDR2ZTh3V2UtUUR1N2RvZUJR?oc=5",
-          "verified": true
-        }
-      ],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
       "company": "BF Utilities Limited",
       "symbol": "BFUTILITIE",
       "exchange": "NSE",
@@ -629,6 +584,114 @@
       ],
       "risks": [],
       "sources": [],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "Bank of India",
+      "symbol": "BANKINDIA",
+      "exchange": "NSE",
+      "confirmedNewsCount": 11,
+      "gossipCount": 0,
+      "horizon": "tomorrow",
+      "direction": "Negative watch",
+      "predictionScore": -4.1,
+      "confidence": 90,
+      "riskLevel": "Medium",
+      "technicalSignal": "Neutral",
+      "technicalConfidence": 17,
+      "lastClose": 162.2,
+      "catalysts": [
+        {
+          "label": "Banking cyber attack: Bank of Maharashtra, Indian Bank, CSB, Bank of India; stocks to watch when market opens on Monday - Livemint",
+          "type": "company news",
+          "verified": true
+        },
+        {
+          "label": "General Updates",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Trading Window",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [
+        {
+          "label": "Bank Of Maharashtra Cyber Fraud: Pune Police Question 30 People, Examine 60,000 Accounts",
+          "type": "risk",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "NDTV Business",
+          "url": "https://www.ndtvprofit.com/india/bank-of-maharashtra-cyber-fraud-pune-police-question-30-people-examine-60-000-accounts-12513057#publisher=newsstand",
+          "verified": true
+        },
+        {
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNZ002bmE0c1lSWUFlZXUtS0FYU2FtNEs5WmVmQ0loSHlNMk44d1dIS0ZrSFIxb3NCTVE2VWNRSm9OWDNJaVVKenZIMm5WTXpCT1otWXpObWljZTFqdnpoYUtEd0IwaVRZYmY4ZzJROU9SR3BJTzNXT25BX2tFOUZvbENTLXVDVm16QWFxYWpPM3IxZzhQWklwUDhoQ1BGSVM2SzhXZ3RFWktxby00Yjd0YjFqMlhoSzN5aXF5RE11RFQ3d2tpYXlmYl9kQkl3V2hpYUdCeVFuM2E2X1RWejBWWjBjMlZtUVJ3Y2o4bng3TUxBZVJmV2tKMW5mZHAxbC1HR29jcVprd2dOZ0JWTjFYVGpR0gGXAkFVX3lxTE9ZamY0cXN3bWpSSjYtWVlXWmFXQW92di1IcDNtVGhJUmUtQ0lDYVRCZWt5R25rWlBNOHpQd1prSGotYWoxUVdxUmc5allWNFBZRGlFU2RONF9rV2pRQTFHR2c2VTNHb3E4NmJkZHFrYWRCM0FwalZicDNjRll6NTFZNEVmNjZDdmtnWTdwMC1IYlppaDY1emRkVzZFTldBTlJOWklqbTVoWkpDTnhHZmNhdGdYeFBkSVZFVURFQl82S1c2Zk52SzRKd0YtVlZNMzB2WjRHYjZYdEtRVnJLSXFCdWtrOFN0UHRYdGI0djZId09uZF9QOEpkamUzYXc1cC1Ha0VxRlFyRVZjUjJuZzJpd0g3Z0VINA?oc=5",
+          "verified": true
+        }
+      ],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "Carlsberg India Limited",
+      "symbol": "CARLINDIA",
+      "exchange": "NSE",
+      "confirmedNewsCount": 14,
+      "gossipCount": 0,
+      "horizon": "tomorrow",
+      "direction": "Positive watch",
+      "predictionScore": 2.5,
+      "confidence": 90,
+      "riskLevel": "Standard",
+      "technicalSignal": "Unavailable",
+      "technicalConfidence": null,
+      "lastClose": null,
+      "catalysts": [
+        {
+          "label": "Carlsberg India Lists At Rs 510 On BSE, Rs 509 On NSE. Three Brokerages See Up To 18% Upside, But One Target Is Just 1% Away - NDTV Profit",
+          "type": "results",
+          "verified": true
+        },
+        {
+          "label": "CARLSBERG INDIA LTD. Stock/Share price , NSE/BSE Forecast News and Live Quotes - Equitymaster",
+          "type": "company news",
+          "verified": true
+        },
+        {
+          "label": "Carlsberg India holds 18.5% gain after volatile debut - Multibagg AI",
+          "type": "company news",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [
+        {
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNdldpWWJZcXpUOFlWQVJKaGItSHBjbFB6Zm1yenJvT0FQSVdScnZocFNnbVc5dzNpa2FYa2t5blRaampGVmRET0pUMy1zS0NXRzBicFh3WmFWbkhOYW1rb2FqQ2dJN09XMDhBQkNpWDlOSjMxQkJrRzMzd3JGMXMtb2lYVmRtTzdjQjBYVGxZd1lpV3haMTNpTjdTUUd4MHBVOThuZEdXVVhZczdnZFNwUlBPNmpSR0hFYzNEb3dTZU84a2RtZjNWT3Z4d0x4VDg5cGdpaTZHZGRIU2J1Y1ZwTjRjVmdmVmNoNWE2Z0ZDcWdyNWVrOXNFSmNJUHFKS1FoRFd6cXpVMnFodmV6TUFBVXBjeUdMMXFEbEFldzVRa9IBpwJBVV95cUxQUnFoVUJ1WGttTm1sUFZsMWUxSUQwalVaeUl4bTkxLVJnOW12WFVENlFuY0hNOHNuQy0zeUFaR0pxeVIyM01oMEo0N1B3SzJPOEVEdUxhbkptaFd0TkN3bFE5ZU1IckpuMTBvdDJnZHY0blBBdGVneEU1eWRsOWRXMExuS0Q1emhxRzJyekVJVEs3TTUxdk5wdjN5RmpLWkhiZE1TcC1neDdTaDNFQXl2VlpEVU1PYktGckIzOGlpZTF5X0Zqbl9RSGdoeVVtTmxLa3p3eUxfaDhuY0VteUZDb0hkOWpaTlVVR2ZiSFQ4NnlqRHlOdEQxektLNy1RMkdvalp2LTRrRnpNLUpPem1xQUFhcEJseHl3T3g1UGMyOXVGdUJLYTJR?oc=5",
+          "verified": true
+        },
+        {
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaS1hb1V2NjI1T1RyT2FFbEZ6OTV0LVVXMWk3WVVLYjRfUmNJd0FyQTZuXzJGYmVwZ2NlZFBBT1RHa1daT1R4N0tvRFVvX0dMN0xIRVdnVkJJTGw5T0NCZHhROUdxc0ROeUwtdnlPT09Mc2tfcnFNM3FPS0RKNWlXMldYWm5JbUcyT3FQZV9SaHlPdk9PdUFpa3Zn?oc=5",
+          "verified": true
+        },
+        {
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONTV5QngzUl8zVE1rdXEzYkpjOXZRMC1jMnJ3MXpvd285V19fN0gxamZNZE9vX3lIZkM1ZDZ4NUVCVzZNajJmaE9CWlRZTm1XZms4SmJiRC1tVUQxSWt6OHE4RXFvQ1BrNklSSlJyNnQwaUtrdHhqZDZMRDR2ZTh3V2UtUUR1N2RvZUJR?oc=5",
+          "verified": true
+        },
+        {
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQLWZMTW9VVzVFeUtFejBtQlZYZmp6alQzZFFmMk5veTBIOWNDNmxQd0dacnNjcGxjYXhrd1JIZDJ2OHU5Z3hJSjJNWDFFZjlXOEttUnUwUHFESHdPUkd2Rmo5WHJjMklEU1NPSVQ1MXRXd2xoeW9DaWNXSjFCOXJvNFcwUVFQUGFJTERNOWFWbUFuOWM4ZmlLQUx0RFp2bERjUnp3elpTMjdDZkFKdUIyT29nNGJ4WW40SDZ0VXdrTE9XdWs0UWZ2SNIBzgFBVV95cUxNb1hXX1oxVVNWTDJ6MTNUVWphczhQNzc5dTEwUHExazlYSXZ4bWlJMXl1X3NqQmEyTVE0V202RDdQUENlODJRc1RtaFNKcDlLMGZxRlN5ejV1QzQ2UlJNakl1M1ZjTFkyS3V4elE5MGQtaWtHVEVqSS0tcm1WTll5MnV0aEVvMGRqd1lnN0ZwZ0F3ek5VNjM5SWlTWml3Y084M3NkSnh6YlZTM2NLeERiQ0F3OWJKeHROWkhJSU5WcmlaaW5RQm9VLXFmSXFsZw?oc=5",
+          "verified": true
+        }
+      ],
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
@@ -665,47 +728,6 @@
       "risks": [],
       "sources": [],
       "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "Mankind Pharma Limited",
-      "symbol": "MANKIND",
-      "exchange": "NSE",
-      "confirmedNewsCount": 5,
-      "gossipCount": 0,
-      "horizon": "tomorrow",
-      "direction": "Positive watch",
-      "predictionScore": 5.2,
-      "confidence": 88,
-      "riskLevel": "Standard",
-      "technicalSignal": "Bullish",
-      "technicalConfidence": 67,
-      "lastClose": 2810.0,
-      "catalysts": [
-        {
-          "label": "Mankind Pharma Q3 Results: Date, Time, Dividend News, Earnings Call Schedule And More",
-          "type": "results",
-          "verified": true
-        },
-        {
-          "label": "Financial Results",
-          "type": "upcoming event",
-          "verified": true
-        },
-        {
-          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [
-        {
-          "label": "NDTV Business",
-          "url": "https://www.ndtvprofit.com/markets/mankind-pharma-q3-results-date-time-dividend-news-earnings-call-schedule-and-more-12512544#publisher=newsstand",
-          "verified": true
-        }
-      ],
-      "reason": "Fresh news and technical indicators agree."
     },
     {
       "company": "BASF India Limited",
