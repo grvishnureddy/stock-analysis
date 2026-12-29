@@ -221,18 +221,21 @@ def fetch_intraday_history(symbol: str, exchange: str) -> list[dict[str, object]
 
 
 def fetch_company_fundamentals(company: str, symbol: str, exchange: str) -> dict[str, object]:
-    if exchange != "NSE":
-        return {"company": company, "symbol": symbol, "exchange": exchange, "error": "Only NSE fundamentals are currently supported"}
+    if exchange not in ("NSE", "BSE"):
+        return {"company": company, "symbol": symbol, "exchange": exchange, "error": "Unsupported exchange"}
     errors, history, shareholding, valuation, candles, price_history, intraday_history = [], [], [], {}, [], [], []
     executor = ThreadPoolExecutor(max_workers=6)
     futures = {
-        "Financial history": executor.submit(fetch_financial_history, symbol),
-        "Shareholding": executor.submit(fetch_shareholding, symbol),
-        "Valuation": executor.submit(lambda: fetch_valuation(symbol, common.nse_opener())),
-        "Delayed price": executor.submit(stock_analysis.fetch_candles, symbol, "NSE"),
         "Five-year price history": executor.submit(fetch_price_history, symbol, exchange),
         "Intraday price history": executor.submit(fetch_intraday_history, symbol, exchange),
     }
+    if exchange == "NSE":
+        futures.update({
+            "Financial history": executor.submit(fetch_financial_history, symbol),
+            "Shareholding": executor.submit(fetch_shareholding, symbol),
+            "Valuation": executor.submit(lambda: fetch_valuation(symbol, common.nse_opener())),
+            "Delayed price": executor.submit(stock_analysis.fetch_candles, symbol, "NSE"),
+        })
     done, pending = wait(futures.values(), timeout=22)
     executor.shutdown(wait=False, cancel_futures=True)
     for label, future in futures.items():
@@ -255,7 +258,9 @@ def fetch_company_fundamentals(company: str, symbol: str, exchange: str) -> dict
                 candles = value
         except Exception as error:
             errors.append(f"{label}: {error}")
-    if not valuation:
+    if exchange == "BSE":
+        valuation = {"lastPrice": price_history[-1]["close"] if price_history else None, "priceSource": "Yahoo delayed close"}
+    elif not valuation:
         price = candles[-1]["close"] if candles else None
         issued = history[-1].get("issuedShares") if history else None
         market_cap = round(float(price) * float(issued) / 10_000_000, 2) if price and issued else None

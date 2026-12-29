@@ -19,7 +19,7 @@ const results = [{ ...oldIssuer, date: "2026-12-18", quarter: "Q3 FY27", status:
 
 const source = readFileSync(path.join(root, "app.js"), "utf8");
 const html = readFileSync(path.join(root, "index.html"), "utf8");
-assert.match(html, /<script src="app\.js\?v=20261208-nse-ticker-rename"><\/script>/);
+assert.match(html, /<script src="app\.js\?v=mobile-charts-2"><\/script>/);
 const mainIds = new Set([...html.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]));
 
 function startApp(storage, initialUrl) {
@@ -79,6 +79,18 @@ async function main() {
     const app = startApp(storage, oldLink);
     const { ready, element, location, quotes, run } = app;
     await ready;
+    run(`stockAnalysisItems = [{ exchange: "NSE", symbol: "BAJAJNIV",
+      chart: Array.from({length: 24}, (_, i) => ({
+        date: new Date(Date.UTC(2025, 0, i + 1)).toISOString().slice(0,10), close: 100+i, volume: i*100
+      })) }]; renderCompanyPriceHistory();`);
+    assert.match(element("companyIndicators").innerHTML, /RSI .*100.0/);
+    assert.match(element("companyIndicators").innerHTML, /2,300 shares/);
+    assert.match(element("companyPriceHistorySummary").textContent, /3M .*24 prices/);
+    run('companyChartRange = "1D"; renderCompanyPriceHistory()');
+    assert.equal(element("companyIndicators").innerHTML, "");
+    run('companyChartRange = "3M"; stockAnalysisItems[0].exchange = "BSE"; renderCompanyPriceHistory()');
+    assert.equal(element("companyIndicators").innerHTML, "");
+    run("stockAnalysisItems = []");
     assert.equal(location.hash, "#company=NSE:BAJAJNIV");
     assert.equal(element("companyPageName").textContent, "Bajaj Nivesh Limited");
     assert.equal(element("companyWatchButton").textContent, "Remove from watchlist");

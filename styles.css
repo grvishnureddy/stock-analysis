@@ -162,3 +162,45 @@ dialog { width: min(520px, calc(100vw - 30px)); border: 0; border-radius: 15px; 
   .tax-result > strong { font-size: 34px; }
   .toast { width: calc(100vw - 24px); bottom: calc(16px + env(safe-area-inset-bottom)); text-align: center; }
 }
+#googleLogin:not([hidden]) { display: flex; justify-content: center; margin-top: 1rem; }
+
+.stock-outlook { margin: 14px 0; padding: 14px; border: 1px solid var(--line); border-radius: 10px; background: rgba(50, 145, 148, .06); }
+.stock-outlook p { font-size: 14px; line-height: 1.5; margin: 5px 0 10px; }
+.stock-outlook small { display: block; line-height: 1.5; margin: 6px 0; }
+.outlook-row { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 6px; padding: 5px 0; font-size: 14px; font-variant-numeric: tabular-nums; }
+
+.indicator-strip { padding: 4px 6.55% 14px; border-top: 1px solid var(--line); }
+#stockIndicators .indicator-strip { padding-inline: 5.33%; }
+.indicator-strip div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; margin: 12px 0; font-size: 13px; }
+.indicator-strip svg { display: block; width: 100%; height: 84px; overflow: visible; }
+.indicator-strip svg:last-child { height: 62px; }
+.company-native-chart .company-history-chart { height: auto; }
+
+@media (max-width: 650px) {
+  .company-page, .stock-chart-detail, .analysis-card { min-width: 0; overflow-wrap: anywhere; }
+  .company-chart-heading, .stock-chart-detail .detail-section-heading { flex-direction: column; align-items: stretch; }
+  .company-chart-toolbar { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; padding-inline: 10px; }
+  .company-chart-toolbar button { min-width: 0; min-height: 44px; padding: 0; font-size: 13px; }
+  .stock-price-chart { height: auto; }
+  .company-history-chart .chart-label, .stock-price-chart .chart-label { font-size: 13px; }
+  .indicator-strip, #stockIndicators .indicator-strip { padding-inline: 17.22%; }
+  .indicator-strip div { margin-inline: -18%; }
+  .indicator-strip div { font-size: 12px; }
+  .company-chart-meta { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .company-chart-meta strong { grid-column: 1 / -1; }
+  .paper-trade-form, .stock-analysis-grid { grid-template-columns: minmax(0, 1fr); }
+  .paper-trade-form input { width: 100%; min-height: 44px; font-size: 16px; }
+  .stock-chart-detail .dialog-heading { position: sticky; top: -1px; background: white; z-index: 2; padding-block: 8px; }
+  #closeStockChartDialog { flex: 0 0 44px; height: 44px; }
+  .chart-links { flex-wrap: wrap; }
+}
+@media (max-width: 380px) {
+  .company-chart-toolbar { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .company-chart-meta { grid-template-columns: 1fr; }
+}
+
+@media (min-width: 651px) {
+  .toolbar { flex-wrap: wrap; gap: 12px; }
+  .toolbar .tabs { max-width: 100%; flex-wrap: wrap; }
+  #stocksView .dashboard-news-heading { flex-wrap: wrap; gap: 12px; }
+}

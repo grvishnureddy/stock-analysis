@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="theme-color" content="#081c15">
   <title>StockScope India - Company Intelligence</title>
-  <link rel="stylesheet" href="styles.css?v=20260615-native-chart-v1">
+  <link rel="stylesheet" href="styles.css?v=mobile-charts-2">
 </head>
 <body>
   <section id="loginView" class="login-shell">
@@ -17,6 +17,7 @@
         <p id="loginError" class="login-error" hidden></p>
         <button class="button primary" type="submit">Sign in securely</button>
       </form>
+      <div id="googleLogin" hidden></div>
       <div class="login-security"><span>PBKDF2 password hashing</span><span>HttpOnly sessions</span><span>SQLite audit trail</span></div>
     </div>
   </section>
@@ -159,7 +160,7 @@
     </section>
 
     <section id="stocksView" class="dashboard-shell" hidden>
-      <div class="dashboard-news-heading"><div><p class="eyebrow">DAILY TECHNICAL ANALYSIS</p><h2>Stock signals</h2><p id="stockAnalysisSummary">Indicator-based analysis, not guaranteed predictions</p></div><div class="filters"><select id="stockSignalFilter"><option value="">All signals</option><option value="Bullish">Bullish</option><option value="Neutral">Neutral</option><option value="Bearish">Bearish</option></select><button class="button primary" id="updateStockAnalysisButton">Update analysis now</button></div></div>
+      <div class="dashboard-news-heading"><div><p class="eyebrow">DAILY TECHNICAL ANALYSIS</p><h2>Stock signals</h2><p id="stockAnalysisSummary">Indicator-based analysis, not guaranteed predictions</p></div><div class="filters"><select id="outlookFilter" aria-label="Price outlook"><option value="">All price outlooks</option><option>Research candidate</option><option>Monitor</option><option>Elevated risk</option><option>Review downside</option><option value="missing">Insufficient price evidence</option></select><select id="stockSignalFilter"><option value="">All signals</option><option value="Bullish">Bullish</option><option value="Neutral">Neutral</option><option value="Bearish">Bearish</option></select><button class="button primary" id="updateStockAnalysisButton">Update analysis now</button></div></div>
       <section id="stockAnalysisCards" class="stock-analysis-grid"></section>
       <section class="panel practice-portfolio-panel"><div class="panel-heading"><div><h2>Practice portfolio</h2><p id="practicePortfolioSummary">Simulated trades only</p></div><button class="button primary" id="refreshPracticePricesButton">Refresh practice prices</button></div><div id="practicePositions"></div></section>
       <section class="panel practice-history-panel"><div class="panel-heading"><div><h2>Completed practice trades</h2><p>Realized simulated profit and loss</p></div></div><div id="practiceHistory"></div></section>
@@ -349,9 +350,9 @@
       <section class="panel company-price-history-panel">
         <div class="panel-heading company-chart-heading"><div><h2>Interactive stock price chart</h2><p id="companyPriceHistorySummary">Loading price history</p></div><button class="button ghost" id="refreshCompanyChartButton">Refresh chart</button></div>
         <div class="company-chart-toolbar" id="companyChartRanges" aria-label="Chart time range">
-          <button class="active" data-chart-range="1D">1D</button><button data-chart-range="1W">1W</button><button data-chart-range="1M">1M</button><button data-chart-range="3M">3M</button><button data-chart-range="1Y">1Y</button><button data-chart-range="3Y">3Y</button><button data-chart-range="5Y">5Y</button>
+          <button data-chart-range="1D">1D</button><button data-chart-range="1W">1W</button><button data-chart-range="1M">1M</button><button class="active" data-chart-range="3M">3M</button><button data-chart-range="1Y">1Y</button><button data-chart-range="3Y">3Y</button><button data-chart-range="5Y">5Y</button>
         </div>
-        <div class="company-native-chart"><svg id="companyPriceHistoryChart" class="company-history-chart" viewBox="0 0 1100 420" role="img" aria-label="Interactive company stock price graph"></svg><div class="company-chart-meta" id="companyChartMeta"></div><p class="company-chart-note">Prices may be delayed and are not adjusted here for every corporate action. Use exchange filings to verify material changes.</p></div>
+        <div class="company-native-chart"><svg id="companyPriceHistoryChart" class="company-history-chart" viewBox="0 0 1100 420" role="img" aria-label="Interactive company stock price graph"></svg><div id="companyIndicators"></div><div class="company-chart-meta" id="companyChartMeta"></div><p class="company-chart-note">Prices may be delayed and are not adjusted here for every corporate action. Use exchange filings to verify material changes.</p></div>
       </section>
       <section class="company-fundamentals-grid">
         <article class="panel">
@@ -372,10 +373,11 @@
         <article class="panel research-panel"><div class="panel-heading"><div><h2>Research signals</h2><p>Keyword-based filing classification, not investment advice</p></div></div><div id="companySignals" class="signal-summary"></div></article>
       </section>
       <section class="panel event-suggestion-panel">
-        <div class="panel-heading"><div><h2>Event-based trade suggestion</h2><p id="eventSuggestionSummary">Waiting for company events and analyzed news</p></div></div>
+        <div class="panel-heading"><div><h2>Investment outlook</h2><p id="eventSuggestionSummary">Waiting for company events and analyzed news</p></div></div>
+        <div id="companyOutlook"></div>
         <div id="eventSuggestionScore" class="event-suggestion-score"></div>
         <div id="eventSuggestionEvidence" class="event-suggestion-evidence"></div>
-        <p class="analysis-disclaimer">Heuristic event signal only. Confirm price trend, valuation, filings, and risk before making a trade.</p>
+        <p class="analysis-disclaimer">The event score reflects news and quarterly profit changes. The outlook also considers price history when available. Confirm price trend, valuation, filings, and risk before making a trade.</p>
       </section>
       <section class="panel company-analyzer-panel">
         <div class="panel-heading"><div><h2>Six-month news analyzer</h2><p id="companyAnalyzerSummary">Searches for at least 10 related stories</p></div><div class="filters"><select id="companyAnalyzerFilter"><option value="">All categories</option><option value="contract">Contracts & orders</option><option value="positive">Potential positive</option><option value="risk">Potential risk</option><option value="result">Results</option><option value="neutral">Other news</option></select><button class="button ghost" id="refreshCompanyAnalyzerButton">Analyze 6 months</button></div></div>
@@ -442,13 +444,13 @@
   <dialog id="stockChartDialog" class="stock-chart-dialog">
     <div class="stock-chart-detail">
       <div class="dialog-heading"><div><p class="eyebrow">PAPER TRADE & CHART</p><h2 id="stockChartName"></h2><p id="stockChartMeta" class="dialog-copy"></p></div><button class="icon-button" id="closeStockChartDialog" aria-label="Close">×</button></div>
-      <section class="chart-panel"><svg id="stockPriceChart" class="stock-price-chart" viewBox="0 0 900 300" role="img" aria-label="Daily closing price graph"></svg><div class="chart-links"><a id="nseChartLink" class="button ghost" target="_blank" rel="noopener">NSE chart</a><a id="yahooChartLink" class="button ghost" target="_blank" rel="noopener">Yahoo chart</a></div></section>
+      <section class="chart-panel"><svg id="stockPriceChart" class="stock-price-chart" viewBox="0 0 900 300" role="img" aria-label="Daily closing price graph"></svg><div id="stockIndicators"></div><div class="chart-links"><a id="nseChartLink" class="button ghost" target="_blank" rel="noopener">NSE chart</a><a id="yahooChartLink" class="button ghost" target="_blank" rel="noopener">Yahoo chart</a></div></section>
       <section class="paper-trade-panel"><div class="detail-section-heading"><div><h3>Practice buy</h3><p>Buy now, wait, refresh the price, then sell later.</p></div><button class="button primary" id="practiceBuyButton">Buy for practice</button></div><div class="paper-trade-form"><label>Investment amount (₹)<input id="paperInvestment" type="number" min="0" step="100" value="100000"></label><label>Entry price (₹)<input id="paperEntry" type="number" min="0" step="0.01"></label><label>Sample exit price (₹)<input id="paperExit" type="number" min="0" step="0.01"></label></div><div id="paperTradeResults" class="paper-results"></div></section>
     </div>
   </dialog>
 
   <input id="fileInput" type="file" accept=".csv,text/csv" hidden>
   <div id="toast" class="toast" role="status"></div>
-  <script src="app.js?v=20261208-nse-ticker-rename"></script>
+  <script src="app.js?v=mobile-charts-2"></script>
 </body>
 </html>

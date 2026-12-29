@@ -114,6 +114,15 @@ def authenticate(username: str, password: str) -> dict | None:
     return {"id": user["id"], "username": user["username"], "role": user["role"]}
 
 
+def active_user(username: str) -> dict | None:
+    with closing(connect()) as db:
+        row = db.execute(
+            "SELECT id, username, role FROM users WHERE username = ? AND active = 1",
+            (username,),
+        ).fetchone()
+    return dict(row) if row else None
+
+
 def create_session(user_id: int, remote_address: str, hours: int = 12) -> str:
     token = secrets.token_urlsafe(32)
     now = datetime.now(timezone.utc)

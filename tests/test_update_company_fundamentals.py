@@ -3,6 +3,7 @@ import json
 import sys
 import tempfile
 import unittest
+from unittest.mock import patch
 from pathlib import Path
 
 
@@ -15,6 +16,18 @@ SPEC.loader.exec_module(MODULE)
 
 
 class UpdateCompanyFundamentalsTests(unittest.TestCase):
+    def test_bse_charts_without_nse_filings(self):
+        daily = [{"date": "2025-01-02", "close": 120}]
+        intraday = [{"timestamp": "2025-01-02T09:00", "close": 119}]
+        with patch.object(MODULE, "fetch_price_history", return_value=daily) as prices, \
+             patch.object(MODULE, "fetch_intraday_history", return_value=intraday), \
+             patch.object(MODULE, "fetch_financial_history") as filings:
+            result = MODULE.fetch_company_fundamentals("Example", "EXAMPLE", "BSE")
+        prices.assert_called_once_with("EXAMPLE", "BSE")
+        filings.assert_not_called()
+        self.assertEqual(result["priceHistory"], daily)
+        self.assertEqual(result["intradayHistory"], intraday)
+
     def test_local_name_removes_xml_namespace(self):
         self.assertEqual(MODULE.local_name("{example}ProfitLossForPeriod"), "ProfitLossForPeriod")
 

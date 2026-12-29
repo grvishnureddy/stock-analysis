@@ -58,7 +58,7 @@ let activeAnalysis = null;
 let companyNewsAnalysis = null;
 let companyFundamentals = null;
 let companyFundamentalsRequest = 0;
-let companyChartRange = "1D";
+let companyChartRange = "3M";
 
 const $ = (id) => document.getElementById(id);
 const today = new Date();
@@ -306,11 +306,76 @@ function renderMarketNews() {
   $("latestMarketNews").innerHTML = latest.slice(0, 100).map(item => `<article class="market-news-item"><div><span class="signal-tag ${item.matchedCompany ? "positive" : item.platform === "social" ? "positive" : "neutral"}">${escapeHtml(item.matchedCompany ? item.impact : item.platform)}</span><p class="market-news-meta">${escapeHtml(item.matchedCompany ? `${item.matchedCompany.symbol} · ${item.source}` : item.source)}</p></div><div><h3>${escapeHtml(item.title)}</h3><p>${escapeHtml(item.summary || "")}</p><span class="market-news-meta">${new Date(item.publishedAt).toLocaleString("en-IN", { dateStyle: "medium", timeStyle: "short" })} · priority ${item.stockPriority || 0} · trend ${item.trendScore}</span></div><div>${item.matchedCompany ? `<button class="text-button" data-market-symbol="${escapeHtml(item.matchedCompany.symbol)}" data-market-exchange="${escapeHtml(item.matchedCompany.exchange)}">View company</button>` : ""}<a href="${escapeHtml(safeUrl(item.url))}" target="_blank" rel="noopener">Open source</a></div></article>`).join("");
 }
 
+// Work backwards so the last period ends on the latest available close.
+function stockOutlook(item, eventScore = 0, now = Date.now()) {
+  const chart = item?.chart;
+  if (!Array.isArray(chart) || chart.length < 41) {
+    return { reason: "Need at least 41 daily closes for eight separate five-session periods." };
+  }
+  const last = chart.at(-1);
+  const age = now - Date.parse(last.date);
+  if (!Number.isFinite(age) || age < -86400000 || age > 7 * 86400000 ||
+      last.date !== item.asOf || last.close !== item.close) {
+    return { reason: "Refresh the daily analysis to confirm the latest price and date." };
+  }
+  const returns = [];
+  for (let i = chart.length - 1; i >= 0; i--) {
+    const row = chart[i];
+    const gap = i && Date.parse(row.date) - Date.parse(chart[i - 1].date);
+    if (!Number.isFinite(row.close) || row.close <= 0 ||
+        (i && (!(gap > 0 && gap <= 7 * 86400000) || Math.abs(row.close / chart[i - 1].close - 1) > 0.3))) {
+      return { reason: "Check missing prices, large jumps or corporate actions before comparing returns." };
+    }
+    if (i >= 5 && (chart.length - 1 - i) % 5 === 0) {
+      returns.push(100 * (row.close - chart[i - 5].close) / chart[i - 5].close);
+    }
+  }
+  returns.sort((a, b) => a - b);
+  const count = returns.length;
+  const wins = returns.filter(value => value > 0).length;
+  const median = (returns[Math.floor((count - 1) / 2)] + returns[Math.floor(count / 2)]) / 2;
+  const worst = returns[0];
+  let action = "Monitor";
+  let reason = "Wait for a bullish trend and a majority of positive periods.";
+  if (eventScore <= -6 || item.signal === "Bearish") {
+    action = "Review downside";
+    reason = eventScore <= -6 ? "Negative company events warrant a filings review." : "The price trend is bearish.";
+  } else if (worst <= -10) {
+    action = "Elevated risk";
+    reason = "At least one five-session loss reached 10%. Review position size.";
+  } else if (item.signal === "Bullish" && wins > count / 2) {
+    action = "Research candidate";
+    reason = "Bullish indicators and more gains than losses. Check valuation and recent filings.";
+  }
+  return { wins, count, median, worst, action, reason };
+}
+
+function outlookPanel(item, eventScore) {
+  const result = stockOutlook(item, eventScore);
+  if (!result.count) return `<div class="stock-outlook"><strong>Insufficient price evidence</strong><p>${result.reason}</p></div>`;
+  const { wins, count, median, worst, action, reason } = result;
+  return `<div class="stock-outlook">
+    <strong>${action}</strong><p>${reason}</p>
+    <small>Five-session returns through ${escapeHtml(item.asOf)}</small>
+    <div class="outlook-row"><span>Profitable periods</span><b>${wins}/${count} (${Math.round(100 * wins / count)}%)</b></div>
+    <div class="outlook-row"><span>Median return</span>${marketChange(median)}</div>
+    <div class="outlook-row"><span>Worst return</span>${marketChange(worst)}</div>
+    <small>Separate periods before costs and taxes. Past gains do not predict future profit.</small>
+  </div>`;
+}
+
 function renderStockAnalysis() {
   const signal = $("stockSignalFilter").value;
-  const items = stockAnalysisItems.filter(item => !signal || item.signal === signal);
+  const outlook = $("outlookFilter").value;
+  const items = stockAnalysisItems.filter(item =>
+    (!signal || item.signal === signal) && (!outlook || (stockOutlook(item).action || "missing") === outlook));
+  if (!items.length && stockAnalysisItems.length) {
+    $("stockAnalysisSummary").textContent = "No matching stocks";
+    $("stockAnalysisCards").innerHTML = '<div class="empty-state">Try a different signal or price outlook.</div>';
+    return;
+  }
   $("stockAnalysisSummary").textContent = `${items.length} analyzed stocks · updated from daily OHLCV`;
-  $("stockAnalysisCards").innerHTML = items.map(item => `<article class="analysis-card" data-analysis-symbol="${escapeHtml(item.symbol)}" data-analysis-exchange="${escapeHtml(item.exchange)}"><div class="analysis-card-heading"><div><h3>${escapeHtml(item.company)}</h3><p>${escapeHtml(item.symbol)} · ${escapeHtml(item.exchange)} · ${escapeHtml(item.asOf)}</p></div><strong>₹${Number(item.close).toLocaleString("en-IN")}</strong></div><div class="analysis-signal"><strong class="${escapeHtml(item.signal)}">${escapeHtml(item.signal)}</strong><span>${item.confidence}% indicator agreement</span></div><div class="analysis-metrics"><div class="analysis-metric"><small>RSI 14</small><strong>${item.rsi14 ?? "—"}</strong></div><div class="analysis-metric"><small>20d momentum</small><strong>${item.momentum20d ?? "—"}%</strong></div><div class="analysis-metric"><small>Volatility</small><strong>${item.annualizedVolatility ?? "—"}%</strong></div><div class="analysis-metric"><small>Support</small><strong>₹${item.support20d}</strong></div><div class="analysis-metric"><small>Resistance</small><strong>₹${item.resistance20d}</strong></div><div class="analysis-metric"><small>Volume ratio</small><strong>${item.volumeRatio ?? "—"}x</strong></div></div></article>`).join("") || `<div class="empty-state"><strong>No stock analysis available</strong><span>Run the daily stock analysis job.</span></div>`;
+  $("stockAnalysisCards").innerHTML = items.map(item => `<article class="analysis-card" data-analysis-symbol="${escapeHtml(item.symbol)}" data-analysis-exchange="${escapeHtml(item.exchange)}"><div class="analysis-card-heading"><div><h3>${escapeHtml(item.company)}</h3><p>${escapeHtml(item.symbol)} · ${escapeHtml(item.exchange)} · ${escapeHtml(item.asOf)}</p></div><strong>₹${Number(item.close).toLocaleString("en-IN")}</strong></div><div class="analysis-signal"><strong class="${escapeHtml(item.signal)}">${escapeHtml(item.signal)}</strong><span>${item.confidence}% indicator agreement</span></div><div class="analysis-metrics"><div class="analysis-metric"><small>RSI 14</small><strong>${item.rsi14 ?? "—"}</strong></div><div class="analysis-metric"><small>20d momentum</small><strong>${item.momentum20d ?? "—"}%</strong></div><div class="analysis-metric"><small>Volatility</small><strong>${item.annualizedVolatility ?? "—"}%</strong></div><div class="analysis-metric"><small>Support</small><strong>₹${item.support20d}</strong></div><div class="analysis-metric"><small>Resistance</small><strong>₹${item.resistance20d}</strong></div><div class="analysis-metric"><small>Volume ratio</small><strong>${item.volumeRatio ?? "—"}x</strong></div></div>${outlookPanel(item)}</article>`).join("") || `<div class="empty-state"><strong>No stock analysis available</strong><span>Run the daily stock analysis job.</span></div>`;
 }
 
 function marketSparkline(chart, positive) {
@@ -404,13 +469,59 @@ function sellPracticePosition(id) {
   savePracticeTrades(); renderPracticePortfolio(); toast(`Practice sale recorded: ${profit >= 0 ? "profit" : "loss"} ₹${Math.abs(profit).toLocaleString("en-IN", { maximumFractionDigits: 2 })}`);
 }
 
+// Use the same rolling gains and losses as the daily analysis feed.
+function indicatorCharts(points, history = points) {
+  if (points.length < 2) return "";
+  const offset = history.length - points.length;
+  const x = i => (1000 * i / (points.length - 1)).toFixed(2);
+  const momentum = points.map((_, index) => {
+    const end = offset + index;
+    if (end < 14) return null;
+    let up = 0, down = 0;
+    for (let i = end - 13; i <= end; i++) {
+      const delta = history[i].close - history[i - 1].close;
+      up += Math.max(delta, 0);
+      down += Math.max(-delta, 0);
+    }
+    return up + down ? 100 * up / (up + down) : 50;
+  });
+  const line = momentum.map((value, i) => value == null ? "" : `${x(i)},${(100 - value).toFixed(2)}`).join(" ");
+  const latest = momentum.at(-1);
+  const peak = Math.max(0, ...points.map(p => Number(p.volume) || 0));
+  const bars = points.map((p, i) => {
+    if (!peak || !(p.volume > 0)) return "";
+    const h = 100 * p.volume / peak;
+    const color = p.close < history[offset + i - 1]?.close ? "#ce5264" : "#08877c";
+    return `<line x1="${x(i)}" x2="${x(i)}" y1="100" y2="${100 - h}" stroke="${color}" stroke-width="${Math.min(22, 760 / points.length)}"><title>${escapeHtml(p.timestamp || p.date)} · ₹${Number(p.close).toLocaleString("en-IN")} · ${Number(p.volume).toLocaleString("en-IN")} shares</title></line>`;
+  }).join("");
+  return `<div class="indicator-strip">
+    <div><strong>RSI (14) · ${latest == null ? "Insufficient history" : latest.toFixed(1)}</strong><span>Momentum · guides at 30 and 70</span></div>
+    ${latest == null ? "" : `<svg viewBox="0 0 1000 100" preserveAspectRatio="none" role="img" aria-label="Relative strength index">
+      <rect y="30" width="1000" height="40" fill="#8871df" opacity=".09"/>
+      <path d="M0 30H1000 M0 70H1000" stroke="#948bb5" stroke-dasharray="5 5"/>
+      <polyline points="${line}" fill="none" stroke="#7054c4" stroke-width="2" vector-effect="non-scaling-stroke"/>
+      <circle cx="1000" cy="${100-latest}" r="4" fill="#7054c4"/></svg>`}
+    <div><strong>Trading volume</strong><span>${peak ? "Peak " + peak.toLocaleString("en-IN") + " shares" : "Unavailable"}</span></div>
+    ${peak ? `<svg viewBox="0 0 1000 100" preserveAspectRatio="none" role="img" aria-label="Trading volume by period">${bars}</svg>` : ""}
+  </div>`;
+}
+
+const compactCharts = window.matchMedia?.("(max-width: 650px)");
+compactCharts?.addEventListener("change", () => {
+  if (activeCompany) renderCompanyPriceHistory();
+  if (activeAnalysis && $("stockChartDialog").open) renderPriceChart(activeAnalysis);
+});
+
 function renderPriceChart(item) {
   const points = item.chart || [];
+  $("stockIndicators").innerHTML = indicatorCharts(points);
   if (points.length < 2) {
+    $("stockPriceChart").setAttribute("viewBox", "0 0 900 300");
     $("stockPriceChart").innerHTML = `<text x="450" y="150" text-anchor="middle" class="chart-label">Chart data unavailable. Run the stock analysis job.</text>`;
     return;
   }
-  const width = 900, height = 300, padX = 48, padY = 28;
+  const [width, height, padX, padY] = compactCharts?.matches ? [360, 220, 62, 26] : [900, 300, 48, 28];
+  $("stockPriceChart").setAttribute("viewBox", `0 0 ${width} ${height}`);
   const prices = points.map(point => Number(point.close));
   const min = Math.min(...prices), max = Math.max(...prices), range = max - min || 1;
   const coords = points.map((point, index) => ({
@@ -540,7 +651,7 @@ function eventSuggestion() {
   });
   const financial = companyFinancial(activeCompany.symbol, activeCompany.exchange);
   let financialScore = 0;
-  if (financial?.profitLoss !== undefined && financial?.previousProfitLoss !== undefined) {
+  if (financial?.profitLoss != null && financial?.previousProfitLoss != null) {
     const current = Number(financial.profitLoss), previous = Number(financial.previousProfitLoss);
     if (Number.isFinite(current) && Number.isFinite(previous)) financialScore = current > previous ? 3 : current < previous ? -3 : 0;
   }
@@ -551,16 +662,17 @@ function eventSuggestion() {
   const netScore = Math.round((positiveScore - negativeScore) * 10) / 10;
   const signal = netScore >= 6 ? "buy" : netScore <= -6 ? "sell" : "hold";
   const label = signal === "buy" ? "Positive / Buy-watch" : signal === "sell" ? "Negative / Sell-review" : "Hold / Monitor";
-  const confidence = Math.min(95, Math.round(45 + Math.min(50, Math.abs(netScore) * 2)));
-  return { signal, label, confidence, netScore, positiveScore: Math.round(positiveScore * 10) / 10, negativeScore: Math.round(negativeScore * 10) / 10, positive, negative, financialScore };
+  return { signal, label, netScore, positiveScore: Math.round(positiveScore * 10) / 10, negativeScore: Math.round(negativeScore * 10) / 10, positive, negative, financialScore };
 }
 
 function renderEventSuggestion() {
   const suggestion = eventSuggestion();
   if (!suggestion) return;
+  const analysis = stockAnalysisItems.find(item => matchesCompany(item, activeCompany.symbol, activeCompany.exchange));
+  $("companyOutlook").innerHTML = outlookPanel(analysis, suggestion.netScore);
   $("eventSuggestionSummary").textContent = `${suggestion.label} based on recent company events`;
   $("eventSuggestionScore").innerHTML = `
-    <article class="suggestion-card ${suggestion.signal}"><small>Current suggestion</small><strong>${suggestion.label}</strong><span>Heuristic confidence ${suggestion.confidence}%</span></article>
+    <article class="suggestion-card ${suggestion.signal}"><small>Event signal</small><strong>${suggestion.label}</strong><span>News and quarterly profit trend</span></article>
     <article class="suggestion-card"><small>Net event score</small><strong>${suggestion.netScore > 0 ? "+" : ""}${suggestion.netScore}</strong><span>Buy-watch at +6, sell-review at -6</span></article>
     <article class="suggestion-card buy"><small>Positive event points</small><strong>+${suggestion.positiveScore}</strong><span>${suggestion.positive.length} positive drivers</span></article>
     <article class="suggestion-card sell"><small>Negative event points</small><strong>-${suggestion.negativeScore}</strong><span>${suggestion.negative.length} negative drivers</span></article>`;
@@ -651,10 +763,15 @@ function renderCompanyDataStatus() {
 function renderCompanyPriceHistory() {
   if (!activeCompany) return;
   document.querySelectorAll("[data-chart-range]").forEach(button => button.classList.toggle("active", button.dataset.chartRange === companyChartRange));
-  const daily = companyFundamentals?.priceHistory || [];
-  const intraday = companyFundamentals?.intradayHistory || [];
-  const now = new Date();
-  const cutoff = new Date(now);
+  const saved = stockAnalysisItems.find(row => matchesCompany(row, activeCompany.symbol, activeCompany.exchange));
+  const valid = rows => (rows || []).filter(row => Number.isFinite(row.close) && row.close > 0 && Number.isFinite(Date.parse(row.date || row.timestamp)));
+  const full = valid(companyFundamentals?.priceHistory);
+  const fallback = valid(saved?.chart);
+  const useSaved = full.length < 2 || (["1M", "3M"].includes(companyChartRange) && fallback.length >= 2 && fallback.at(-1).date > full.at(-1).date);
+  const daily = useSaved ? fallback : full;
+  const intraday = valid(companyFundamentals?.intradayHistory);
+  const shortRange = ["1D", "1W"].includes(companyChartRange);
+  const cutoff = new Date(daily.at(-1)?.date || Date.now());
   const rangeMonths = { "1M": 1, "3M": 3, "1Y": 12, "3Y": 36, "5Y": 60 };
   if (rangeMonths[companyChartRange]) cutoff.setMonth(cutoff.getMonth() - rangeMonths[companyChartRange]);
   let points;
@@ -666,14 +783,17 @@ function renderCompanyPriceHistory() {
   } else {
     points = daily.filter(item => new Date(item.date) >= cutoff);
   }
+  $("companyIndicators").innerHTML = indicatorCharts(points, shortRange ? intraday : daily);
   const chart = $("companyPriceHistoryChart");
   if (points.length < 2) {
     $("companyPriceHistorySummary").textContent = `${companyChartRange} history unavailable. Use Refresh chart.`;
     $("companyChartMeta").textContent = "No cached price history";
+    chart.setAttribute?.("viewBox", "0 0 1100 420");
     chart.innerHTML = `<text x="550" y="210" text-anchor="middle" class="chart-label">${companyChartRange} chart data unavailable. Click Refresh chart.</text>`;
     return;
   }
-  const width = 1100, height = 420, padX = 72, padY = 38;
+  const [width, height, padX, padY] = compactCharts?.matches ? [360, 220, 62, 26] : [1100, 420, 72, 38];
+  chart.setAttribute?.("viewBox", `0 0 ${width} ${height}`);
   const prices = points.map(point => Number(point.close));
   const min = Math.min(...prices), max = Math.max(...prices), range = max - min || 1;
   const coords = points.map((point, index) => ({ x: padX + index / (points.length - 1) * (width - padX * 2), y: padY + (max - Number(point.close)) / range * (height - padY * 2) }));
@@ -682,7 +802,7 @@ function renderCompanyPriceHistory() {
   const grids = [0, 1, 2, 3, 4].map(index => {
     const y = padY + index / 4 * (height - padY * 2);
     const priceValue = max - index / 4 * range;
-    return `<line class="chart-grid" x1="${padX}" y1="${y}" x2="${width - padX}" y2="${y}"/><text class="chart-label" x="8" y="${y + 3}">₹${priceValue.toLocaleString("en-IN", { maximumFractionDigits: 2 })}</text>`;
+    return `<line class="chart-grid" x1="${padX}" y1="${y}" x2="${width - padX}" y2="${y}"/><text class="chart-label" x="8" y="${y + 3}">₹${compactCharts?.matches ? Number(priceValue.toPrecision(4)) : priceValue.toLocaleString("en-IN", { maximumFractionDigits: 2 })}</text>`;
   }).join("");
   const labelFor = point => {
     const value = point.timestamp || point.date;
@@ -690,8 +810,8 @@ function renderCompanyPriceHistory() {
   };
   chart.innerHTML = `<defs><linearGradient id="companyChartGradient" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#62bad7" stop-opacity=".9"/><stop offset="100%" stop-color="#d8f5f5" stop-opacity=".25"/></linearGradient></defs>${grids}<path class="chart-area" d="${area}"/><path class="chart-line" d="${line}"/><circle class="chart-last-point" cx="${coords.at(-1).x}" cy="${coords.at(-1).y}" r="5"></circle><text class="chart-label" x="${padX}" y="${height - 8}">${escapeHtml(labelFor(points[0]))}</text><text class="chart-label" text-anchor="end" x="${width - padX}" y="${height - 8}">${escapeHtml(labelFor(points.at(-1)))}</text>`;
   const change = (prices.at(-1) / prices[0] - 1) * 100;
-  $("companyPriceHistorySummary").textContent = `${companyChartRange} · ${points.length} prices · ${companyFundamentals.priceHistorySource || "delayed market data"}`;
-  $("companyChartMeta").innerHTML = `<span>Open ₹${prices[0].toLocaleString("en-IN")}</span><span>Latest ₹${prices.at(-1).toLocaleString("en-IN")}</span><span>Low ₹${min.toLocaleString("en-IN")}</span><span>High ₹${max.toLocaleString("en-IN")}</span><strong class="${change >= 0 ? "positive" : "negative"}">${change >= 0 ? "+" : ""}${change.toFixed(2)}%</strong>`;
+  $("companyPriceHistorySummary").textContent = `${companyChartRange} · ${points.length} prices · ${useSaved && !shortRange ? "Saved daily analysis" : companyFundamentals?.priceHistorySource || "Delayed market data"} · through ${points.at(-1).timestamp || points.at(-1).date}`;
+  $("companyChartMeta").innerHTML = `<span>First close ₹${prices[0].toLocaleString("en-IN")}</span><span>Latest ₹${prices.at(-1).toLocaleString("en-IN")}</span><span>Low ₹${min.toLocaleString("en-IN")}</span><span>High ₹${max.toLocaleString("en-IN")}</span><strong class="${change >= 0 ? "positive" : "negative"}">${change >= 0 ? "+" : ""}${change.toFixed(2)}%</strong>`;
 }
 
 function formatCrore(value) {
@@ -777,6 +897,10 @@ async function loadCompanyFundamentals(refresh = false) {
     if (!response.ok) throw new Error(payload.error || "Fundamentals unavailable");
     if (requestId !== companyFundamentalsRequest || !activeCompany || requestedKey !== companyKey(activeCompany.exchange, activeCompany.symbol)) return;
     companyFundamentals = payload;
+    if (!refresh && !payload.priceHistory?.length && payload.intradayHistory?.length &&
+        !stockAnalysisItems.some(item => matchesCompany(item, activeCompany.symbol, activeCompany.exchange) && item.chart?.length)) {
+      companyChartRange = "1W";
+    }
     renderCompanyPage();
     if (refresh) toast("Company fundamentals refreshed");
   } catch (error) {
@@ -785,7 +909,9 @@ async function loadCompanyFundamentals(refresh = false) {
       try {
         const cached = await fetch(`data/company-fundamentals/${encodeURIComponent(activeCompany.exchange)}-${encodeURIComponent(activeCompany.symbol)}.json`, { cache: "no-store" });
         if (cached.ok) {
-          companyFundamentals = await cached.json();
+          const data = await cached.json();
+          if (requestId !== companyFundamentalsRequest || !activeCompany) return;
+          companyFundamentals = data;
           renderCompanyPage();
           return;
         }
@@ -874,6 +1000,7 @@ function openCompanyPage(symbol, exchange, updateHistory = true) {
   const company = findIndexedCompany(symbol, exchange);
   if (!company) return false;
   activeCompany = company;
+  companyChartRange = "3M";
   activeStockProfile = null;
   companyProfileStatus = "loading";
   companyNewsAnalysis = null;
@@ -1146,6 +1273,10 @@ async function syncStockAnalysis(quiet = false) {
   const data = await response.json();
   if (!Array.isArray(data)) throw new Error("Stock analysis feed must return a JSON array");
   stockAnalysisItems = data;
+  if (activeCompany) {
+    renderEventSuggestion();
+    renderCompanyPriceHistory();
+  }
   renderStockAnalysis();
   if (!quiet) toast(`Synced daily analysis for ${data.length} stocks`);
 }
@@ -1214,6 +1345,37 @@ async function bootstrapAuthenticatedApp(user) {
   openCompanyFromHash();
 }
 
+function setupGoogleLogin(clientId) {
+  const container = $("googleLogin");
+  const script = document.createElement("script");
+  script.src = "https://accounts.google.com/gsi/client";
+  script.onload = () => {
+    google.accounts.id.initialize({ client_id: clientId, callback: signInWithGoogle });
+    container.hidden = false;
+    google.accounts.id.renderButton(container, { theme: "outline", size: "large" });
+  };
+  script.onerror = () => {
+    if (!$("loginView").hidden) showLogin("Google sign-in unavailable. Use your password.");
+  };
+  document.head.append(script);
+}
+
+async function signInWithGoogle({ credential }) {
+  try {
+    const response = await fetch("/api/auth/google", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "X-StockScope-Login": "google" },
+      body: JSON.stringify({ credential }),
+    });
+    const payload = await response.json();
+    if (!response.ok) throw new Error(payload.error || "Google sign-in failed");
+    $("loginForm").reset();
+    await bootstrapAuthenticatedApp(payload.user);
+  } catch (error) {
+    showLogin(error.message);
+  }
+}
+
 async function checkSession() {
   if (location.protocol === "file:") {
     showLogin("Run the secured app through scripts/job_server.py.");
@@ -1222,6 +1384,7 @@ async function checkSession() {
   try {
     const response = await fetch("/api/auth/session", { cache: "no-store" });
     const payload = await response.json();
+    if (payload.googleClientId) setupGoogleLogin(payload.googleClientId);
     if (payload.authenticated) await bootstrapAuthenticatedApp(payload.user);
     else showLogin();
   } catch {
@@ -1451,6 +1614,7 @@ $("dashboardView").addEventListener("click", event => {
   const button = event.target.closest("[data-market-symbol]");
   if (button) openCompanyPage(button.dataset.marketSymbol, button.dataset.marketExchange);
 });
+$("outlookFilter").addEventListener("change", renderStockAnalysis);
 $("stockSignalFilter").addEventListener("change", renderStockAnalysis);
 $("marketInstrumentFilter").addEventListener("change", renderMarketOverview);
 $("componentIndexSelect").addEventListener("change", renderMarketComponents);

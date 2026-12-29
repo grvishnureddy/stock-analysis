@@ -26,6 +26,17 @@ Then open `http://127.0.0.1:8000`. Use global search or the **Companies** direct
 
 Opening `index.html` directly still works for reading existing data, but on-demand job buttons require the local server.
 
+### Optional Gmail sign-in
+
+Password login works without dependencies. To let one trusted Gmail address sign in with the full permissions of an existing local user:
+
+1. In [Google Auth Platform](https://console.cloud.google.com/auth/clients), configure the consent screen and create a **Web application** OAuth client. Add the exact browser origin, such as `http://localhost:8000`, to **Authorized JavaScript origins**. Use HTTPS for deployment. Add your Gmail address as a test user if required.
+2. Install `python -m pip install -r requirements-google.txt` in a virtual environment outside the served checkout.
+3. Set `STOCKSCOPE_GOOGLE_CLIENT_ID` to the web client ID and `STOCKSCOPE_GOOGLE_EMAIL` to the permitted address ending in `@gmail.com`. Set `STOCKSCOPE_GOOGLE_USER` if the local username differs from the default `admin`. No client secret or mailbox permissions are needed.
+4. Restart the server with that Python environment and open the registered origin. The browser needs access to accounts.google.com and the server needs www.googleapis.com for verification certificates.
+
+Google sign-in uses the same 12-hour sessions as passwords. Changing the mapping affects new logins. Disable the local account to revoke access.
+
 ### Access from Tailscale
 
 By default the app listens only on this computer. To open it from another trusted Tailscale device, start it with:

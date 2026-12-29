@@ -126,13 +126,39 @@ def run_job(name: str) -> None:
             database.import_result_verifications(ROOT / "data" / "results.json")
 
 
+GOOGLE_EMAIL = os.getenv("STOCKSCOPE_GOOGLE_EMAIL", "").strip().lower()
+GOOGLE_CLIENT_ID = os.getenv("STOCKSCOPE_GOOGLE_CLIENT_ID", "").strip()
+GOOGLE_ENABLED = bool(GOOGLE_CLIENT_ID and re.fullmatch(r"[^@\s]+@gmail[.]com", GOOGLE_EMAIL))
+if GOOGLE_ENABLED:
+    from google.auth.exceptions import GoogleAuthError, TransportError
+    from google.auth.transport.requests import Request
+    from google.oauth2 import id_token
+
+
+def google_user(credential: str) -> dict | None:
+    try:
+        claims = id_token.verify_oauth2_token(credential, Request(), GOOGLE_CLIENT_ID)
+    except TransportError as error:
+        raise ConnectionError("Google verification unavailable") from error
+    except (ValueError, GoogleAuthError):
+        return None
+    if claims.get("email_verified") is not True or claims.get("email", "").lower() != GOOGLE_EMAIL:
+        return None
+    return database.active_user(os.getenv("STOCKSCOPE_GOOGLE_USER", "admin"))
+
+
 class JobHandler(SimpleHTTPRequestHandler):
     def end_headers(self) -> None:
         self.send_header("Cache-Control", "no-store")
         self.send_header("X-Content-Type-Options", "nosniff")
         self.send_header("X-Frame-Options", "DENY")
-        self.send_header("Referrer-Policy", "no-referrer")
-        self.send_header("Content-Security-Policy", "default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'")
+        gis = " https://accounts.google.com/gsi/" if GOOGLE_ENABLED else ""
+        self.send_header("Referrer-Policy", "strict-origin-when-cross-origin" if gis else "no-referrer")
+        self.send_header("Content-Security-Policy", (
+            "default-src 'self'; img-src 'self' data: https:; "
+            f"style-src 'self' 'unsafe-inline'{gis}; script-src 'self'{gis}; "
+            f"connect-src 'self'{gis}; frame-src 'self'{gis}"
+        ))
         super().end_headers()
 
     def send_json(self, payload: object, status: int = 200, headers: dict[str, str] | None = None) -> None:
@@ -166,7 +192,10 @@ class JobHandler(SimpleHTTPRequestHandler):
         parsed = urlparse(self.path)
         if parsed.path == "/api/auth/session":
             user = self.current_user()
-            self.send_json({"authenticated": bool(user), "user": user})
+            session = {"authenticated": bool(user), "user": user}
+            if GOOGLE_ENABLED:
+                session["googleClientId"] = GOOGLE_CLIENT_ID
+            self.send_json(session)
             return
         public_paths = {"/", "/index.html", "/styles.css", "/app.js", "/favicon.ico"}
         if parsed.path not in public_paths and not self.require_user():
@@ -232,7 +261,7 @@ class JobHandler(SimpleHTTPRequestHandler):
             if path.exists() and not refresh:
                 try:
                     cached = json.loads(path.read_text(encoding="utf-8"))
-                    if company_fundamentals.has_useful_data(cached):
+                    if cached.get("priceHistory") or cached.get("intradayHistory"):
                         self.send_json(cached)
                         return
                 except (OSError, json.JSONDecodeError):
@@ -248,15 +277,34 @@ class JobHandler(SimpleHTTPRequestHandler):
 
     def do_POST(self) -> None:
         path = urlparse(self.path).path
-        if path == "/api/auth/login":
+        if path in ("/api/auth/login", "/api/auth/google"):
+            google = path == "/api/auth/google"
+            # Require a non-simple browser request to prevent cross-site login submissions.
+            if google and (not GOOGLE_ENABLED or self.headers.get("X-StockScope-Login") != "google"):
+                self.send_json({"error": "Google sign-in unavailable"}, 403)
+                return
             try:
                 payload = self.read_json_body()
             except (json.JSONDecodeError, UnicodeDecodeError):
                 self.send_json({"error": "Invalid login request"}, 400)
                 return
-            user = database.authenticate(str(payload.get("username", "")), str(payload.get("password", "")))
+            if not isinstance(payload, dict):
+                self.send_json({"error": "Invalid login request"}, 400)
+                return
+            if google:
+                credential = payload.get("credential")
+                if not isinstance(credential, str) or not credential:
+                    self.send_json({"error": "Missing Google credential"}, 400)
+                    return
+                try:
+                    user = google_user(credential)
+                except ConnectionError:
+                    self.send_json({"error": "Google verification unavailable. Try password sign-in."}, 503)
+                    return
+            else:
+                user = database.authenticate(str(payload.get("username", "")), str(payload.get("password", "")))
             if not user:
-                self.send_json({"error": "Invalid username or password"}, 401)
+                self.send_json({"error": "Google account not authorized" if google else "Invalid username or password"}, 401)
                 return
             token = database.create_session(user["id"], self.client_address[0])
             self.send_json(
