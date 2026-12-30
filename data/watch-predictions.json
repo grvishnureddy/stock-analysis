@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T21:15:37+00:00",
+  "generatedAt": "2026-12-30T02:44:39+00:00",
   "method": "Heuristic ranking from recent verified news, downweighted social gossip, exchange events, and technical indicator agreement.",
   "disclaimer": "Research shortlist only. Predictions are not guaranteed and are not investment advice.",
   "today": [
@@ -11,12 +11,12 @@
       "gossipCount": 0,
       "horizon": "today",
       "direction": "Positive watch",
-      "predictionScore": 7.4,
+      "predictionScore": 6.8,
       "confidence": 90,
       "riskLevel": "Standard",
       "technicalSignal": "Bullish",
-      "technicalConfidence": 67,
-      "lastClose": 146.98,
+      "technicalConfidence": 50,
+      "lastClose": 147.0,
       "catalysts": [
         {
           "label": "Indian Oil Corporation dividend record date on Dec 30: Last day to buy for payout - Upstox",
@@ -92,7 +92,7 @@
       "riskLevel": "Standard",
       "technicalSignal": "Bearish",
       "technicalConfidence": 100,
-      "lastClose": 333.95,
+      "lastClose": 334.7,
       "catalysts": [
         {
           "label": "Financial Results/Other business matters",
@@ -115,39 +115,51 @@
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
-      "company": "Vedanta Aluminium Metal Limited",
-      "symbol": "VAML",
+      "company": "Adani Power Limited",
+      "symbol": "ADANIPOWER",
       "exchange": "NSE",
-      "confirmedNewsCount": 12,
+      "confirmedNewsCount": 6,
       "gossipCount": 0,
       "horizon": "today",
-      "direction": "Positive watch",
-      "predictionScore": 2.2,
-      "confidence": 90,
-      "riskLevel": "Standard",
-      "technicalSignal": "Unavailable",
-      "technicalConfidence": null,
-      "lastClose": null,
+      "direction": "Negative watch",
+      "predictionScore": -3.7,
+      "confidence": 88,
+      "riskLevel": "Medium",
+      "technicalSignal": "Bearish",
+      "technicalConfidence": 83,
+      "lastClose": 186.9,
       "catalysts": [
         {
-          "label": "Trading Window",
+          "label": "Financial Results",
+          "type": "upcoming event",
+          "verified": true
+        },
+        {
+          "label": "Shareholders meeting",
           "type": "announcement",
           "verified": true
         },
         {
-          "label": "Trading Window",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Resignation of Director/KMP/SMP",
+          "label": "Shareholders meeting",
           "type": "announcement",
           "verified": true
         }
       ],
-      "risks": [],
-      "sources": [],
-      "reason": "Mixed news and technical evidence; monitor carefully."
+      "risks": [
+        {
+          "label": "Nifty rejig tomorrow: 4 days of trading volume in one session? BSE, Hindalco, Adani Power to face selling - The Economic Times",
+          "type": "company news",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNTVkyS1R1UVB5b1dQM0RNeFVKbWEtaU9rQ1o3T0xGbnliQTNwNmxjLTZlWHh6MTdRLXpHbTRyZ1pjbzNNOWV1ZUNsc3NlQkRwYWZoTEoySS13cW41c3l0U3ZBOXphazA0dWQxMm04SGNEZHpYVmp6c21na0hhUlV1cmFRWW1JQnB1UjAtdXNhSFJwemNRRlVqOFNYelloVXVoYVZaSjZfRGFUa3RQenFvRkt5V0s3SERfeVdNOW9tdW1wc2stR1BEVmZ3UmNwOUVWbkVwYm9hTjlreVJZU3ZteGg4djVzT0lwY01BeUdRSDhWOGlaR1NNakdaeG9uYUFSYmxsOHNyVF93Wjg1VmhjejRn0gGXAkFVX3lxTE14TlJSUF8yaDROeTRUYmpwOFI2d1M1cDQtOExfNVNTeUp3UzA1cGVoS3pXZlU2ZEN6M05ZR0htX2RmbUdxak1ueUtmNzd3X2x4ekx3NXdCWlVhNlAwTlhGV1haSVVfS2ZvbUZXek5uUUJrSjFtOEYxRXFfWDZJcmtod243UzAzQ01DaTA5VF80Z3VxZzYzd3p2QmpnakY5TG8wX1ZveHBhRDB0UzI0YzgyczZIWjMxc21WSEV5WkxSM1NYTXVrQWFSYkxTa3c5UEpQMDdycnJGTFk4RDl0Mi1BMHh5X3lMb3FHdHZ1RC1YTTJYTkl3b3J3VGY0SE16cHI0SzNhOGktYkFfTzlWYmwxZWt1TUxrNA?oc=5",
+          "verified": true
+        }
+      ],
+      "reason": "Fresh news and technical indicators agree."
     },
     {
       "company": "Infosys Limited",
@@ -162,7 +174,7 @@
       "riskLevel": "Standard",
       "technicalSignal": "Bearish",
       "technicalConfidence": 100,
-      "lastClose": 1093.3,
+      "lastClose": 1088.5,
       "catalysts": [
         {
           "label": "Sensex Today Trades Higher | Nifty Above 25,400 | Bharat Elec & Infosys Top Gainer - Equitymaster",
@@ -191,19 +203,95 @@
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
-      "company": "Mahindra & Mahindra Financial Services Limited",
-      "symbol": "M&MFIN",
+      "company": "Poonawalla Fincorp Limited",
+      "symbol": "POONAWALLA",
       "exchange": "NSE",
-      "confirmedNewsCount": 5,
+      "confirmedNewsCount": 7,
+      "gossipCount": 0,
+      "horizon": "today",
+      "direction": "Positive watch",
+      "predictionScore": 2.2,
+      "confidence": 81,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bullish",
+      "technicalConfidence": 67,
+      "lastClose": 518.4,
+      "catalysts": [
+        {
+          "label": "Financial Results",
+          "type": "upcoming event",
+          "verified": true
+        },
+        {
+          "label": "ESOP/ESOS/ESPS",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "ESOP/ESOS/ESPS",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "MphasiS Limited",
+      "symbol": "MPHASIS",
+      "exchange": "NSE",
+      "confirmedNewsCount": 4,
       "gossipCount": 0,
       "horizon": "today",
       "direction": "Negative watch",
       "predictionScore": -3.3,
-      "confidence": 83,
+      "confidence": 76,
       "riskLevel": "Standard",
       "technicalSignal": "Bearish",
       "technicalConfidence": 100,
-      "lastClose": 259.65,
+      "lastClose": 2256.7,
+      "catalysts": [
+        {
+          "label": "Caught On Camera: Two US F-16 Fighter Jets Collide At Tucson Airport, Catch Fire",
+          "type": "company news",
+          "verified": true
+        },
+        {
+          "label": "Financial Results",
+          "type": "upcoming event",
+          "verified": true
+        },
+        {
+          "label": "Trading Window",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [
+        {
+          "label": "NDTV Business",
+          "url": "https://www.ndtvprofit.com/world/caught-on-camera-two-us-f-16-fighter-jets-collide-at-tucson-airport-catch-fire-12528447#publisher=newsstand",
+          "verified": true
+        }
+      ],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "Mahindra & Mahindra Financial Services Limited",
+      "symbol": "M&MFIN",
+      "exchange": "NSE",
+      "confirmedNewsCount": 4,
+      "gossipCount": 0,
+      "horizon": "today",
+      "direction": "Negative watch",
+      "predictionScore": -3.3,
+      "confidence": 76,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bearish",
+      "technicalConfidence": 100,
+      "lastClose": 261.05,
       "catalysts": [
         {
           "label": "Financial Results",
@@ -229,12 +317,12 @@
       "company": "JK Cement Limited",
       "symbol": "JKCEMENT",
       "exchange": "NSE",
-      "confirmedNewsCount": 6,
+      "confirmedNewsCount": 5,
       "gossipCount": 0,
       "horizon": "today",
       "direction": "Negative watch",
       "predictionScore": -2.8,
-      "confidence": 82,
+      "confidence": 75,
       "riskLevel": "Standard",
       "technicalSignal": "Bearish",
       "technicalConfidence": 83,
@@ -261,111 +349,6 @@
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
-      "company": "Poonawalla Fincorp Limited",
-      "symbol": "POONAWALLA",
-      "exchange": "NSE",
-      "confirmedNewsCount": 7,
-      "gossipCount": 0,
-      "horizon": "today",
-      "direction": "Positive watch",
-      "predictionScore": 2.2,
-      "confidence": 81,
-      "riskLevel": "Standard",
-      "technicalSignal": "Bullish",
-      "technicalConfidence": 67,
-      "lastClose": 523.15,
-      "catalysts": [
-        {
-          "label": "Financial Results",
-          "type": "upcoming event",
-          "verified": true
-        },
-        {
-          "label": "ESOP/ESOS/ESPS",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "ESOP/ESOS/ESPS",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "E To E Transportation Infrastructure Limited",
-      "symbol": "E2ERAIL",
-      "exchange": "NSE",
-      "confirmedNewsCount": 7,
-      "gossipCount": 0,
-      "horizon": "today",
-      "direction": "Positive watch",
-      "predictionScore": 4.5,
-      "confidence": 80,
-      "riskLevel": "Standard",
-      "technicalSignal": "Unavailable",
-      "technicalConfidence": null,
-      "lastClose": null,
-      "catalysts": [
-        {
-          "label": "Bagging/Receiving of orders/contracts",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Bagging/Receiving of orders/contracts",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Updates",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "Railtel Corporation Of India Limited",
-      "symbol": "RAILTEL",
-      "exchange": "NSE",
-      "confirmedNewsCount": 5,
-      "gossipCount": 0,
-      "horizon": "today",
-      "direction": "Positive watch",
-      "predictionScore": 6.0,
-      "confidence": 77,
-      "riskLevel": "Standard",
-      "technicalSignal": "Unavailable",
-      "technicalConfidence": null,
-      "lastClose": null,
-      "catalysts": [
-        {
-          "label": "Trading Window",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Bagging/Receiving of orders/contracts",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Bagging/Receiving of orders/contracts",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
       "company": "Navin Fluorine International Limited",
       "symbol": "NAVINFLUOR",
       "exchange": "NSE",
@@ -378,7 +361,7 @@
       "riskLevel": "Standard",
       "technicalSignal": "Bullish",
       "technicalConfidence": 67,
-      "lastClose": 11908.0,
+      "lastClose": 11730.0,
       "catalysts": [
         {
           "label": "Financial Results",
@@ -401,6 +384,43 @@
       "reason": "Fresh news and technical indicators agree."
     },
     {
+      "company": "Bharat Dynamics Limited",
+      "symbol": "BDL",
+      "exchange": "NSE",
+      "confirmedNewsCount": 2,
+      "gossipCount": 0,
+      "horizon": "today",
+      "direction": "Negative watch",
+      "predictionScore": -4.2,
+      "confidence": 69,
+      "riskLevel": "Medium",
+      "technicalSignal": "Bearish",
+      "technicalConfidence": 100,
+      "lastClose": 1073.8,
+      "catalysts": [
+        {
+          "label": "Trading Window",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [
+        {
+          "label": "HAL, BEL, BDL shares decline up to 6%: Defence stocks fall for 4th day \u2013 How India\u2019s stealth fighter impacts the sector - Upstox",
+          "type": "company news",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQOXlfRWZYWHRlVGN1RGJDaU1ZUFpaMTI4UDgxSHVvWmhlUlRkd0ZVRlNjRUVzSjloWENwQWNIbm8zZzVHeDh5dEd3eEJ0VUc5ZVA3ZHp4cURBa1Nwdl81ZzhJZWJmVS1HVzRwcFFBVW5KbV96VWNoRFJ5UEhLZjZ3VFU0UDltY2pVVmk4Mk9ZY3JnVTliTnBtRm11TVRZLU5YRFBKb0tHT2x0SVFyUm1IOThROFZtTW5WYkR0bGcwMWRXWnM0WVRXSjFia1U0cUV1TndJUktQYTlFME9tckdkalM1X0pDN3M5cWczQ05jMjhuVllWdUFCUDBPSlhtNW9XTGc?oc=5",
+          "verified": true
+        }
+      ],
+      "reason": "Fresh news and technical indicators agree."
+    },
+    {
       "company": "Suzlon Energy Limited",
       "symbol": "SUZLON",
       "exchange": "NSE",
@@ -413,7 +433,7 @@
       "riskLevel": "Standard",
       "technicalSignal": "Bearish",
       "technicalConfidence": 100,
-      "lastClose": 32.2,
+      "lastClose": 32.0,
       "catalysts": [
         {
           "label": "Sensex Today Ends 340 Points Higher | Nifty Above 25,350 | Suzlon Energy Up 4% - Equitymaster",
@@ -451,12 +471,12 @@
       "gossipCount": 0,
       "horizon": "tomorrow",
       "direction": "Positive watch",
-      "predictionScore": 8.4,
+      "predictionScore": 7.5,
       "confidence": 90,
       "riskLevel": "Standard",
       "technicalSignal": "Bullish",
-      "technicalConfidence": 67,
-      "lastClose": 146.98,
+      "technicalConfidence": 50,
+      "lastClose": 147.0,
       "catalysts": [
         {
           "label": "Indian Oil Corporation dividend record date on Dec 30: Last day to buy for payout - Upstox",
@@ -485,6 +505,53 @@
       "reason": "Fresh news and technical indicators agree."
     },
     {
+      "company": "Adani Power Limited",
+      "symbol": "ADANIPOWER",
+      "exchange": "NSE",
+      "confirmedNewsCount": 6,
+      "gossipCount": 0,
+      "horizon": "tomorrow",
+      "direction": "Negative watch",
+      "predictionScore": -4.9,
+      "confidence": 90,
+      "riskLevel": "Medium",
+      "technicalSignal": "Bearish",
+      "technicalConfidence": 83,
+      "lastClose": 186.9,
+      "catalysts": [
+        {
+          "label": "Financial Results",
+          "type": "upcoming event",
+          "verified": true
+        },
+        {
+          "label": "Shareholders meeting",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Shareholders meeting",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [
+        {
+          "label": "Nifty rejig tomorrow: 4 days of trading volume in one session? BSE, Hindalco, Adani Power to face selling - The Economic Times",
+          "type": "company news",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNTVkyS1R1UVB5b1dQM0RNeFVKbWEtaU9rQ1o3T0xGbnliQTNwNmxjLTZlWHh6MTdRLXpHbTRyZ1pjbzNNOWV1ZUNsc3NlQkRwYWZoTEoySS13cW41c3l0U3ZBOXphazA0dWQxMm04SGNEZHpYVmp6c21na0hhUlV1cmFRWW1JQnB1UjAtdXNhSFJwemNRRlVqOFNYelloVXVoYVZaSjZfRGFUa3RQenFvRkt5V0s3SERfeVdNOW9tdW1wc2stR1BEVmZ3UmNwOUVWbkVwYm9hTjlreVJZU3ZteGg4djVzT0lwY01BeUdRSDhWOGlaR1NNakdaeG9uYUFSYmxsOHNyVF93Wjg1VmhjejRn0gGXAkFVX3lxTE14TlJSUF8yaDROeTRUYmpwOFI2d1M1cDQtOExfNVNTeUp3UzA1cGVoS3pXZlU2ZEN6M05ZR0htX2RmbUdxak1ueUtmNzd3X2x4ekx3NXdCWlVhNlAwTlhGV1haSVVfS2ZvbUZXek5uUUJrSjFtOEYxRXFfWDZJcmtod243UzAzQ01DaTA5VF80Z3VxZzYzd3p2QmpnakY5TG8wX1ZveHBhRDB0UzI0YzgyczZIWjMxc21WSEV5WkxSM1NYTXVrQWFSYkxTa3c5UEpQMDdycnJGTFk4RDl0Mi1BMHh5X3lMb3FHdHZ1RC1YTTJYTkl3b3J3VGY0SE16cHI0SzNhOGktYkFfTzlWYmwxZWt1TUxrNA?oc=5",
+          "verified": true
+        }
+      ],
+      "reason": "Fresh news and technical indicators agree."
+    },
+    {
       "company": "Mahindra Logistics Limited",
       "symbol": "MAHLOG",
       "exchange": "NSE",
@@ -497,7 +564,7 @@
       "riskLevel": "Standard",
       "technicalSignal": "Bearish",
       "technicalConfidence": 100,
-      "lastClose": 333.95,
+      "lastClose": 334.7,
       "catalysts": [
         {
           "label": "Financial Results/Other business matters",
@@ -532,7 +599,7 @@
       "riskLevel": "Standard",
       "technicalSignal": "Bearish",
       "technicalConfidence": 100,
-      "lastClose": 1093.3,
+      "lastClose": 1088.5,
       "catalysts": [
         {
           "label": "Sensex Today Trades Higher | Nifty Above 25,400 | Bharat Elec & Infosys Top Gainer - Equitymaster",
@@ -558,76 +625,6 @@
           "verified": true
         }
       ],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "Mahindra & Mahindra Financial Services Limited",
-      "symbol": "M&MFIN",
-      "exchange": "NSE",
-      "confirmedNewsCount": 5,
-      "gossipCount": 0,
-      "horizon": "tomorrow",
-      "direction": "Negative watch",
-      "predictionScore": -4.8,
-      "confidence": 90,
-      "riskLevel": "Standard",
-      "technicalSignal": "Bearish",
-      "technicalConfidence": 100,
-      "lastClose": 259.65,
-      "catalysts": [
-        {
-          "label": "Financial Results",
-          "type": "upcoming event",
-          "verified": true
-        },
-        {
-          "label": "Trading Window",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Allotment of Securities",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "JK Cement Limited",
-      "symbol": "JKCEMENT",
-      "exchange": "NSE",
-      "confirmedNewsCount": 6,
-      "gossipCount": 0,
-      "horizon": "tomorrow",
-      "direction": "Negative watch",
-      "predictionScore": -4.0,
-      "confidence": 90,
-      "riskLevel": "Standard",
-      "technicalSignal": "Bearish",
-      "technicalConfidence": 83,
-      "lastClose": 4990.0,
-      "catalysts": [
-        {
-          "label": "Financial Results/Other business matters",
-          "type": "upcoming event",
-          "verified": true
-        },
-        {
-          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Trading Window",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [],
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
@@ -666,10 +663,51 @@
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
+      "company": "Rail Vikas Nigam Limited",
+      "symbol": "RVNL",
+      "exchange": "NSE",
+      "confirmedNewsCount": 9,
+      "gossipCount": 1,
+      "horizon": "tomorrow",
+      "direction": "Negative watch",
+      "predictionScore": -3.0,
+      "confidence": 90,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bearish",
+      "technicalConfidence": 100,
+      "lastClose": 179.8,
+      "catalysts": [
+        {
+          "label": "Power & Instrumentation Wins Major Solar Project | RVNL Secures Major North Eastern Railway Project | Top Buzzing Stocks Today - Equitymaster",
+          "type": "company news",
+          "verified": false
+        },
+        {
+          "label": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [
+        {
+          "label": "Google News India Markets",
+          "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxNbWJBdzZNNUJEaGZ0cFdYMEtTSERXQUNJZUlwSEV3cUFlVzFuUDlkWkpNMjY4SldGY19PMlNneFoydzVKZksyMi1PR1JrSDVlTGNsTkhjZzVEZGFxVENrTHBSOVBfZndYc1REZTlSdUYwRk1GSzlDTV9najVlMWpQa1h1RjVjV0gxRDVCXzItaWQ5VWFNWkJYcEhGZTdnYmVVM0lNUmF4ekZ0X2ZZZVZtMWZwNmJlWm1PWll5ZnNSMWtPTTRYM2VKOU1DUlk3SGJnSF9aWExNNmtFbnNBN0oyX1RjOVZkY1lUSS1hZFhzVDZvRzhaRnI3OEEyRzFaczdnSE52bTlaNmNDX0JwUEo4c1NEdXpEcTd6VzlGUFdXeXRnMGcxM200TU85cE5XZU5lbEI1RV9QU0RCVHZjRFdROTg1d3VtSTZtY0NNbVhDQlpXUXpfLU1pRktZdExJdWNfelRRVlViZWR1a1dMbjdELXNYSXNnZw?oc=5",
+          "verified": false
+        }
+      ],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
       "company": "ICICI Life Insurance Limited",
       "symbol": "ICICILIFE",
       "exchange": "NSE",
-      "confirmedNewsCount": 9,
+      "confirmedNewsCount": 8,
       "gossipCount": 0,
       "horizon": "tomorrow",
       "direction": "Negative watch",
@@ -701,41 +739,6 @@
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
-      "company": "Vedanta Aluminium Metal Limited",
-      "symbol": "VAML",
-      "exchange": "NSE",
-      "confirmedNewsCount": 12,
-      "gossipCount": 0,
-      "horizon": "tomorrow",
-      "direction": "Positive watch",
-      "predictionScore": 2.2,
-      "confidence": 90,
-      "riskLevel": "Standard",
-      "technicalSignal": "Unavailable",
-      "technicalConfidence": null,
-      "lastClose": null,
-      "catalysts": [
-        {
-          "label": "Trading Window",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Trading Window",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Resignation of Director/KMP/SMP",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
       "company": "Poonawalla Fincorp Limited",
       "symbol": "POONAWALLA",
       "exchange": "NSE",
@@ -748,7 +751,7 @@
       "riskLevel": "Standard",
       "technicalSignal": "Bullish",
       "technicalConfidence": 67,
-      "lastClose": 523.15,
+      "lastClose": 518.4,
       "catalysts": [
         {
           "label": "Financial Results",
@@ -771,6 +774,117 @@
       "reason": "Mixed news and technical evidence; monitor carefully."
     },
     {
+      "company": "MphasiS Limited",
+      "symbol": "MPHASIS",
+      "exchange": "NSE",
+      "confirmedNewsCount": 4,
+      "gossipCount": 0,
+      "horizon": "tomorrow",
+      "direction": "Negative watch",
+      "predictionScore": -4.8,
+      "confidence": 87,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bearish",
+      "technicalConfidence": 100,
+      "lastClose": 2256.7,
+      "catalysts": [
+        {
+          "label": "Caught On Camera: Two US F-16 Fighter Jets Collide At Tucson Airport, Catch Fire",
+          "type": "company news",
+          "verified": true
+        },
+        {
+          "label": "Financial Results",
+          "type": "upcoming event",
+          "verified": true
+        },
+        {
+          "label": "Trading Window",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [
+        {
+          "label": "NDTV Business",
+          "url": "https://www.ndtvprofit.com/world/caught-on-camera-two-us-f-16-fighter-jets-collide-at-tucson-airport-catch-fire-12528447#publisher=newsstand",
+          "verified": true
+        }
+      ],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "Mahindra & Mahindra Financial Services Limited",
+      "symbol": "M&MFIN",
+      "exchange": "NSE",
+      "confirmedNewsCount": 4,
+      "gossipCount": 0,
+      "horizon": "tomorrow",
+      "direction": "Negative watch",
+      "predictionScore": -4.8,
+      "confidence": 87,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bearish",
+      "technicalConfidence": 100,
+      "lastClose": 261.05,
+      "catalysts": [
+        {
+          "label": "Financial Results",
+          "type": "upcoming event",
+          "verified": true
+        },
+        {
+          "label": "Trading Window",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Allotment of Securities",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
+      "company": "JK Cement Limited",
+      "symbol": "JKCEMENT",
+      "exchange": "NSE",
+      "confirmedNewsCount": 5,
+      "gossipCount": 0,
+      "horizon": "tomorrow",
+      "direction": "Negative watch",
+      "predictionScore": -4.0,
+      "confidence": 84,
+      "riskLevel": "Standard",
+      "technicalSignal": "Bearish",
+      "technicalConfidence": 83,
+      "lastClose": 4990.0,
+      "catalysts": [
+        {
+          "label": "Financial Results/Other business matters",
+          "type": "upcoming event",
+          "verified": true
+        },
+        {
+          "label": "Analysts/Institutional Investor Meet/Con. Call Updates",
+          "type": "announcement",
+          "verified": true
+        },
+        {
+          "label": "Trading Window",
+          "type": "announcement",
+          "verified": true
+        }
+      ],
+      "risks": [],
+      "sources": [],
+      "reason": "Mixed news and technical evidence; monitor carefully."
+    },
+    {
       "company": "Suzlon Energy Limited",
       "symbol": "SUZLON",
       "exchange": "NSE",
@@ -783,7 +897,7 @@
       "riskLevel": "Standard",
       "technicalSignal": "Bearish",
       "technicalConfidence": 100,
-      "lastClose": 32.2,
+      "lastClose": 32.0,
       "catalysts": [
         {
           "label": "Sensex Today Ends 340 Points Higher | Nifty Above 25,350 | Suzlon Energy Up 4% - Equitymaster",
@@ -809,76 +923,6 @@
           "verified": true
         }
       ],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "Mahindra Holidays & Resorts India Limited",
-      "symbol": "MHRIL",
-      "exchange": "NSE",
-      "confirmedNewsCount": 3,
-      "gossipCount": 0,
-      "horizon": "tomorrow",
-      "direction": "Negative watch",
-      "predictionScore": -4.8,
-      "confidence": 80,
-      "riskLevel": "Standard",
-      "technicalSignal": "Bearish",
-      "technicalConfidence": 100,
-      "lastClose": 175.37,
-      "catalysts": [
-        {
-          "label": "Financial Results",
-          "type": "upcoming event",
-          "verified": true
-        },
-        {
-          "label": "Trading Window",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [],
-      "reason": "Mixed news and technical evidence; monitor carefully."
-    },
-    {
-      "company": "MphasiS Limited",
-      "symbol": "MPHASIS",
-      "exchange": "NSE",
-      "confirmedNewsCount": 3,
-      "gossipCount": 0,
-      "horizon": "tomorrow",
-      "direction": "Negative watch",
-      "predictionScore": -4.8,
-      "confidence": 80,
-      "riskLevel": "Standard",
-      "technicalSignal": "Bearish",
-      "technicalConfidence": 100,
-      "lastClose": 2263.0,
-      "catalysts": [
-        {
-          "label": "Financial Results",
-          "type": "upcoming event",
-          "verified": true
-        },
-        {
-          "label": "Trading Window",
-          "type": "announcement",
-          "verified": true
-        },
-        {
-          "label": "General Updates",
-          "type": "announcement",
-          "verified": true
-        }
-      ],
-      "risks": [],
-      "sources": [],
       "reason": "Mixed news and technical evidence; monitor carefully."
     }
   ]
